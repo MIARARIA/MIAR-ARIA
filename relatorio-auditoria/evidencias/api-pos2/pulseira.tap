@@ -1,0 +1,23 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Pulseira: conta obrigatória, um QR por pessoa, só o autorizado aparece, leitura avisa a família, telefone só no discador
+ok 1 - Pulseira: conta obrigatória, um QR por pessoa, só o autorizado aparece, leitura avisa a família, telefone só no discador
+  ---
+  duration_ms: 194.901856
+  type: 'test'
+  ...
+# Subtest: Pulseira: orientação de quem cuida — convite com código, uso único, só aparece depois de aprovar, com a data
+ok 2 - Pulseira: orientação de quem cuida — convite com código, uso único, só aparece depois de aprovar, com a data
+  ---
+  duration_ms: 60.039374
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1621.080438

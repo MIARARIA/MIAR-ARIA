@@ -1,0 +1,77 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: dono configura IPv4, IPv6 e CIDR por empresa e o banco guarda a lista
+ok 1 - dono configura IPv4, IPv6 e CIDR por empresa e o banco guarda a lista
+  ---
+  duration_ms: 65.742589
+  type: 'test'
+  ...
+# Subtest: lista inválida ou acima de 20 é recusada e meu IP só inclui a origem resolvida
+ok 2 - lista inválida ou acima de 20 é recusada e meu IP só inclui a origem resolvida
+  ---
+  duration_ms: 40.095337
+  type: 'test'
+  ...
+# Subtest: edição genérica de configurações preserva a lista validada do ponto
+ok 3 - edição genérica de configurações preserva a lista validada do ponto
+  ---
+  duration_ms: 14.869013
+  type: 'test'
+  ...
+# Subtest: funcionário e gerente delegado não configuram a rede nem emitem liberação
+ok 4 - funcionário e gerente delegado não configuram a rede nem emitem liberação
+  ---
+  duration_ms: 19.321252
+  type: 'test'
+  ...
+# Subtest: IPs permitidos batem ponto por endereço exato ou prefixo, em IPv4 e IPv6
+ok 5 - IPs permitidos batem ponto por endereço exato ou prefixo, em IPv4 e IPv6
+  ---
+  duration_ms: 34.776394
+  type: 'test'
+  ...
+# Subtest: IP fora da rede recebe 403 sem batida, mesmo com endereço permitido à esquerda no cabeçalho
+ok 6 - IP fora da rede recebe 403 sem batida, mesmo com endereço permitido à esquerda no cabeçalho
+  ---
+  duration_ms: 14.594689
+  type: 'test'
+  ...
+# Subtest: Render exige IP encaminhado e conexão direta usa o IP do socket
+ok 7 - Render exige IP encaminhado e conexão direta usa o IP do socket
+  ---
+  duration_ms: 22.163524
+  type: 'test'
+  ...
+# Subtest: lista ausente ou vazia mantém a batida sem restrição
+ok 8 - lista ausente ou vazia mantém a batida sem restrição
+  ---
+  duration_ms: 15.45811
+  type: 'test'
+  ...
+# Subtest: liberação assinada vale duas horas e marca a batida fora da rede no PostgreSQL
+ok 9 - liberação assinada vale duas horas e marca a batida fora da rede no PostgreSQL
+  ---
+  duration_ms: 15.755454
+  type: 'test'
+  ...
+# Subtest: código de outra empresa, vencido ou de outra finalidade não libera a batida
+ok 10 - código de outra empresa, vencido ou de outra finalidade não libera a batida
+  ---
+  duration_ms: 20.331508
+  type: 'test'
+  ...
+# Subtest: toque repetido em 10 segundos devolve a mesma batida e grava uma só
+ok 11 - toque repetido em 10 segundos devolve a mesma batida e grava uma só
+  ---
+  duration_ms: 20.967889
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1526.748817

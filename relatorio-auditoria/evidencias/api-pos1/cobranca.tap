@@ -1,0 +1,65 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: vencimento: no dia e antes continua ativo
+ok 1 - vencimento: no dia e antes continua ativo
+  ---
+  duration_ms: 0.615223
+  type: 'test'
+  ...
+# Subtest: vencimento: nos 3 dias de carência fica atrasado, sem bloquear
+ok 2 - vencimento: nos 3 dias de carência fica atrasado, sem bloquear
+  ---
+  duration_ms: 0.11568
+  type: 'test'
+  ...
+# Subtest: vencimento: no 4º dia depois suspende
+ok 3 - vencimento: no 4º dia depois suspende
+  ---
+  duration_ms: 0.061369
+  type: 'test'
+  ...
+# Subtest: cortesia ainda valendo adia o prazo; sem vencimento nunca atrasa
+ok 4 - cortesia ainda valendo adia o prazo; sem vencimento nunca atrasa
+  ---
+  duration_ms: 0.101509
+  type: 'test'
+  ...
+# Subtest: soma um mês sem estourar o fim do mês
+ok 5 - soma um mês sem estourar o fim do mês
+  ---
+  duration_ms: 0.105079
+  type: 'test'
+  ...
+# Subtest: com banco: suspende só passada a carência, espera o turno, e o pagamento (inclusive em mãos, em partes) libera e empurra o vencimento
+ok 6 - com banco: suspende só passada a carência, espera o turno, e o pagamento (inclusive em mãos, em partes) libera e empurra o vencimento
+  ---
+  duration_ms: 782.643027
+  type: 'test'
+  ...
+# Subtest: só CPF ou CNPJ com dígitos que conferem
+ok 7 - só CPF ou CNPJ com dígitos que conferem
+  ---
+  duration_ms: 0.679489
+  type: 'test'
+  ...
+# Subtest: a marca do documento é a mesma com ou sem pontuação e não revela o número
+ok 8 - a marca do documento é a mesma com ou sem pontuação e não revela o número
+  ---
+  duration_ms: 0.35802
+  type: 'test'
+  ...
+# Subtest: com banco: gera código preso ao documento, não repete aberto e avisa quando alguém gera demais
+ok 9 - com banco: gera código preso ao documento, não repete aberto e avisa quando alguém gera demais
+  ---
+  duration_ms: 34.340721
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1567.168173

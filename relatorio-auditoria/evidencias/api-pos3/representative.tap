@@ -1,0 +1,210 @@
+TAP version 13
+# Subtest: TXT remove controles, mantém conteúdo completo e expande links
+ok 1 - TXT remove controles, mantém conteúdo completo e expande links
+  ---
+  duration_ms: 1.698729
+  type: 'test'
+  ...
+# Subtest: DOCX é um pacote Open XML válido com conteúdo, link e QR
+ok 2 - DOCX é um pacote Open XML válido com conteúdo, link e QR
+  ---
+  duration_ms: 2.984871
+  type: 'test'
+  ...
+# Subtest: DOCX inclui o logotipo oficial quando disponível
+ok 3 - DOCX inclui o logotipo oficial quando disponível
+  ---
+  duration_ms: 2.541111
+  type: 'test'
+  ...
+# Subtest: Word conserva relações válidas quando combina logotipo, QR e hyperlink
+ok 4 - Word conserva relações válidas quando combina logotipo, QR e hyperlink
+  ---
+  duration_ms: 2.17792
+  type: 'test'
+  ...
+# Subtest: PDF é gerado pelo servidor em A4 e conserva links clicáveis
+ok 5 - PDF é gerado pelo servidor em A4 e conserva links clicáveis
+  ---
+  duration_ms: 765.425139
+  type: 'test'
+  ...
+# Subtest: modelo dos demais segmentos preserva tabela, carteira, QR e links de ação
+ok 6 - modelo dos demais segmentos preserva tabela, carteira, QR e links de ação
+  ---
+  duration_ms: 21.230962
+  type: 'test'
+  ...
+# Subtest: modelo genérico não injeta texto nem QR SVG perigoso
+ok 7 - modelo genérico não injeta texto nem QR SVG perigoso
+  ---
+  duration_ms: 0.930724
+  type: 'test'
+  ...
+# Subtest: endereço personalizado mantém os downloads no token e mostra somente os destaques escolhidos
+ok 8 - endereço personalizado mantém os downloads no token e mostra somente os destaques escolhidos
+  ---
+  duration_ms: 0.809827
+  type: 'test'
+  ...
+# Subtest: conta: 1ª unidade cheia, as demais com 20% de desconto (Gruta do Amor: R$ 777,40)
+ok 9 - conta: 1ª unidade cheia, as demais com 20% de desconto (Gruta do Amor: R$ 777,40)
+  ---
+  duration_ms: 1.255013
+  type: 'test'
+  ...
+# Subtest: proposta sai com o nome do motel, o plano, os valores e o contato da representante; sem marca sobrando
+ok 10 - proposta sai com o nome do motel, o plano, os valores e o contato da representante; sem marca sobrando
+  ---
+  duration_ms: 13.246156
+  type: 'test'
+  ...
+# Subtest: formulário: só Avançado ou Premium para motel; QR só se for SVG limpo
+ok 11 - formulário: só Avançado ou Premium para motel; QR só se for SVG limpo
+  ---
+  duration_ms: 0.635537
+  type: 'test'
+  ...
+# Subtest: apresentação de motel usa endereço público e recursos selecionados com texto escapado
+ok 12 - apresentação de motel usa endereço público e recursos selecionados com texto escapado
+  ---
+  duration_ms: 0.80056
+  type: 'test'
+  ...
+# Subtest: lembrete de retorno usa o fuso horário escolhido pelo representante
+ok 13 - lembrete de retorno usa o fuso horário escolhido pelo representante
+  ---
+  duration_ms: 11.020299
+  type: 'test'
+  ...
+# Subtest: migração de propostas atualiza um schema legado sem perder proposta, contato ou histórico
+ok 14 - migração de propostas atualiza um schema legado sem perder proposta, contato ou histórico
+  ---
+  duration_ms: 101.132312
+  type: 'test'
+  ...
+# Subtest: propostas persistem snapshots, separam visualizações e preservam contatos ao excluir
+ok 15 - propostas persistem snapshots, separam visualizações e preservam contatos ao excluir
+  ---
+  duration_ms: 92.928846
+  type: 'test'
+  ...
+# Subtest: convite de representante: vínculo, uso único, rollback, e-mail legado e expiração
+ok 16 - convite de representante: vínculo, uso único, rollback, e-mail legado e expiração
+  ---
+  duration_ms: 28.469093
+  type: 'test'
+  ...
+# Subtest: pedido de representante: entra uma vez, aceita uma vez
+ok 17 - pedido de representante: entra uma vez, aceita uma vez
+  ---
+  duration_ms: 7.52331
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: representative routes isolate each representative's wallet and commission data
+    # Subtest: proposta exige sessão e permanece restrita à carteira autenticada
+    ok 1 - proposta exige sessão e permanece restrita à carteira autenticada
+      ---
+      duration_ms: 250.877561
+      type: 'test'
+      ...
+    # Subtest: existing MIAR account activates an invitation through login and reuses its identity
+    ok 2 - existing MIAR account activates an invitation through login and reuses its identity
+      ---
+      duration_ms: 443.051373
+      type: 'test'
+      ...
+    # Subtest: new representative activation is email-bound and links the new identity atomically
+    ok 3 - new representative activation is email-bound and links the new identity atomically
+      ---
+      duration_ms: 854.435913
+      type: 'test'
+      ...
+    # Subtest: wallet lists only A's companies
+    ok 4 - wallet lists only A's companies
+      ---
+      duration_ms: 6.283294
+      type: 'test'
+      ...
+    # Subtest: representative opens only their own Client and Manager profiles
+    ok 5 - representative opens only their own Client and Manager profiles
+      ---
+      duration_ms: 78.944748
+      type: 'test'
+      ...
+    # Subtest: A cannot generate a code for B's establishment
+    ok 6 - A cannot generate a code for B's establishment
+      ---
+      duration_ms: 3.201484
+      type: 'test'
+      ...
+    # Subtest: A cannot read B's commission
+    ok 7 - A cannot read B's commission
+      ---
+      duration_ms: 38.100523
+      type: 'test'
+      ...
+    # Subtest: pagamentos recorrentes confirmados e repetidos não duplicam comissão nem MIAR AI Din
+    ok 8 - pagamentos recorrentes confirmados e repetidos não duplicam comissão nem MIAR AI Din
+      ---
+      duration_ms: 47.211888
+      type: 'test'
+      ...
+    # Subtest: creation always assigns the authenticated representative
+    ok 9 - creation always assigns the authenticated representative
+      ---
+      duration_ms: 9.617176
+      type: 'test'
+      ...
+    # Subtest: link do cadastro leva os dias grátis escolhidos (até 30) e só a empresa nova os recebe
+    ok 10 - link do cadastro leva os dias grátis escolhidos (até 30) e só a empresa nova os recebe
+      ---
+      duration_ms: 72.541514
+      type: 'test'
+      ...
+    # Subtest: representative credentials cannot redeem a merchant code
+    ok 11 - representative credentials cannot redeem a merchant code
+      ---
+      duration_ms: 2.88842
+      type: 'test'
+      ...
+    # Subtest: inactive representative credentials cannot read a wallet
+    ok 12 - inactive representative credentials cannot read a wallet
+      ---
+      duration_ms: 13.133941
+      type: 'test'
+      ...
+    # Subtest: A can read the wallet and commission only of a direct team member
+    ok 13 - A can read the wallet and commission only of a direct team member
+      ---
+      duration_ms: 8.698149
+      type: 'test'
+      ...
+    # Subtest: B cannot view A's team or C's company
+    ok 14 - B cannot view A's team or C's company
+      ---
+      duration_ms: 12.800225
+      type: 'test'
+      ...
+    # Subtest: creating a team member keeps commission division disabled
+    ok 15 - creating a team member keeps commission division disabled
+      ---
+      duration_ms: 324.121861
+      type: 'test'
+      ...
+    1..15
+ok 18 - representative routes isolate each representative's wallet and commission data
+  ---
+  duration_ms: 2272.573521
+  type: 'test'
+  ...
+1..18
+# tests 33
+# suites 0
+# pass 33
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7209.766691

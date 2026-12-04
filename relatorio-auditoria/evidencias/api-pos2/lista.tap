@@ -1,0 +1,17 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Lista doméstica: ação, desfazer, compras, lembrete, convite, remoção imediata e isolamento
+ok 1 - Lista doméstica: ação, desfazer, compras, lembrete, convite, remoção imediata e isolamento
+  ---
+  duration_ms: 245.93348
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1505.351487

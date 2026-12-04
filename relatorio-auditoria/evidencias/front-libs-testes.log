@@ -1,0 +1,10 @@
+=== lib/i18n
+# tests 70 # pass 70 # fail 0 # cancelled 0 # skipped 0 
+=== lib/api-client-react
+#     throw new ERR_MODULE_NOT_FOUND( # Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/user/miar-ai-gl/lib/api-client-react/src/CadastroExistente' imported from /home/user/miar-ai-gl/lib/api-client-react/src/cadastro-existente.test.ts #   code: 'ERR_MODULE_NOT_FOUND',   error: 'test failed'   code: 'ERR_TEST_FAILURE' # tests 37 # pass 36 # fail 1 # cancelled 0 # skipped 0 
+=== artifacts/gestor
+# tests 88 # pass 88 # fail 0 # cancelled 0 # skipped 0 
+=== artifacts/cliente
+
+=== artifacts/caixa
+

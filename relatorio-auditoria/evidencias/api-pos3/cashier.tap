@@ -1,0 +1,82 @@
+TAP version 13
+# Subtest: A: first sale creates one session entry and one matching ledger movement
+ok 1 - A: first sale creates one session entry and one matching ledger movement
+  ---
+  duration_ms: 23.008885
+  type: 'test'
+  ...
+# Subtest: B: ten sequential retries return the original response and retain one operation
+ok 2 - B: ten sequential retries return the original response and retain one operation
+  ---
+  duration_ms: 16.918964
+  type: 'test'
+  ...
+# Subtest: C: ten concurrent retries create one operation
+ok 3 - C: ten concurrent retries create one operation
+  ---
+  duration_ms: 14.874843
+  type: 'test'
+  ...
+# Subtest: D: same key with a different payload conflicts without changing snapshots
+ok 4 - D: same key with a different payload conflicts without changing snapshots
+  ---
+  duration_ms: 6.366214
+  type: 'test'
+  ...
+# Subtest: E: key scope separates sessions, stores, and tenants
+ok 5 - E: key scope separates sessions, stores, and tenants
+  ---
+  duration_ms: 15.32792
+  type: 'test'
+  ...
+# Subtest: F: a database error between snapshot writes rolls back session, ledger, and idempotency
+ok 6 - F: a database error between snapshot writes rolls back session, ledger, and idempotency
+  ---
+  duration_ms: 17.522102
+  type: 'test'
+  ...
+# Subtest: H: two legitimate sales with distinct keys each update session and ledger once
+ok 7 - H: two legitimate sales with distinct keys each update session and ledger once
+  ---
+  duration_ms: 9.991215
+  type: 'test'
+  ...
+# Subtest: I: concurrent legitimate sales with distinct keys do not lose either update
+ok 8 - I: concurrent legitimate sales with distinct keys do not lose either update
+  ---
+  duration_ms: 8.446082
+  type: 'test'
+  ...
+# Subtest: gravar o snapshot espelha a sessão com o caixa selecionado
+ok 9 - gravar o snapshot espelha a sessão com o caixa selecionado
+  ---
+  duration_ms: 8.151309
+  type: 'test'
+  ...
+# Subtest: gravar de novo não duplica e fechar a sessão atualiza a linha
+ok 10 - gravar de novo não duplica e fechar a sessão atualiza a linha
+  ---
+  duration_ms: 4.909654
+  type: 'test'
+  ...
+# Subtest: preencher copia o que já estava só no snapshot e a conferência fecha
+ok 11 - preencher copia o que já estava só no snapshot e a conferência fecha
+  ---
+  duration_ms: 11.083322
+  type: 'test'
+  ...
+# Subtest: conferência aponta divergência de conteúdo, órfãos e faltantes — não só contagem
+ok 12 - conferência aponta divergência de conteúdo, órfãos e faltantes — não só contagem
+  ---
+  duration_ms: 36.033907
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 494.650594

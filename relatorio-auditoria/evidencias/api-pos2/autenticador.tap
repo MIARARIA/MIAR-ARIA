@@ -1,0 +1,27 @@
+TAP version 13
+# Subtest: autenticador cifrado com outro segredo do servidor: reautenticação e MFA respondem 'ilegível', sem 500, sem travar a conta e sem liberar
+not ok 1 - autenticador cifrado com outro segredo do servidor: reautenticação e MFA respondem 'ilegível', sem 500, sem travar a conta e sem liberar
+  ---
+  duration_ms: 105.989501
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/lib/autenticador-ilegivel.test.ts:1:357'
+  failureType: 'testCodeFailure'
+  error: 'não pode liberar a ação'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  operator: 'fail'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/lib/autenticador-ilegivel.test.ts:35:24)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 329.187476

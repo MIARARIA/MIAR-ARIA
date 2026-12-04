@@ -1,0 +1,360 @@
+TAP version 13
+# Subtest: owner: senha gera apenas desafio; passkey, e-mail e TOTP satisfazem a política
+ok 1 - owner: senha gera apenas desafio; passkey, e-mail e TOTP satisfazem a política
+  ---
+  duration_ms: 25.116675
+  type: 'test'
+  ...
+# Subtest: representative: senha gera apenas desafio; passkey, e-mail e TOTP satisfazem a política
+ok 2 - representative: senha gera apenas desafio; passkey, e-mail e TOTP satisfazem a política
+  ---
+  duration_ms: 1.677006
+  type: 'test'
+  ...
+# Subtest: cliente e equipe preservam comportamento fora do escopo
+ok 3 - cliente e equipe preservam comportamento fora do escopo
+  ---
+  duration_ms: 0.280043
+  type: 'test'
+  ...
+# Subtest: quem pedir de propósito consegue configurar TOTP opcional
+ok 4 - quem pedir de propósito consegue configurar TOTP opcional
+  ---
+  duration_ms: 4.129232
+  type: 'test'
+  ...
+# Subtest: challenges têm propósito, proprietário, validade e consumo único mesmo em concorrência
+ok 5 - challenges têm propósito, proprietário, validade e consumo único mesmo em concorrência
+  ---
+  duration_ms: 16.817332
+  type: 'test'
+  ...
+# Subtest: owner: OTP correto completa sessão, não admite replay e só uma chamada concorrente vence
+ok 6 - owner: OTP correto completa sessão, não admite replay e só uma chamada concorrente vence
+  ---
+  duration_ms: 12.855303
+  type: 'test'
+  ...
+# Subtest: owner: OTP errado bloqueia após cinco tentativas
+ok 7 - owner: OTP errado bloqueia após cinco tentativas
+  ---
+  duration_ms: 13.35082
+  type: 'test'
+  ...
+# Subtest: owner: OTP vencido, contexto trocado ou formato inválido não autentica
+ok 8 - owner: OTP vencido, contexto trocado ou formato inválido não autentica
+  ---
+  duration_ms: 8.917639
+  type: 'test'
+  ...
+# [04:51:08.517] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_VERIFIED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "6477e59c-5931-4d2d-883d-2fc30881018c"
+# [04:51:08.518] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "6477e59c-5931-4d2d-883d-2fc30881018c"
+# [04:51:08.519] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "6477e59c-5931-4d2d-883d-2fc30881018c"
+# [04:51:08.520] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "6477e59c-5931-4d2d-883d-2fc30881018c"
+# [04:51:08.520] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "6477e59c-5931-4d2d-883d-2fc30881018c"
+# [04:51:08.521] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "6477e59c-5931-4d2d-883d-2fc30881018c"
+# [04:51:08.521] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "6477e59c-5931-4d2d-883d-2fc30881018c"
+# [04:51:08.525] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "dd0d4e8f-fc92-4e95-ac4d-746d2249122f"
+# [04:51:08.527] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "dd0d4e8f-fc92-4e95-ac4d-746d2249122f"
+# [04:51:08.529] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "dd0d4e8f-fc92-4e95-ac4d-746d2249122f"
+# [04:51:08.531] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "dd0d4e8f-fc92-4e95-ac4d-746d2249122f"
+# [04:51:08.533] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "dd0d4e8f-fc92-4e95-ac4d-746d2249122f"
+# [04:51:08.534] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "dd0d4e8f-fc92-4e95-ac4d-746d2249122f"
+# [04:51:08.542] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "51877a56-a319-400b-895b-59ba4904144d"
+# [04:51:08.544] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "51877a56-a319-400b-895b-59ba4904144d"
+# Subtest: owner: reenvio respeita intervalo por conta mesmo em nova transação
+ok 9 - owner: reenvio respeita intervalo por conta mesmo em nova transação
+  ---
+  duration_ms: 23.04312
+  type: 'test'
+  ...
+# Subtest: representative: OTP correto completa sessão, não admite replay e só uma chamada concorrente vence
+ok 10 - representative: OTP correto completa sessão, não admite replay e só uma chamada concorrente vence
+  ---
+  duration_ms: 6.0805
+  type: 'test'
+  ...
+# Subtest: representative: OTP errado bloqueia após cinco tentativas
+ok 11 - representative: OTP errado bloqueia após cinco tentativas
+  ---
+  duration_ms: 7.505436
+  type: 'test'
+  ...
+# [04:51:08.571] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_VERIFIED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "f84ee535-095a-45dd-ab0d-9219b5d89088"
+# [04:51:08.571] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "f84ee535-095a-45dd-ab0d-9219b5d89088"
+# [04:51:08.571] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "f84ee535-095a-45dd-ab0d-9219b5d89088"
+# [04:51:08.572] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "f84ee535-095a-45dd-ab0d-9219b5d89088"
+# [04:51:08.572] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "f84ee535-095a-45dd-ab0d-9219b5d89088"
+# [04:51:08.573] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "f84ee535-095a-45dd-ab0d-9219b5d89088"
+# [04:51:08.573] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "f84ee535-095a-45dd-ab0d-9219b5d89088"
+# [04:51:08.576] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "4e215dbe-26e3-44d5-857a-77c164ce19a1"
+# [04:51:08.577] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "4e215dbe-26e3-44d5-857a-77c164ce19a1"
+# [04:51:08.578] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "4e215dbe-26e3-44d5-857a-77c164ce19a1"
+# [04:51:08.579] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "4e215dbe-26e3-44d5-857a-77c164ce19a1"
+# [04:51:08.580] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "4e215dbe-26e3-44d5-857a-77c164ce19a1"
+# [04:51:08.580] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "4e215dbe-26e3-44d5-857a-77c164ce19a1"
+# [04:51:08.583] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "78ec739a-d94c-49f8-bb57-0a0dfdcfe7c2"
+# Subtest: representative: OTP vencido, contexto trocado ou formato inválido não autentica
+ok 12 - representative: OTP vencido, contexto trocado ou formato inválido não autentica
+  ---
+  duration_ms: 3.274188
+  type: 'test'
+  ...
+# [04:51:08.584] [32mINFO[39m (10025): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "78ec739a-d94c-49f8-bb57-0a0dfdcfe7c2"
+# Subtest: representative: reenvio respeita intervalo por conta mesmo em nova transação
+ok 13 - representative: reenvio respeita intervalo por conta mesmo em nova transação
+  ---
+  duration_ms: 3.894814
+  type: 'test'
+  ...
+# Subtest: e-mail nunca substitui TOTP da Supergestora
+ok 14 - e-mail nunca substitui TOTP da Supergestora
+  ---
+  duration_ms: 0.170284
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# [04:51:09.720] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_REGISTER_SUCCESS"
+#     [35muserId[39m: "300ed6b6-e6f9-4c48-8a4a-ba0b15b19c03"
+#     [35mkind[39m: "owner"
+# [04:51:09.722] [33mWARN[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "SECURITY_NOTIFICATION_FAILED"
+#     [35mkind[39m: "owner"
+#     [35muserId[39m: "300ed6b6-e6f9-4c48-8a4a-ba0b15b19c03"
+# [04:51:09.739] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_AUTH_SUCCESS"
+#     [35mkind[39m: "owner"
+#     [35maccountId[39m: "300ed6b6-e6f9-4c48-8a4a-ba0b15b19c03"
+# [04:51:09.751] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_AUTH_FAILURE"
+#     [35mkind[39m: "owner"
+# [04:51:09.776] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_REGISTER_SUCCESS"
+#     [35muserId[39m: "300ed6b6-e6f9-4c48-8a4a-ba0b15b19c03"
+#     [35mkind[39m: "owner"
+# [04:51:09.778] [33mWARN[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "SECURITY_NOTIFICATION_FAILED"
+#     [35mkind[39m: "owner"
+#     [35muserId[39m: "300ed6b6-e6f9-4c48-8a4a-ba0b15b19c03"
+# [04:51:09.789] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_CREDENTIAL_REVOKED"
+#     [35mkind[39m: "owner"
+#     [35maccountId[39m: "300ed6b6-e6f9-4c48-8a4a-ba0b15b19c03"
+# [04:51:09.791] [33mWARN[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "SECURITY_NOTIFICATION_FAILED"
+#     [35mkind[39m: "owner"
+#     [35maccountId[39m: "300ed6b6-e6f9-4c48-8a4a-ba0b15b19c03"
+# [04:51:09.815] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_AUTH_FAILURE"
+#     [35mkind[39m: "owner"
+# Subtest: WebAuthn real: autenticador virtual, assinatura, UV, replay, origem/RP, múltiplas credenciais e revogação
+    # Subtest: owner: cadastro e login criptográfico com política do perfil
+    ok 1 - owner: cadastro e login criptográfico com política do perfil
+      ---
+      duration_ms: 172.02937
+      type: 'test'
+      ...
+# [04:51:09.855] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_REGISTER_SUCCESS"
+#     [35muserId[39m: "ae3ad732-a794-4a6b-b43e-a18c8cc32d2d"
+#     [35mkind[39m: "representative"
+# [04:51:09.856] [33mWARN[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "SECURITY_NOTIFICATION_FAILED"
+#     [35mkind[39m: "representative"
+#     [35muserId[39m: "ae3ad732-a794-4a6b-b43e-a18c8cc32d2d"
+# [04:51:09.866] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_AUTH_SUCCESS"
+#     [35mkind[39m: "representative"
+#     [35maccountId[39m: "ae3ad732-a794-4a6b-b43e-a18c8cc32d2d"
+# [04:51:09.874] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_AUTH_FAILURE"
+#     [35mkind[39m: "representative"
+# [04:51:09.886] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_REGISTER_SUCCESS"
+#     [35muserId[39m: "ae3ad732-a794-4a6b-b43e-a18c8cc32d2d"
+#     [35mkind[39m: "representative"
+# [04:51:09.888] [33mWARN[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "SECURITY_NOTIFICATION_FAILED"
+#     [35mkind[39m: "representative"
+#     [35muserId[39m: "ae3ad732-a794-4a6b-b43e-a18c8cc32d2d"
+# [04:51:09.895] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_CREDENTIAL_REVOKED"
+#     [35mkind[39m: "representative"
+#     [35maccountId[39m: "ae3ad732-a794-4a6b-b43e-a18c8cc32d2d"
+# [04:51:09.896] [33mWARN[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "SECURITY_NOTIFICATION_FAILED"
+#     [35mkind[39m: "representative"
+#     [35maccountId[39m: "ae3ad732-a794-4a6b-b43e-a18c8cc32d2d"
+# [04:51:09.909] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_AUTH_FAILURE"
+#     [35mkind[39m: "representative"
+    # Subtest: representative: cadastro e login criptográfico com política do perfil
+    ok 2 - representative: cadastro e login criptográfico com política do perfil
+      ---
+      duration_ms: 93.48978
+      type: 'test'
+      ...
+# [04:51:09.949] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_REGISTER_SUCCESS"
+#     [35muserId[39m: "6924ef9c-8eb2-4d0c-9605-af6c14ef380c"
+#     [35mkind[39m: "supergestora"
+# [04:51:09.950] [33mWARN[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "SECURITY_NOTIFICATION_FAILED"
+#     [35mkind[39m: "supergestora"
+#     [35muserId[39m: "6924ef9c-8eb2-4d0c-9605-af6c14ef380c"
+# [04:51:09.959] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_AUTH_SUCCESS"
+#     [35mkind[39m: "supergestora"
+#     [35maccountId[39m: "6924ef9c-8eb2-4d0c-9605-af6c14ef380c"
+# [04:51:09.968] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_AUTH_FAILURE"
+#     [35mkind[39m: "supergestora"
+# [04:51:09.982] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_REGISTER_SUCCESS"
+#     [35muserId[39m: "6924ef9c-8eb2-4d0c-9605-af6c14ef380c"
+#     [35mkind[39m: "supergestora"
+# [04:51:09.983] [33mWARN[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "SECURITY_NOTIFICATION_FAILED"
+#     [35mkind[39m: "supergestora"
+#     [35muserId[39m: "6924ef9c-8eb2-4d0c-9605-af6c14ef380c"
+# [04:51:09.989] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_CREDENTIAL_REVOKED"
+#     [35mkind[39m: "supergestora"
+#     [35maccountId[39m: "6924ef9c-8eb2-4d0c-9605-af6c14ef380c"
+# [04:51:09.990] [33mWARN[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "SECURITY_NOTIFICATION_FAILED"
+#     [35mkind[39m: "supergestora"
+#     [35maccountId[39m: "6924ef9c-8eb2-4d0c-9605-af6c14ef380c"
+# [04:51:10.005] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_AUTH_FAILURE"
+#     [35mkind[39m: "supergestora"
+    # Subtest: supergestora: cadastro e login criptográfico com política do perfil
+    ok 3 - supergestora: cadastro e login criptográfico com política do perfil
+      ---
+      duration_ms: 96.438644
+      type: 'test'
+      ...
+    # Subtest: origens permitidas distintas não trocam desafios, mesmo quando compartilham RP ID
+    ok 4 - origens permitidas distintas não trocam desafios, mesmo quando compartilham RP ID
+      ---
+      duration_ms: 93.620065
+      type: 'test'
+      ...
+# [04:51:10.072] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_REGISTER_SUCCESS"
+#     [35muserId[39m: "1b440aa3-c4bd-4af5-b9e2-79930f708320"
+#     [35mkind[39m: "owner"
+# [04:51:10.073] [33mWARN[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "SECURITY_NOTIFICATION_FAILED"
+#     [35mkind[39m: "owner"
+#     [35muserId[39m: "1b440aa3-c4bd-4af5-b9e2-79930f708320"
+# [04:51:10.118] [32mINFO[39m (10048): [36mAuthentication[39m
+#     [35mevent[39m: "WEBAUTHN_AUTH_SUCCESS"
+#     [35mkind[39m: "owner"
+#     [35maccountId[39m: "1b440aa3-c4bd-4af5-b9e2-79930f708320"
+    1..4
+ok 15 - WebAuthn real: autenticador virtual, assinatura, UV, replay, origem/RP, múltiplas credenciais e revogação
+  ---
+  duration_ms: 1487.00466
+  type: 'test'
+  ...
+1..15
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1902.149148

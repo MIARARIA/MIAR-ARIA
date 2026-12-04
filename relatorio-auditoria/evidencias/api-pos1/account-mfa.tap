@@ -1,0 +1,236 @@
+TAP version 13
+# Subtest: owner: senha gera apenas desafio; passkey, e-mail e TOTP satisfazem a política
+ok 1 - owner: senha gera apenas desafio; passkey, e-mail e TOTP satisfazem a política
+  ---
+  duration_ms: 20.094462
+  type: 'test'
+  ...
+# Subtest: representative: senha gera apenas desafio; passkey, e-mail e TOTP satisfazem a política
+ok 2 - representative: senha gera apenas desafio; passkey, e-mail e TOTP satisfazem a política
+  ---
+  duration_ms: 1.603525
+  type: 'test'
+  ...
+# Subtest: cliente e equipe preservam comportamento fora do escopo
+ok 3 - cliente e equipe preservam comportamento fora do escopo
+  ---
+  duration_ms: 0.263013
+  type: 'test'
+  ...
+# Subtest: quem pedir de propósito consegue configurar TOTP opcional
+ok 4 - quem pedir de propósito consegue configurar TOTP opcional
+  ---
+  duration_ms: 2.703997
+  type: 'test'
+  ...
+# Subtest: challenges têm propósito, proprietário, validade e consumo único mesmo em concorrência
+ok 5 - challenges têm propósito, proprietário, validade e consumo único mesmo em concorrência
+  ---
+  duration_ms: 21.438938
+  type: 'test'
+  ...
+# Subtest: owner: OTP correto completa sessão, não admite replay e só uma chamada concorrente vence
+ok 6 - owner: OTP correto completa sessão, não admite replay e só uma chamada concorrente vence
+  ---
+  duration_ms: 12.238768
+  type: 'test'
+  ...
+# Subtest: owner: OTP errado bloqueia após cinco tentativas
+ok 7 - owner: OTP errado bloqueia após cinco tentativas
+  ---
+  duration_ms: 8.970742
+  type: 'test'
+  ...
+# Subtest: owner: OTP vencido, contexto trocado ou formato inválido não autentica
+ok 8 - owner: OTP vencido, contexto trocado ou formato inválido não autentica
+  ---
+  duration_ms: 3.615312
+  type: 'test'
+  ...
+# Subtest: owner: reenvio respeita intervalo por conta mesmo em nova transação
+ok 9 - owner: reenvio respeita intervalo por conta mesmo em nova transação
+  ---
+  duration_ms: 13.490319
+  type: 'test'
+  ...
+# Subtest: representative: OTP correto completa sessão, não admite replay e só uma chamada concorrente vence
+ok 10 - representative: OTP correto completa sessão, não admite replay e só uma chamada concorrente vence
+  ---
+  duration_ms: 9.65629
+  type: 'test'
+  ...
+# [04:39:56.692] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_VERIFIED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "d0553bb2-3de5-482d-92d7-3a37aadec11a"
+# [04:39:56.693] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "d0553bb2-3de5-482d-92d7-3a37aadec11a"
+# [04:39:56.694] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "d0553bb2-3de5-482d-92d7-3a37aadec11a"
+# [04:39:56.695] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "d0553bb2-3de5-482d-92d7-3a37aadec11a"
+# [04:39:56.695] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "d0553bb2-3de5-482d-92d7-3a37aadec11a"
+# [04:39:56.695] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "d0553bb2-3de5-482d-92d7-3a37aadec11a"
+# [04:39:56.696] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "d0553bb2-3de5-482d-92d7-3a37aadec11a"
+# [04:39:56.700] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "52560888-d7dd-49c3-a042-ea75bf041618"
+# [04:39:56.701] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "52560888-d7dd-49c3-a042-ea75bf041618"
+# [04:39:56.702] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "52560888-d7dd-49c3-a042-ea75bf041618"
+# [04:39:56.703] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "52560888-d7dd-49c3-a042-ea75bf041618"
+# [04:39:56.704] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "52560888-d7dd-49c3-a042-ea75bf041618"
+# [04:39:56.705] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "52560888-d7dd-49c3-a042-ea75bf041618"
+# [04:39:56.707] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "4a585f49-04bd-41e0-b393-a74d19e27a5a"
+# [04:39:56.709] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "owner"
+#     [35maccountId[39m: "4a585f49-04bd-41e0-b393-a74d19e27a5a"
+# [04:39:56.729] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_VERIFIED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "013624b4-cdd2-411d-b08c-c7be886d3bb9"
+# [04:39:56.730] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "013624b4-cdd2-411d-b08c-c7be886d3bb9"
+# [04:39:56.731] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "013624b4-cdd2-411d-b08c-c7be886d3bb9"
+# [04:39:56.731] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "013624b4-cdd2-411d-b08c-c7be886d3bb9"
+# [04:39:56.731] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "013624b4-cdd2-411d-b08c-c7be886d3bb9"
+# [04:39:56.732] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "013624b4-cdd2-411d-b08c-c7be886d3bb9"
+# [04:39:56.732] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "013624b4-cdd2-411d-b08c-c7be886d3bb9"
+# [04:39:56.738] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "33c286aa-32bc-4307-b08e-2b64d97b5024"
+# [04:39:56.741] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "33c286aa-32bc-4307-b08e-2b64d97b5024"
+# [04:39:56.742] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "33c286aa-32bc-4307-b08e-2b64d97b5024"
+# [04:39:56.743] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "33c286aa-32bc-4307-b08e-2b64d97b5024"
+# [04:39:56.744] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "33c286aa-32bc-4307-b08e-2b64d97b5024"
+# Subtest: representative: OTP errado bloqueia após cinco tentativas
+ok 11 - representative: OTP errado bloqueia após cinco tentativas
+  ---
+  duration_ms: 18.342596
+  type: 'test'
+  ...
+# [04:39:56.750] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "33c286aa-32bc-4307-b08e-2b64d97b5024"
+# Subtest: representative: OTP vencido, contexto trocado ou formato inválido não autentica
+ok 12 - representative: OTP vencido, contexto trocado ou formato inválido não autentica
+  ---
+  duration_ms: 43.148978
+  type: 'test'
+  ...
+# Subtest: representative: reenvio respeita intervalo por conta mesmo em nova transação
+ok 13 - representative: reenvio respeita intervalo por conta mesmo em nova transação
+  ---
+  duration_ms: 9.165228
+  type: 'test'
+  ...
+# Subtest: e-mail nunca substitui TOTP da Supergestora
+ok 14 - e-mail nunca substitui TOTP da Supergestora
+  ---
+  duration_ms: 0.196032
+  type: 'test'
+  ...
+# [04:39:56.788] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "999dc039-ca04-4b5b-9bcc-9926201bb760"
+# [04:39:56.794] [32mINFO[39m (23398): [36mAuthentication[39m
+#     [35mevent[39m: "MFA_EMAIL_FAILED"
+#     [35mprofile[39m: "representative"
+#     [35maccountId[39m: "999dc039-ca04-4b5b-9bcc-9926201bb760"
+# JWT secret rotation initialized { version: 1 }
+# Subtest: WebAuthn real: autenticador virtual, assinatura, UV, replay, origem/RP, múltiplas credenciais e revogação
+not ok 15 - WebAuthn real: autenticador virtual, assinatura, UV, replay, origem/RP, múltiplas credenciais e revogação
+  ---
+  duration_ms: 854.133326
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/passkeys.integration.test.ts:1:508'
+  failureType: 'testCodeFailure'
+  error: |-
+    browserType.launch: Executable doesn't exist at /opt/pw-browsers/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/passkeys.integration.test.ts:32:34)
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 14
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1469.953103

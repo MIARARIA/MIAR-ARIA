@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: recados persist atomically, preserve originals, and isolate company mutations
+ok 1 - recados persist atomically, preserve originals, and isolate company mutations
+  ---
+  duration_ms: 131.053739
+  type: 'test'
+  ...
+# Subtest: PostgreSQL relays scoped notifications across API instances
+ok 2 - PostgreSQL relays scoped notifications across API instances
+  ---
+  duration_ms: 98.000592
+  type: 'test'
+  ...
+# Subtest: daily translation budget is atomic and isolated by company
+ok 3 - daily translation budget is atomic and isolated by company
+  ---
+  duration_ms: 65.840874
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: personal language API persists by authenticated token identity and isolates users
+not ok 4 - personal language API persists by authenticated token identity and isolates users
+  ---
+  duration_ms: 652.876613
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/lib/user-locale.integration.test.ts:1:190'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/lib/user-locale.integration.test.ts:55:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 3
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2522.845382

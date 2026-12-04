@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: Asaas: se o pagamento falha o aviso é desfeito e a repetição registra; aviso repetido não duplica
+ok 1 - Asaas: se o pagamento falha o aviso é desfeito e a repetição registra; aviso repetido não duplica
+  ---
+  duration_ms: 71.275216
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 299.135143

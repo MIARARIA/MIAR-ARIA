@@ -1,0 +1,723 @@
+TAP version 13
+# Subtest: Chat interno: chave nasce marcada, grupo reabre, dono lê com registro e a chave desligada bloqueia
+ok 1 - Chat interno: chave nasce marcada, grupo reabre, dono lê com registro e a chave desligada bloqueia
+  ---
+  duration_ms: 98.660411
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Configuração: valida sim/não, setores, janela de 30 min a 12 h e limite de comunicados
+ok 2 - Configuração: valida sim/não, setores, janela de 30 min a 12 h e limite de comunicados
+  ---
+  duration_ms: 0.570613
+  type: 'test'
+  ...
+# Subtest: Chavinhas: nascem pelo cargo, não ficam desligadas só porque a tela não as conhece, e o dono pode mudar
+ok 3 - Chavinhas: nascem pelo cargo, não ficam desligadas só porque a tela não as conhece, e o dono pode mudar
+  ---
+  duration_ms: 610.83394
+  type: 'test'
+  ...
+# Subtest: Configuração no banco: casa nova aceita por padrão, casa antiga começa desmarcada; salvar muda só o que veio
+ok 4 - Configuração no banco: casa nova aceita por padrão, casa antiga começa desmarcada; salvar muda só o que veio
+  ---
+  duration_ms: 20.065015
+  type: 'test'
+  ...
+# Subtest: Avisos do atendimento: setor certo, fallback para dono e gerente, só quem assumiu depois, resposta ao cliente, discreto em casa adulta
+ok 5 - Avisos do atendimento: setor certo, fallback para dono e gerente, só quem assumiu depois, resposta ao cliente, discreto em casa adulta
+  ---
+  duration_ms: 567.759128
+  type: 'test'
+  ...
+# Subtest: Comunicados: a notificação respeita silêncio, consentimento, vínculo e idade do lugar, e não repete
+ok 6 - Comunicados: a notificação respeita silêncio, consentimento, vínculo e idade do lugar, e não repete
+  ---
+  duration_ms: 37.574981
+  type: 'test'
+  ...
+# Subtest: Pedido de música: o artista recebe o aviso
+ok 7 - Pedido de música: o artista recebe o aviso
+  ---
+  duration_ms: 69.682006
+  type: 'test'
+  ...
+# Subtest: gravar o snapshot espelha o pedido na tabela
+ok 8 - gravar o snapshot espelha o pedido na tabela
+  ---
+  duration_ms: 9.238151
+  type: 'test'
+  ...
+# Subtest: status e pagamento atualizam a linha; pedido sem empresa é ignorado
+ok 9 - status e pagamento atualizam a linha; pedido sem empresa é ignorado
+  ---
+  duration_ms: 2.798961
+  type: 'test'
+  ...
+# Subtest: pedido removido do snapshot sai da tabela; preencher e conferência fecham
+ok 10 - pedido removido do snapshot sai da tabela; preencher e conferência fecham
+  ---
+  duration_ms: 9.340758
+  type: 'test'
+  ...
+# Subtest: leitura forçada pela tabela devolve o pedido espelhado; sem forçar, lê a memória
+ok 11 - leitura forçada pela tabela devolve o pedido espelhado; sem forçar, lê a memória
+  ---
+  duration_ms: 5.388034
+  type: 'test'
+  ...
+# Subtest: gravar o snapshot espelha o pré-pedido na tabela
+ok 12 - gravar o snapshot espelha o pré-pedido na tabela
+  ---
+  duration_ms: 6.715114
+  type: 'test'
+  ...
+# Subtest: chegada e pagamento atualizam a linha; leitura pela tabela devolve o registro
+ok 13 - chegada e pagamento atualizam a linha; leitura pela tabela devolve o registro
+  ---
+  duration_ms: 8.666525
+  type: 'test'
+  ...
+# Subtest: remover do snapshot esvazia a tabela; preencher e conferência fecham
+ok 14 - remover do snapshot esvazia a tabela; preencher e conferência fecham
+  ---
+  duration_ms: 7.306425
+  type: 'test'
+  ...
+# Subtest: avaliação limpa grava score 0 e decisão approve em modo sombra
+ok 15 - avaliação limpa grava score 0 e decisão approve em modo sombra
+  ---
+  duration_ms: 24.577838
+  type: 'test'
+  ...
+# Subtest: ator com bloqueio por velocidade sobe o score e registra o motivo
+ok 16 - ator com bloqueio por velocidade sobe o score e registra o motivo
+  ---
+  duration_ms: 705.388244
+  type: 'test'
+  ...
+# Subtest: modo ativo: score acima de 80 vira decline e bloqueia de verdade
+ok 17 - modo ativo: score acima de 80 vira decline e bloqueia de verdade
+  ---
+  duration_ms: 707.714523
+  type: 'test'
+  ...
+# [04:38:20.306] [33mWARN[39m (21533): [36mRisco alto detectado[39m
+#     [35mscore[39m: 85
+#     [35mdecisao[39m: "decline"
+#     [35mmodo[39m: "ativo"
+#     [35msubjectType[39m: "order"
+#     [35mcompanyId[39m: "empresa-risco-teste"
+#     [35mreasons[39m: [
+#       {
+#         "regra": "Bloqueio por velocidade nas últimas 24h",
+#         "sinal": "velocity_blocked_recent",
+#         "peso": 60,
+#         "valorMedido": 1
+#       },
+#       {
+#         "regra": "Conta sob ataque de login (5+ falhas/h)",
+#         "sinal": "login_failures_recent",
+#         "peso": 25,
+#         "valorMedido": 5
+#       }
+#     ]
+# Subtest: modo ativo: faixas médias registram mas não bloqueiam
+ok 18 - modo ativo: faixas médias registram mas não bloqueiam
+  ---
+  duration_ms: 705.149916
+  type: 'test'
+  ...
+# Subtest: falha interna não derruba: retorna approve fail-open
+ok 19 - falha interna não derruba: retorna approve fail-open
+  ---
+  duration_ms: 1.780031
+  type: 'test'
+  ...
+# Subtest: gravar o snapshot espelha a mesa e a conta nas tabelas
+ok 20 - gravar o snapshot espelha a mesa e a conta nas tabelas
+  ---
+  duration_ms: 10.139141
+  type: 'test'
+  ...
+# Subtest: mudança de status atualiza a linha e mesa apagada sai da tabela
+ok 21 - mudança de status atualiza a linha e mesa apagada sai da tabela
+  ---
+  duration_ms: 4.486372
+  type: 'test'
+  ...
+# Subtest: preencher copia o que já estava só no snapshot e a conferência fecha
+ok 22 - preencher copia o que já estava só no snapshot e a conferência fecha
+  ---
+  duration_ms: 7.656746
+  type: 'test'
+  ...
+# Subtest: conferência aponta órfão e conteúdo divergente, não só contagem
+ok 23 - conferência aponta órfão e conteúdo divergente, não só contagem
+  ---
+  duration_ms: 9.103869
+  type: 'test'
+  ...
+# Subtest: registrarEventoSeguranca grava o evento na tabela
+ok 24 - registrarEventoSeguranca grava o evento na tabela
+  ---
+  duration_ms: 117.642785
+  type: 'test'
+  ...
+# Subtest: webhook com assinatura inválida registra severidade alta e bloqueio
+ok 25 - webhook com assinatura inválida registra severidade alta e bloqueio
+  ---
+  duration_ms: 102.591849
+  type: 'test'
+  ...
+# Subtest: evento sem empresa nem ator não derruba e grava com nulos
+ok 26 - evento sem empresa nem ator não derruba e grava com nulos
+  ---
+  duration_ms: 103.058684
+  type: 'test'
+  ...
+# Subtest: contarEventosDeVelocidade conta por ator dentro da janela
+ok 27 - contarEventosDeVelocidade conta por ator dentro da janela
+  ---
+  duration_ms: 508.107937
+  type: 'test'
+  ...
+# Subtest: velocidadeAcimaDoLimite bloqueia acima do teto e registra velocity_blocked
+ok 28 - velocidadeAcimaDoLimite bloqueia acima do teto e registra velocity_blocked
+  ---
+  duration_ms: 608.022472
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Lançamento: valida o pedido
+ok 29 - Lançamento: valida o pedido
+  ---
+  duration_ms: 0.594516
+  type: 'test'
+  ...
+# Subtest: Lançar no sistema: toalha pelo chat entra na conta da suíte, baixa o estoque, avisa o cliente e respeita quem assumiu
+not ok 30 - Lançar no sistema: toalha pelo chat entra na conta da suíte, baixa o estoque, avisa o cliente e respeita quem assumiu
+  ---
+  duration_ms: 151.002481
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/atendimento-lancar.test.ts:1:2973'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 404
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 404
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/atendimento-lancar.test.ts:85:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Atendimento: o cliente começa por setor, a equipe assume e responde dentro da janela de 2 h (relógio do servidor), com bloqueio, denúncia e isolamento
+not ok 31 - Atendimento: o cliente começa por setor, a equipe assume e responde dentro da janela de 2 h (relógio do servidor), com bloqueio, denúncia e isolamento
+  ---
+  duration_ms: 146.787141
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/atendimento.test.ts:1:2006'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    undefined !== 1
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/atendimento.test.ts:82:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Avisos na hora: pedido novo e pronto emitem evento e o pedido fica pronto no snapshot
+not ok 32 - Avisos na hora: pedido novo e pronto emitem evento e o pedido fica pronto no snapshot
+  ---
+  duration_ms: 32.420991
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/avisos-na-hora.test.ts:1:2023'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/avisos-na-hora.test.ts:73:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# [persistence] store data loaded from DB
+# Subtest: Caixa libera mesa com conta em aberto, registra motivo, valor e operador
+ok 33 - Caixa libera mesa com conta em aberto, registra motivo, valor e operador
+  ---
+  duration_ms: 107.223017
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: comanda reaberta mostra só os pedidos da sessão atual e exibe sua quitação
+ok 34 - comanda reaberta mostra só os pedidos da sessão atual e exibe sua quitação
+  ---
+  duration_ms: 718.704877
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Configuração da comunicação: dono ajusta, o cliente vê só o público, outra casa não interfere
+not ok 35 - Configuração da comunicação: dono ajusta, o cliente vê só o público, outra casa não interfere
+  ---
+  duration_ms: 44.210245
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/comunicacao-config.test.ts:1:1062'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/comunicacao-config.test.ts:33:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Comunicado: promoção exige fim e dura no máximo 7 dias; aviso e evento valem 7 dias se não houver fim; texto, título e datas são conferidos
+ok 36 - Comunicado: promoção exige fim e dura no máximo 7 dias; aviso e evento valem 7 dias se não houver fim; texto, título e datas são conferidos
+  ---
+  duration_ms: 0.780249
+  type: 'test'
+  ...
+# Subtest: Notificação: silêncio das 22h às 8h (horário de Brasília) e texto genérico em Motel e Sex shop
+ok 37 - Notificação: silêncio das 22h às 8h (horário de Brasília) e texto genérico em Motel e Sex shop
+  ---
+  duration_ms: 11.204094
+  type: 'test'
+  ...
+# Subtest: Comunicados: só quem o dono autorizou envia, limite por dia, o cliente vê só das casas com vínculo, silencia, lê; notificação respeita consentimento
+not ok 38 - Comunicados: só quem o dono autorizou envia, limite por dia, o cliente vê só das casas com vínculo, silencia, lê; notificação respeita consentimento
+  ---
+  duration_ms: 97.013094
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/comunicados.test.ts:1:3682'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 400
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 400
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/comunicados.test.ts:92:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Drive-thru: veículo, pedido e leitura de placa continuam disponíveis depois de reidratar os snapshots
+ok 39 - Drive-thru: veículo, pedido e leitura de placa continuam disponíveis depois de reidratar os snapshots
+  ---
+  duration_ms: 147.342375
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Exportação de vendas: grava escolha, entrega o valor do Ledger e respeita o consentimento do contador
+ok 40 - Exportação de vendas: grava escolha, entrega o valor do Ledger e respeita o consentimento do contador
+  ---
+  duration_ms: 112.970677
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Fila de espera: persiste o grupo, respeita a ordem, reserva a mesa e avisa o celular
+ok 41 - Fila de espera: persiste o grupo, respeita a ordem, reserva a mesa e avisa o celular
+  ---
+  duration_ms: 89.299237
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Impressão universal: pedido vai para a fila, sobrevive ao restart e pode ser confirmado por outra tela
+not ok 42 - Impressão universal: pedido vai para a fila, sobrevive ao restart e pode ser confirmado por outra tela
+  ---
+  duration_ms: 75.573011
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/impressao-universal.test.ts:1:1500'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/impressao-universal.test.ts:89:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Reserva de mesa: dia e horário, mesa só na janela, cancelar, chegada sem item na cozinha e isolamento
+ok 43 - Reserva de mesa: dia e horário, mesa só na janela, cancelar, chegada sem item na cozinha e isolamento
+  ---
+  duration_ms: 126.769822
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Rodízio: política do Gestor congela preços e a criança entra na divisão da conta
+not ok 44 - Rodízio: política do Gestor congela preços e a criança entra na divisão da conta
+  ---
+  duration_ms: 60.273313
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/mesa-rodizio.test.ts:1:1486'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/mesa-rodizio.test.ts:87:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# [persistence] store data loaded from DB
+# Subtest: mesa aplica taxas por loja, recusa serviço e persiste o valor final
+ok 45 - mesa aplica taxas por loja, recusa serviço e persiste o valor final
+  ---
+  duration_ms: 140.675733
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Pedido de música: nome obrigatório, textos limpos e limitados
+ok 46 - Pedido de música: nome obrigatório, textos limpos e limitados
+  ---
+  duration_ms: 0.765737
+  type: 'test'
+  ...
+# Subtest: Apresentação no ar: só evento confirmado, de 2 h antes até 8 h depois do começo
+ok 47 - Apresentação no ar: só evento confirmado, de 2 h antes até 8 h depois do começo
+  ---
+  duration_ms: 0.369101
+  type: 'test'
+  ...
+# Subtest: Peça sua música: o artista liga, só quem está no local pede, limites, fila, estados e desligamento
+ok 48 - Peça sua música: o artista liga, só quem está no local pede, limites, fila, estados e desligamento
+  ---
+  duration_ms: 213.778102
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: NFC-e: Focus simulado aprova, recusa, entra em contingência, reenvia, cancela e isola empresas
+ok 49 - NFC-e: Focus simulado aprova, recusa, entra em contingência, reenvia, cancela e isola empresas
+  ---
+  duration_ms: 255.961551
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Falha ao dar baixa no estoque do pedido pago p-baixa-1796359122603 Cannot use a pool after calling end on the pool
+# Subtest: pedido pago por Pix pelo app entra no Financeiro e no turno, uma vez só
+ok 50 - pedido pago por Pix pelo app entra no Financeiro e no turno, uma vez só
+  ---
+  duration_ms: 690.622892
+  type: 'test'
+  ...
+# Subtest: pedido que nasce pago dá baixa no estoque uma vez só, sem travar por falta
+ok 51 - pedido que nasce pago dá baixa no estoque uma vez só, sem travar por falta
+  ---
+  duration_ms: 5.916012
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: POST /orders exige conta aberta para mesa identificada e aceita consumo avulso
+ok 52 - POST /orders exige conta aberta para mesa identificada e aceita consumo avulso
+  ---
+  duration_ms: 1113.671898
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: pedido da conta do cliente com vale é recusado; outras formas seguem para a validação normal
+ok 53 - pedido da conta do cliente com vale é recusado; outras formas seguem para a validação normal
+  ---
+  duration_ms: 85.154758
+  type: 'test'
+  ...
+# [04:38:45.300] [33mWARN[39m (21921): [36maviso da loja não gravado[39m
+#     err: "Cannot use a pool after calling end on the pool"
+# [04:38:45.300] [33mWARN[39m (21921): [36mnotificação não gravada[39m
+#     err: "Cannot use a pool after calling end on the pool"
+# JWT secret rotation initialized { version: 1 }
+# [persistence] store data loaded from DB
+# Subtest: QR da mesa exige a rede da loja, aceita IPv6 /64 e gira o token do tablet
+ok 54 - QR da mesa exige a rede da loja, aceita IPv6 /64 e gira o token do tablet
+  ---
+  duration_ms: 182.500216
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: mesa: Cozinha do Cliente baixa o estoque no Começar, uma vez só, e a mesa paga não baixa de novo
+ok 55 - mesa: Cozinha do Cliente baixa o estoque no Começar, uma vez só, e a mesa paga não baixa de novo
+  ---
+  duration_ms: 92.991796
+  type: 'test'
+  ...
+# Subtest: mesa: pedido que a Cozinha nunca tocou baixa o estoque quando a mesa é paga e liberada
+ok 56 - mesa: pedido que a Cozinha nunca tocou baixa o estoque quando a mesa é paga e liberada
+  ---
+  duration_ms: 27.384165
+  type: 'test'
+  ...
+# Subtest: pedido já pago pelo app continua pago quando a Cozinha começa, termina e entrega
+ok 57 - pedido já pago pelo app continua pago quando a Cozinha começa, termina e entrega
+  ---
+  duration_ms: 23.599777
+  type: 'test'
+  ...
+# Subtest: pré-pedido chega à Cozinha numa mesa que já vendeu antes, uma vez só, e baixa o estoque
+ok 58 - pré-pedido chega à Cozinha numa mesa que já vendeu antes, uma vez só, e baixa o estoque
+  ---
+  duration_ms: 21.134875
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: rotas do salão exigem equipe, função e loja: cliente, cargo sem função e outra casa recebem 401/403
+ok 59 - rotas do salão exigem equipe, função e loja: cliente, cargo sem função e outra casa recebem 401/403
+  ---
+  duration_ms: 220.865599
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# [persistence] store data loaded from DB
+# Subtest: preset mexicano cria estoque, ficha das opções e pedido com preço recalculado
+not ok 60 - preset mexicano cria estoque, ficha das opções e pedido com preço recalculado
+  ---
+  duration_ms: 95.767429
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/segment-presets-mexicano.test.ts:1:1013'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/segment-presets-mexicano.test.ts:90:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: divisão: cotas e arredondamento na tela, cobrança só da própria parte, sem segunda cobrança para a mesma parte
+ok 61 - divisão: cotas e arredondamento na tela, cobrança só da própria parte, sem segunda cobrança para a mesma parte
+  ---
+  duration_ms: 79.408845
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Divisão da conta: exige login; só a equipe da casa ou o comandante logado mudam; visitante e outro convidado não
+not ok 62 - Divisão da conta: exige login; só a equipe da casa ou o comandante logado mudam; visitante e outro convidado não
+  ---
+  duration_ms: 84.521233
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/tables-divisao.test.ts:1:1188'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + undefined
+    - 'byItems'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'byItems'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/tables-divisao.test.ts:63:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Garçom: lança na mesa sem virar convidado, abre a conta, pede e desfaz o fechamento, e só a equipe da casa mexe
+ok 63 - Garçom: lança na mesa sem virar convidado, abre a conta, pede e desfaz o fechamento, e só a equipe da casa mexe
+  ---
+  duration_ms: 119.771636
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Receber mesa grava venda e partes na mesma transação, sem duplicar após queda
+ok 64 - Receber mesa grava venda e partes na mesma transação, sem duplicar após queda
+  ---
+  duration_ms: 130.323962
+  type: 'test'
+  ...
+# Subtest: Mesa: B21, B22, B23 e C01 — só o caixa recebe, a venda tem que cobrir e pago vale pelo valor
+ok 65 - Mesa: B21, B22, B23 e C01 — só o caixa recebe, a venda tem que cobrir e pago vale pelo valor
+  ---
+  duration_ms: 52.265803
+  type: 'test'
+  ...
+# Subtest: Mesa: Pix pendente não paga e um Pix aprovado paga UMA parte só (B25)
+ok 66 - Mesa: Pix pendente não paga e um Pix aprovado paga UMA parte só (B25)
+  ---
+  duration_ms: 20.50385
+  type: 'test'
+  ...
+# Subtest: Mesa: dois Pix ao mesmo tempo pagam a parte UMA vez e um Pix consumido sem pagamento é recuperado
+ok 67 - Mesa: dois Pix ao mesmo tempo pagam a parte UMA vez e um Pix consumido sem pagamento é recuperado
+  ---
+  duration_ms: 25.108624
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Pedido da mesa: cada item vai para o setor do produto e o tempo estimado é o do prato mais demorado
+ok 68 - Pedido da mesa: cada item vai para o setor do produto e o tempo estimado é o do prato mais demorado
+  ---
+  duration_ms: 49.531854
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: QR da mesa: público vê só o mínimo; quem entrou (código de convidado) e a equipe da casa veem a conta
+ok 69 - QR da mesa: público vê só o mínimo; quem entrou (código de convidado) e a equipe da casa veem a conta
+  ---
+  duration_ms: 73.296516
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Pix aprovado no provedor dá baixa na mesa sozinho, sem o cliente consultar
+ok 70 - Pix aprovado no provedor dá baixa na mesa sozinho, sem o cliente consultar
+  ---
+  duration_ms: 66.929129
+  type: 'test'
+  ...
+# Subtest: cartão aprovado também dá baixa sem consulta da tela
+ok 71 - cartão aprovado também dá baixa sem consulta da tela
+  ---
+  duration_ms: 6.111765
+  type: 'test'
+  ...
+# Subtest: o pagamento do app entra no turno do Caixa aberto, uma vez só
+ok 72 - o pagamento do app entra no turno do Caixa aberto, uma vez só
+  ---
+  duration_ms: 5.283346
+  type: 'test'
+  ...
+# Subtest: rodar a rotina duas vezes não duplica o pagamento
+ok 73 - rodar a rotina duas vezes não duplica o pagamento
+  ---
+  duration_ms: 6.490666
+  type: 'test'
+  ...
+# Subtest: cobrança recusada pelo provedor vira falhou e não paga a conta
+ok 74 - cobrança recusada pelo provedor vira falhou e não paga a conta
+  ---
+  duration_ms: 6.179603
+  type: 'test'
+  ...
+# Subtest: valor ou referência divergente mantém a cobrança pendente e gera aviso
+ok 75 - valor ou referência divergente mantém a cobrança pendente e gera aviso
+  ---
+  duration_ms: 8.548046
+  type: 'test'
+  ...
+# Subtest: falha no provedor não muda a cobrança e a rotina processa as outras
+ok 76 - falha no provedor não muda a cobrança e a rotina processa as outras
+  ---
+  duration_ms: 14.844064
+  type: 'test'
+  ...
+# Subtest: uma sessão ausente espera ser restaurada mesmo quando outra sessão já está aberta
+ok 77 - uma sessão ausente espera ser restaurada mesmo quando outra sessão já está aberta
+  ---
+  duration_ms: 11.135918
+  type: 'test'
+  ...
+# Subtest: sessão que o Caixa já fechou não deixa o dinheiro pendente: a cobrança é aprovada e vai para o Financeiro
+ok 78 - sessão que o Caixa já fechou não deixa o dinheiro pendente: a cobrança é aprovada e vai para o Financeiro
+  ---
+  duration_ms: 6.108998
+  type: 'test'
+  ...
+# Subtest: reconcilia cobranças com dois dias e deixa as de mais de sete dias pendentes
+ok 79 - reconcilia cobranças com dois dias e deixa as de mais de sete dias pendentes
+  ---
+  duration_ms: 8.236029
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Saída do cliente: bloqueada com saldo, libera pago, avisa o Caixa uma vez e a mesa só sai pela equipe
+ok 80 - Saída do cliente: bloqueada com saldo, libera pago, avisa o Caixa uma vez e a mesa só sai pela equipe
+  ---
+  duration_ms: 72.386487
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# [persistence] store data loaded from DB
+# [persistence] store data loaded from DB
+# Subtest: migra o pedido legado da conta aberta, que aparece no Caixa e é baixado ao quitar
+ok 81 - migra o pedido legado da conta aberta, que aparece no Caixa e é baixado ao quitar
+  ---
+  duration_ms: 133.915931
+  type: 'test'
+  ...
+# [04:38:59.571] [33mWARN[39m (22146): [36mBaixa de estoque do pedido não aplicada[39m
+#     [35morderId[39m: "21e96a9b-a687-45f0-a841-5faf010b75d4"
+#     [35mmotivo[39m: "Produto Prato de teste não pertence à loja deste pedido"
+# [persistence] store data loaded from DB
+# Subtest: Chamados do garçom sobrevivem ao reinício da API; chamado velho de mais não volta
+ok 82 - Chamados do garçom sobrevivem ao reinício da API; chamado velho de mais não volta
+  ---
+  duration_ms: 94.268708
+  type: 'test'
+  ...
+1..82
+# tests 82
+# suites 0
+# pass 73
+# fail 9
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 44530.445869

@@ -1,0 +1,153 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-044: só o fundador exclui uma empresa, com senha, código e EXCLUIR; a empresa some de vez e as outras ficam
+not ok 1 - MIAR-SUP-044: só o fundador exclui uma empresa, com senha, código e EXCLUIR; a empresa some de vez e as outras ficam
+  ---
+  duration_ms: 82.356416
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-excluir-empresa.test.ts:1:953'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    403 !== 400
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 400
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-excluir-empresa.test.ts:47:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-045: cada supergestor abre os aplicativos da PRÓPRIA conta (mesmo e-mail); nunca os de outra pessoa
+not ok 2 - MIAR-SUP-045: cada supergestor abre os aplicativos da PRÓPRIA conta (mesmo e-mail); nunca os de outra pessoa
+  ---
+  duration_ms: 74.492417
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-meus-aplicativos.test.ts:1:910'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Ative o segundo fator (autenticador) para acessar a Supergestora.","code":"MFA_REQUIRED"}
+    
+    403 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-meus-aplicativos.test.ts:47:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: o fundador sem nenhum cadastro abre Gestor e Representante na hora, sem cadastro e sem a empresa da MIAR configurada
+not ok 3 - o fundador sem nenhum cadastro abre Gestor e Representante na hora, sem cadastro e sem a empresa da MIAR configurada
+  ---
+  duration_ms: 16.763904
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-meus-aplicativos.test.ts:1:5972'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Ative o segundo fator (autenticador) para acessar a Supergestora.","code":"MFA_REQUIRED"}
+    
+    403 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-meus-aplicativos.test.ts:119:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP: só o fundador edita, tira o acesso e exclui uma pessoa do aplicativo; excluir pede senha, código e EXCLUIR
+not ok 4 - MIAR-SUP: só o fundador edita, tira o acesso e exclui uma pessoa do aplicativo; excluir pede senha, código e EXCLUIR
+  ---
+  duration_ms: 64.518052
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-pessoas.test.ts:1:954'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    403 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-pessoas.test.ts:49:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Supergestores: só o fundador refaz o autenticador de outra pessoa, com a própria senha e código; nunca o próprio; a pessoa é desconectada e obrigada a cadastrar de novo
+not ok 5 - Supergestores: só o fundador refaz o autenticador de outra pessoa, com a própria senha e código; nunca o próprio; a pessoa é desconectada e obrigada a cadastrar de novo
+  ---
+  duration_ms: 62.538613
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-refazer-autenticador.test.ts:1:1060'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /fundador|não foi liberada/i. Input:
+    
+    'Ative o segundo fator (autenticador) para acessar a Supergestora.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: 'Ative o segundo fator (autenticador) para acessar a Supergestora.'
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-refazer-autenticador.test.ts:52:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Supergestores: só o fundador vê a lista e exclui outro supergestor, com senha, código e EXCLUIR; o fundador e a própria conta ficam
+not ok 6 - Supergestores: só o fundador vê a lista e exclui outro supergestor, com senha, código e EXCLUIR; o fundador e a própria conta ficam
+  ---
+  duration_ms: 66.861869
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-supergestores.test.ts:1:954'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Ative o segundo fator (autenticador) para acessar a Supergestora.","code":"MFA_REQUIRED"}
+    
+    403 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-supergestores.test.ts:46:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 0
+# fail 6
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5150.791247

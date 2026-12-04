@@ -1,0 +1,466 @@
+TAP version 13
+# Subtest: login repetido usa o caminho rápido e devolve a mesma identidade
+ok 1 - login repetido usa o caminho rápido e devolve a mesma identidade
+  ---
+  duration_ms: 106.119006
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: conta nova recebe plano Minha grátis com as cotas diárias e sem teste pago temporário
+ok 2 - conta nova recebe plano Minha grátis com as cotas diárias e sem teste pago temporário
+  ---
+  duration_ms: 46.237459
+  type: 'test'
+  ...
+# Subtest: durante o lançamento o Cliente aceita 300 mensagens e pausa na 301ª
+ok 3 - durante o lançamento o Cliente aceita 300 mensagens e pausa na 301ª
+  ---
+  duration_ms: 278.982937
+  type: 'test'
+  ...
+# Subtest: o plano grátis aceita dois uploads por dia e devolve uma cota se a IA falhar
+ok 4 - o plano grátis aceita dois uploads por dia e devolve uma cota se a IA falhar
+  ---
+  duration_ms: 17.127796
+  type: 'test'
+  ...
+# Subtest: uso do dia anterior não ocupa cotas do dia de Brasília atual
+ok 5 - uso do dia anterior não ocupa cotas do dia de Brasília atual
+  ---
+  duration_ms: 12.692773
+  type: 'test'
+  ...
+# Subtest: a pausa separada contra abuso ainda dispara depois de 300 usos do dia
+ok 6 - a pausa separada contra abuso ainda dispara depois de 300 usos do dia
+  ---
+  duration_ms: 264.97941
+  type: 'test'
+  ...
+# [04:28:39.775] [33mWARN[39m (8691): [36mUso intenso da MIAR AI pausado até meia-noite[39m
+#     [35mclientId[39m: "c7a4076c-9e4b-4bb4-8469-31aac105837e"
+#     [35mdia[39m: "2026-12-04"
+#     [35mmensagens[39m: 300
+# [04:28:40.073] [33mWARN[39m (8691): [36mUso intenso da MIAR AI pausado até meia-noite[39m
+#     [35mclientId[39m: "d59d02dc-c7f3-45b6-92cb-136990d45b5b"
+#     [35mdia[39m: "2027-01-21"
+#     [35mmensagens[39m: 300
+# Subtest: a reincidência em dois dias diferentes na janela de sete dias exige revisão manual
+ok 7 - a reincidência em dois dias diferentes na janela de sete dias exige revisão manual
+  ---
+  duration_ms: 280.568188
+  type: 'test'
+  ...
+# Subtest: plano pago vigente aumenta a cota e plano vencido volta ao grátis
+ok 8 - plano pago vigente aumenta a cota e plano vencido volta ao grátis
+  ---
+  duration_ms: 9.514078
+  type: 'test'
+  ...
+# [04:28:40.352] [31mERROR[39m (8691): [36mUso abusivo reincidente: conta Cliente bloqueada para revisão manual[39m
+#     [35mclientId[39m: "5a5ef241-5be3-4bc5-87df-8fd3ee858fbf"
+#     [35mdia[39m: "2027-01-21"
+#     [35mmensagens[39m: 300
+# [04:28:40.352] [31mERROR[39m (8691): [36mConta Cliente bloqueada por reincidência de uso abusivo da MIAR AI; alerta por e-mail não configurado[39m
+#     [35mclientId[39m: "5a5ef241-5be3-4bc5-87df-8fd3ee858fbf"
+#     [35mdestinatariosConfigurados[39m: 1
+#     [35mresendConfigurado[39m: false
+# Subtest: conta Cliente do fundador não tem limite nenhum; sem e-mail confirmado, vale o plano normal (MIAR-CLI-055)
+ok 9 - conta Cliente do fundador não tem limite nenhum; sem e-mail confirmado, vale o plano normal (MIAR-CLI-055)
+  ---
+  duration_ms: 185.894858
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: segmentos adultos: menor bloqueado, adulto com senha diferente, a mesma senha ou sem senha
+ok 10 - segmentos adultos: menor bloqueado, adulto com senha diferente, a mesma senha ou sem senha
+  ---
+  duration_ms: 1693.892791
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: client nickname saves on the existing account and is returned by /me
+ok 11 - client nickname saves on the existing account and is returned by /me
+  ---
+  duration_ms: 387.444756
+  type: 'test'
+  ...
+# [04:28:44.339] [32mINFO[39m (8739): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "c2c797d9-0be7-4751-9848-b88bab170f45"
+# [04:28:44.679] [32mINFO[39m (8739): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "3a82b722-cdd2-4d5e-98a8-b5b99b87a221"
+# Subtest: Cadastro do Cliente: CPF obrigatório e um telefone por conta no app (MIAR-ID-035)
+ok 12 - Cadastro do Cliente: CPF obrigatório e um telefone por conta no app (MIAR-ID-035)
+  ---
+  duration_ms: 585.85321
+  type: 'test'
+  ...
+# [04:28:44.958] [32mINFO[39m (8739): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "34433521-2088-491b-8001-527932f18a60"
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Família: o código do convite aceita traço e minúsculas e recusa o que não é código
+ok 13 - Família: o código do convite aceita traço e minúsculas e recusa o que não é código
+  ---
+  duration_ms: 0.579816
+  type: 'test'
+  ...
+# Subtest: Família: história protegida sai da cópia com as conversas dela
+ok 14 - Família: história protegida sai da cópia com as conversas dela
+  ---
+  duration_ms: 0.638018
+  type: 'test'
+  ...
+# Subtest: Família: convite, aceite, cópia protegida, maioridade e encerramento, sempre conferidos no servidor
+not ok 15 - Família: convite, aceite, cópia protegida, maioridade e encerramento, sempre conferidos no servidor
+  ---
+  duration_ms: 228.992245
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/familia.test.ts:1:2383'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      [
+        'acao',
+        'adolescente_id',
+        'ator_id',
+    +   'consentimento_saude_id',
+        'convite_id',
+        'created_at',
+        'id',
+        'ligacao_id',
+    +   'registro_saude_id',
+        'responsavel_id',
+        'tamanho_bytes',
+        'visto_em'
+      ]
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: 'acao'
+    1: 'adolescente_id'
+    2: 'ator_id'
+    3: 'convite_id'
+    4: 'created_at'
+    5: 'id'
+    6: 'ligacao_id'
+    7: 'responsavel_id'
+    8: 'tamanho_bytes'
+    9: 'visto_em'
+  actual:
+    0: 'acao'
+    1: 'adolescente_id'
+    2: 'ator_id'
+    3: 'consentimento_saude_id'
+    4: 'convite_id'
+    5: 'created_at'
+    6: 'id'
+    7: 'ligacao_id'
+    8: 'registro_saude_id'
+    9: 'responsavel_id'
+    10: 'tamanho_bytes'
+    11: 'visto_em'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/familia.test.ts:172:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: chegadas usam QR assinado, autenticação real, apelido, atribuição atômica e isolamento tenant
+not ok 16 - chegadas usam QR assinado, autenticação real, apelido, atribuição atômica e isolamento tenant
+  ---
+  duration_ms: 245.156849
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-arrivals.test.ts:1:1568'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-arrivals.test.ts:154:14)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Cliente grátis recebe aviso simples e sem oferta na mensagem seguinte à cota do dia
+ok 17 - Cliente grátis recebe aviso simples e sem oferta na mensagem seguinte à cota do dia # SKIP
+  ---
+  duration_ms: 0.416882
+  type: 'test'
+  ...
+# Subtest: a cota de mensagens também vale no chat nutricional do Cliente
+ok 18 - a cota de mensagens também vale no chat nutricional do Cliente # SKIP
+  ---
+  duration_ms: 0.070655
+  type: 'test'
+  ...
+# Subtest: Cliente grátis recebe aviso sem oferta ao exceder dois anexos e não perde mensagem
+ok 19 - Cliente grátis recebe aviso sem oferta ao exceder dois anexos e não perde mensagem
+  ---
+  duration_ms: 71.450222
+  type: 'test'
+  ...
+# [04:28:49.129] [32mINFO[39m (8809): [36mMIAR AI/Gemini: modelos que a chave aceita[39m
+#     [35mmodelos[39m: [
+#       "gemini-2.5-flash"
+#     ]
+# Subtest: Cliente usa chave da plataforma; Gestor ignora chave pessoal antiga; sem chave global usa ambiente
+not ok 20 - Cliente usa chave da plataforma; Gestor ignora chave pessoal antiga; sem chave global usa ambiente
+  ---
+  duration_ms: 71.070384
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/mia-limites.test.ts:1:6225'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/mia-limites.test.ts:192:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Notificações: cadastrar funcionário pela rota avisa Supergestora, dono e representante
+ok 21 - Notificações: cadastrar funcionário pela rota avisa Supergestora, dono e representante
+  ---
+  duration_ms: 980.348272
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Registration verification email failed Error: Resend não está configurado
+#     at sendRegistrationVerificationEmail (/home/user/miar-ai-gl/api-server/src/routes/auth.ts:175:31)
+#     at <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/auth.ts:1073:11)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+# Subtest: Notificações: o cadastro concluído de Gestor e de Cliente avisa a Supergestora; cadastro sem e-mail confirmado não
+ok 22 - Notificações: o cadastro concluído de Gestor e de Cliente avisa a Supergestora; cadastro sem e-mail confirmado não
+  ---
+  duration_ms: 2139.020945
+  type: 'test'
+  ...
+# [04:28:52.548] [32mINFO[39m (8861): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "a64b5fd1-8476-4c69-884b-90f4a685b9ac"
+# [04:28:52.823] [32mINFO[39m (8861): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "e81070c8-25ca-4815-84df-e79bb6456b8b"
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Notificações da Família: convite aceito, push só no aparelho certo e encerramento
+ok 23 - Notificações da Família: convite aceito, push só no aparelho certo e encerramento
+  ---
+  duration_ms: 1651.030575
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Notificações: a função controla quem recebe, consulta e marca como lido o aviso da Supergestora
+ok 24 - Notificações: a função controla quem recebe, consulta e marca como lido o aviso da Supergestora
+  ---
+  duration_ms: 1484.057113
+  type: 'test'
+  ...
+# [04:28:57.004] [31mERROR[39m (8909): [36mFalha ao enviar alerta de tentativa fora da Supergestora[39m
+#     [35maccountId[39m: "1586466c-e5f0-4651-8457-bbbab4abce50"
+#     [35mpath[39m: "/orders"
+#     err: {
+#       "type": "Error",
+#       "message": "Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).",
+#       "stack":
+#           Error: Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).
+#               at enviarAlertaDeSeguranca (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:183:11)
+#               at alertarAcessoProtegidoSupergestora (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:222:9)
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/index.ts:201:7)
+#     }
+# [04:28:57.009] [31mERROR[39m (8909): [36mFalha ao enviar alerta de tentativa fora da Supergestora[39m
+#     [35maccountId[39m: "1586466c-e5f0-4651-8457-bbbab4abce50"
+#     [35mpath[39m: "/hotelaria/hospedes"
+#     err: {
+#       "type": "Error",
+#       "message": "Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).",
+#       "stack":
+#           Error: Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).
+#               at enviarAlertaDeSeguranca (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:183:11)
+#               at alertarAcessoProtegidoSupergestora (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:222:9)
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/index.ts:201:7)
+#     }
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Notificações: criar, receber em tempo real, push com app fechado, permissões e eventos
+ok 25 - Notificações: criar, receber em tempo real, push com app fechado, permissões e eventos
+  ---
+  duration_ms: 1296.267081
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Push nativo registra, atualiza, vincula, entrega sem duplicar e remove o aparelho
+ok 26 - Push nativo registra, atualiza, vincula, entrega sem duplicar e remove o aparelho
+  ---
+  duration_ms: 844.078772
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Sex shop: Caixa vende pelo balcão, baixa o estoque e respeita o sigilo de quem acumula cargos
+not ok 27 - Sex shop: Caixa vende pelo balcão, baixa o estoque e respeita o sigilo de quem acumula cargos
+  ---
+  duration_ms: 640.598832
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/sexshop-caixa.test.ts:1:360'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/sexshop-caixa.test.ts:47:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Sex shop: jornada cadastro → compra → estoque → sigilo → cancelamento
+not ok 28 - Sex shop: jornada cadastro → compra → estoque → sigilo → cancelamento
+  ---
+  duration_ms: 816.970046
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/sexshop-jornada.test.ts:1:393'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua sua autenticação.","code":"MFA_REQUIRED"}
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/sexshop-jornada.test.ts:62:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Sex shop: menor, sem login e sem data de nascimento não abrem catálogo, mesas nem pré-pedido; status público não vaza itens
+ok 29 - Sex shop: menor, sem login e sem data de nascimento não abrem catálogo, mesas nem pré-pedido; status público não vaza itens
+  ---
+  duration_ms: 784.332206
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Sex Shop: vitrine pública não vaza produto adulto
+    # Subtest: busca sem login não casa produto adulto
+    ok 1 - busca sem login não casa produto adulto
+      ---
+      duration_ms: 23.875406
+      type: 'test'
+      ...
+    # Subtest: busca por menor não casa produto adulto
+    ok 2 - busca por menor não casa produto adulto
+      ---
+      duration_ms: 7.404312
+      type: 'test'
+      ...
+    # Subtest: busca por maior de 18 mostra produto adulto
+    ok 3 - busca por maior de 18 mostra produto adulto
+      ---
+      duration_ms: 4.926757
+      type: 'test'
+      ...
+    # Subtest: busca por produto comum sem login continua igual
+    ok 4 - busca por produto comum sem login continua igual
+      ---
+      duration_ms: 2.640855
+      type: 'test'
+      ...
+    # Subtest: loja adulta continua aparecendo pelo nome
+    ok 5 - loja adulta continua aparecendo pelo nome
+      ---
+      duration_ms: 2.64546
+      type: 'test'
+      ...
+    # Subtest: Top 10 exclui loja adulta com ou sem login
+    ok 6 - Top 10 exclui loja adulta com ou sem login
+      ---
+      duration_ms: 7.93931
+      type: 'test'
+      ...
+    # Subtest: fotos adultas exigem porta de 18 e equipe pode ver
+    ok 7 - fotos adultas exigem porta de 18 e equipe pode ver
+      ---
+      duration_ms: 9.831384
+      type: 'test'
+      ...
+    # Subtest: foto de produto comum continua pública
+    ok 8 - foto de produto comum continua pública
+      ---
+      duration_ms: 1.681991
+      type: 'test'
+      ...
+    # Subtest: descrição Pix adulta é genérica e comum mantém o nome
+    ok 9 - descrição Pix adulta é genérica e comum mantém o nome
+      ---
+      duration_ms: 0.155478
+      type: 'test'
+      ...
+    # Subtest: feed sem login não mostra publicação adulta
+    ok 10 - feed sem login não mostra publicação adulta
+      ---
+      duration_ms: 1.863727
+      type: 'test'
+      ...
+    # Subtest: feed não mostra publicação adulta para menor
+    ok 11 - feed não mostra publicação adulta para menor
+      ---
+      duration_ms: 2.032796
+      type: 'test'
+      ...
+    # Subtest: feed mostra publicação adulta para maior de 18
+    ok 12 - feed mostra publicação adulta para maior de 18
+      ---
+      duration_ms: 1.792257
+      type: 'test'
+      ...
+    # Subtest: feed de loja comum continua igual
+    ok 13 - feed de loja comum continua igual
+      ---
+      duration_ms: 1.231141
+      type: 'test'
+      ...
+    1..13
+ok 30 - Sex Shop: vitrine pública não vaza produto adulto
+  ---
+  duration_ms: 712.090267
+  type: 'test'
+  ...
+1..30
+# tests 43
+# suites 0
+# pass 36
+# fail 5
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 28250.035667

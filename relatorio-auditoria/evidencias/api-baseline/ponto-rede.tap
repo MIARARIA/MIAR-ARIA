@@ -1,0 +1,273 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: dono configura IPv4, IPv6 e CIDR por empresa e o banco guarda a lista
+not ok 1 - dono configura IPv4, IPv6 e CIDR por empresa e o banco guarda a lista
+  ---
+  duration_ms: 61.440876
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:9:1928'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    configurarRede (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:103:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:118:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: lista inválida ou acima de 20 é recusada e meu IP só inclui a origem resolvida
+not ok 2 - lista inválida ou acima de 20 é recusada e meu IP só inclui a origem resolvida
+  ---
+  duration_ms: 12.848076
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:9:2689'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    configurarRede (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:103:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:130:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: edição genérica de configurações preserva a lista validada do ponto
+not ok 3 - edição genérica de configurações preserva a lista validada do ponto
+  ---
+  duration_ms: 8.880775
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:9:3675'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    configurarRede (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:103:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:149:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: funcionário e gerente delegado não configuram a rede nem emitem liberação
+not ok 4 - funcionário e gerente delegado não configuram a rede nem emitem liberação
+  ---
+  duration_ms: 45.826045
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:9:4256'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    
+    undefined !== []
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:167:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: IPs permitidos batem ponto por endereço exato ou prefixo, em IPv4 e IPv6
+not ok 5 - IPs permitidos batem ponto por endereço exato ou prefixo, em IPv4 e IPv6
+  ---
+  duration_ms: 8.188481
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:9:4963'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    configurarRede (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:103:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:172:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: IP fora da rede recebe 403 sem batida, mesmo com endereço permitido à esquerda no cabeçalho
+not ok 6 - IP fora da rede recebe 403 sem batida, mesmo com endereço permitido à esquerda no cabeçalho
+  ---
+  duration_ms: 8.850386
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:9:5609'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    configurarRede (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:103:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:186:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Render exige IP encaminhado e conexão direta usa o IP do socket
+not ok 7 - Render exige IP encaminhado e conexão direta usa o IP do socket
+  ---
+  duration_ms: 5.263797
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:9:6253'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    configurarRede (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:103:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:199:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: lista ausente ou vazia mantém a batida sem restrição
+not ok 8 - lista ausente ou vazia mantém a batida sem restrição
+  ---
+  duration_ms: 12.203522
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:9:7183'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    configurarRede (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:103:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:222:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: liberação assinada vale duas horas e marca a batida fora da rede no PostgreSQL
+not ok 9 - liberação assinada vale duas horas e marca a batida fora da rede no PostgreSQL
+  ---
+  duration_ms: 5.852752
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:9:7679'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    configurarRede (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:103:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:232:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: código de outra empresa, vencido ou de outra finalidade não libera a batida
+not ok 10 - código de outra empresa, vencido ou de outra finalidade não libera a batida
+  ---
+  duration_ms: 6.977879
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:9:8728'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    configurarRede (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:103:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:255:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: toque repetido em 10 segundos devolve a mesma batida e grava uma só
+not ok 11 - toque repetido em 10 segundos devolve a mesma batida e grava uma só
+  ---
+  duration_ms: 4.381725
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:9:9633'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    configurarRede (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:103:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/ponto-rede.test.ts:272:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 0
+# fail 11
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1751.247584

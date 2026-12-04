@@ -1,0 +1,23 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: tracking usa o estado real de pedido_cancelamentos para o cliente
+ok 1 - tracking usa o estado real de pedido_cancelamentos para o cliente
+  ---
+  duration_ms: 150.188525
+  type: 'test'
+  ...
+# Subtest: MIAR-CLI-051: cancelar compra com motivo, loja avisada, devolução separada e lembrete só para a mesma pessoa
+ok 2 - MIAR-CLI-051: cancelar compra com motivo, loja avisada, devolução separada e lembrete só para a mesma pessoa
+  ---
+  duration_ms: 78.085201
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1489.269094

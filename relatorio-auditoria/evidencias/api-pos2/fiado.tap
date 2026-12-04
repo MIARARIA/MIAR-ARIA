@@ -1,0 +1,42 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: mesmo pagamento de fiado repetido abate uma vez
+ok 1 - mesmo pagamento de fiado repetido abate uma vez
+  ---
+  duration_ms: 115.087833
+  type: 'test'
+  ...
+# Subtest: duas parcelas legítimas do mesmo valor usam IDs diferentes
+ok 2 - duas parcelas legítimas do mesmo valor usam IDs diferentes
+  ---
+  duration_ms: 43.379897
+  type: 'test'
+  ...
+# Subtest: reenvio após a resposta se perder na rede mantém um único abatimento
+ok 3 - reenvio após a resposta se perder na rede mantém um único abatimento
+  ---
+  duration_ms: 48.325826
+  type: 'test'
+  ...
+# Subtest: duas solicitações simultâneas com o mesmo ID abatem uma vez
+ok 4 - duas solicitações simultâneas com o mesmo ID abatem uma vez
+  ---
+  duration_ms: 36.698346
+  type: 'test'
+  ...
+# [persistence] store data loaded from DB
+# Subtest: reenvio depois de reiniciar o servidor usa o snapshot persistido
+ok 5 - reenvio depois de reiniciar o servidor usa o snapshot persistido
+  ---
+  duration_ms: 66.229103
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1604.22031

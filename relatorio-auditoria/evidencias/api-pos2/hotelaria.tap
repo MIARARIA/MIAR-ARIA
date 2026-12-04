@@ -1,0 +1,674 @@
+TAP version 13
+# Subtest: o dia vale no fuso do motel, não em UTC
+ok 1 - o dia vale no fuso do motel, não em UTC
+  ---
+  duration_ms: 12.205968
+  type: 'test'
+  ...
+# Subtest: segunda a quinta são dia comum; sexta, sábado e domingo são fim de semana
+ok 2 - segunda a quinta são dia comum; sexta, sábado e domingo são fim de semana
+  ---
+  duration_ms: 0.400252
+  type: 'test'
+  ...
+# Subtest: feriado ganha do fim de semana e do dia comum
+ok 3 - feriado ganha do fim de semana e do dia comum
+  ---
+  duration_ms: 0.276925
+  type: 'test'
+  ...
+# Subtest: preço do dia: cada tipo usa o seu; sem preço próprio, cai para o comum
+ok 4 - preço do dia: cada tipo usa o seu; sem preço próprio, cai para o comum
+  ---
+  duration_ms: 0.15842
+  type: 'test'
+  ...
+# Subtest: validação do calendário: fuso, dias e feriados
+ok 5 - validação do calendário: fuso, dias e feriados
+  ---
+  duration_ms: 1.249431
+  type: 'test'
+  ...
+# Subtest: dentro do pacote: só o preço do pacote, e mostra o tempo restante
+ok 6 - dentro do pacote: só o preço do pacote, e mostra o tempo restante
+  ---
+  duration_ms: 0.917828
+  type: 'test'
+  ...
+# Subtest: a tolerância não cobra: 10 minutos depois do fim ainda é o preço do pacote
+ok 7 - a tolerância não cobra: 10 minutos depois do fim ainda é o preço do pacote
+  ---
+  duration_ms: 0.16282
+  type: 'test'
+  ...
+# Subtest: passou da tolerância: a primeira hora adicional entra, e depois uma por hora começada
+ok 8 - passou da tolerância: a primeira hora adicional entra, e depois uma por hora começada
+  ---
+  duration_ms: 0.133026
+  type: 'test'
+  ...
+# Subtest: o consumo soma ao total do pacote
+ok 9 - o consumo soma ao total do pacote
+  ---
+  duration_ms: 0.121712
+  type: 'test'
+  ...
+# Subtest: sem pacote continua como sempre: períodos começados vezes o valor
+ok 10 - sem pacote continua como sempre: períodos começados vezes o valor
+  ---
+  duration_ms: 0.223172
+  type: 'test'
+  ...
+# Subtest: hora de entrada no futuro (relógio) não gera valor negativo
+ok 11 - hora de entrada no futuro (relógio) não gera valor negativo
+  ---
+  duration_ms: 0.110342
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: o contexto de Hotelaria da MIAR AI contém apenas indicadores agregados
+ok 12 - o contexto de Hotelaria da MIAR AI contém apenas indicadores agregados
+  ---
+  duration_ms: 10.161137
+  type: 'test'
+  ...
+# Subtest: somente proprietário ou gerente autenticado em Hotelaria recebe o resumo
+ok 13 - somente proprietário ou gerente autenticado em Hotelaria recebe o resumo
+  ---
+  duration_ms: 0.169624
+  type: 'test'
+  ...
+# Subtest: MIAR AI recebe apenas agregados de Hotelaria da própria empresa
+ok 14 - MIAR AI recebe apenas agregados de Hotelaria da própria empresa
+  ---
+  duration_ms: 85.625042
+  type: 'test'
+  ...
+# Subtest: pacote válido: nome, duração e preço em centavos
+ok 15 - pacote válido: nome, duração e preço em centavos
+  ---
+  duration_ms: 1.134248
+  type: 'test'
+  ...
+# Subtest: recusa nome vazio, duração fora da faixa, preço zero e tolerância absurda
+ok 16 - recusa nome vazio, duração fora da faixa, preço zero e tolerância absurda
+  ---
+  duration_ms: 0.129883
+  type: 'test'
+  ...
+# Subtest: alteração parcial só valida o que veio; sem tipo = vale para todas as suítes
+ok 17 - alteração parcial só valida o que veio; sem tipo = vale para todas as suítes
+  ---
+  duration_ms: 0.088239
+  type: 'test'
+  ...
+# Subtest: a estadia guarda uma cópia do pacote e sem pacote fica vazia
+ok 18 - a estadia guarda uma cópia do pacote e sem pacote fica vazia
+  ---
+  duration_ms: 0.162213
+  type: 'test'
+  ...
+# Subtest: preço de fim de semana e de feriado: opcionais, positivos, e vazio limpa
+ok 19 - preço de fim de semana e de feriado: opcionais, positivos, e vazio limpa
+  ---
+  duration_ms: 0.170456
+  type: 'test'
+  ...
+# Subtest: o extra do cardápio autorizado pelo valor listado já fica combinado
+ok 20 - o extra do cardápio autorizado pelo valor listado já fica combinado
+  ---
+  duration_ms: 0.927068
+  type: 'test'
+  ...
+# Subtest: valor novo ou pedido especial só vira proposta: o Cliente precisa aceitar
+ok 21 - valor novo ou pedido especial só vira proposta: o Cliente precisa aceitar
+  ---
+  duration_ms: 0.160538
+  type: 'test'
+  ...
+# Subtest: recusar sempre vale; pedido encerrado não muda mais
+ok 22 - recusar sempre vale; pedido encerrado não muda mais
+  ---
+  duration_ms: 0.117695
+  type: 'test'
+  ...
+# Subtest: o Cliente só aceita ou recusa uma proposta; cancelar vale até o check-in
+ok 23 - o Cliente só aceita ou recusa uma proposta; cancelar vale até o check-in
+  ---
+  duration_ms: 0.143835
+  type: 'test'
+  ...
+# Subtest: as entradas são validadas
+ok 24 - as entradas são validadas
+  ---
+  duration_ms: 0.228361
+  type: 'test'
+  ...
+# Subtest: produção exige chave própria e forte para assinar QR
+ok 25 - produção exige chave própria e forte para assinar QR
+  ---
+  duration_ms: 1.059378
+  type: 'test'
+  ...
+# Subtest: desenvolvimento mantém fallback local e aceita chave configurada
+ok 26 - desenvolvimento mantém fallback local e aceita chave configurada
+  ---
+  duration_ms: 0.114029
+  type: 'test'
+  ...
+# Subtest: sem regras novas a conta é a mesma de antes (pacote e suíte por hora)
+ok 27 - sem regras novas a conta é a mesma de antes (pacote e suíte por hora)
+  ---
+  duration_ms: 1.1447
+  type: 'test'
+  ...
+# Subtest: suíte sem pacote com tolerância de 10 min: 1h10 ainda é 1 hora; 1h11 vira 2; 2h10 ainda 2
+ok 28 - suíte sem pacote com tolerância de 10 min: 1h10 ainda é 1 hora; 1h11 vira 2; 2h10 ainda 2
+  ---
+  duration_ms: 1.234124
+  type: 'test'
+  ...
+# Subtest: recepção decide: só entra o extra que a recepção aprovou
+ok 29 - recepção decide: só entra o extra que a recepção aprovou
+  ---
+  duration_ms: 0.158741
+  type: 'test'
+  ...
+# Subtest: solicitar saída para a cobrança extra (só quando o gestor marcou)
+ok 30 - solicitar saída para a cobrança extra (só quando o gestor marcou)
+  ---
+  duration_ms: 0.098063
+  type: 'test'
+  ...
+# Subtest: o gestor escolhe cada opção; valores errados são recusados; o que não veio fica como estava
+ok 31 - o gestor escolhe cada opção; valores errados são recusados; o que não veio fica como estava
+  ---
+  duration_ms: 0.864953
+  type: 'test'
+  ...
+# Subtest: exemplo do dono: pacote de 2h às 20:00, tolerância 10, aviso 5 min antes; horários e textos
+ok 32 - exemplo do dono: pacote de 2h às 20:00, tolerância 10, aviso 5 min antes; horários e textos
+  ---
+  duration_ms: 16.443069
+  type: 'test'
+  ...
+# Subtest: Hotelaria expõe catálogo completo e tipos oficiais
+ok 33 - Hotelaria expõe catálogo completo e tipos oficiais
+  ---
+  duration_ms: 0.718318
+  type: 'test'
+  ...
+# Subtest: Privacidade do hóspede é filtrada no backend por papel
+ok 34 - Privacidade do hóspede é filtrada no backend por papel
+  ---
+  duration_ms: 0.187556
+  type: 'test'
+  ...
+# Subtest: Cargos de hotelaria incluem áreas e nome livre
+ok 35 - Cargos de hotelaria incluem áreas e nome livre
+  ---
+  duration_ms: 0.180581
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-PES-023: contrato, adiantamento e custo da equipe, só para o dono
+ok 36 - MIAR-PES-023: contrato, adiantamento e custo da equipe, só para o dono
+  ---
+  duration_ms: 127.282847
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-029: apagar unidade arquiva sem perder o histórico
+ok 37 - MIAR-HOS-029: apagar unidade arquiva sem perder o histórico
+  ---
+  duration_ms: 186.403483
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Dados do hóspede cifrados e fora da busca do cadastro (MIAR-HOS-042)
+ok 38 - Dados do hóspede cifrados e fora da busca do cadastro (MIAR-HOS-042)
+  ---
+  duration_ms: 170.708021
+  type: 'test'
+  ...
+# [04:47:53.488] [33mWARN[39m (6996): [36mDado do hóspede não abriu[39m
+#     [35mcampo[39m: "cpf"
+#     [35merro[39m: "Unsupported state or unable to authenticate data"
+# [04:47:53.495] [33mWARN[39m (6996): [36mDado do hóspede não abriu[39m
+#     [35mcampo[39m: "cpf"
+#     [35merro[39m: "Unsupported state or unable to authenticate data"
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Bloquear cliente: some para ele, tudo novo é recusado, os outros não mudam (MIAR-CLI-056)
+ok 39 - Bloquear cliente: some para ele, tudo novo é recusado, os outros não mudam (MIAR-CLI-056)
+  ---
+  duration_ms: 346.355255
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Financeiro: despesa com comprovante, só o gestor, isolada por empresa, lucro correto
+ok 40 - Financeiro: despesa com comprovante, só o gestor, isolada por empresa, lucro correto
+  ---
+  duration_ms: 306.637485
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Devolução em dinheiro com turno aberto: 200 idempotente em efeitos, registra sangria e outflow no ledger
+ok 41 - Devolução em dinheiro com turno aberto: 200 idempotente em efeitos, registra sangria e outflow no ledger
+  ---
+  duration_ms: 221.060388
+  type: 'test'
+  ...
+# Subtest: Devolução via pix (sem gaveta): 200 registra outflow no ledger e 403 para camareira
+ok 42 - Devolução via pix (sem gaveta): 200 registra outflow no ledger e 403 para camareira
+  ---
+  duration_ms: 70.609071
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Editar quarto: número, tipo, cobrança e manutenção (MIAR-HOS-040)
+ok 43 - Editar quarto: número, tipo, cobrança e manutenção (MIAR-HOS-040)
+  ---
+  duration_ms: 239.666398
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Hospedagem do check-in ao check-out: chegada antecipada, vistoria e suíte só liberada depois da saída
+ok 44 - Hospedagem do check-in ao check-out: chegada antecipada, vistoria e suíte só liberada depois da saída
+  ---
+  duration_ms: 293.024324
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Cardápio, Vou agora, chat da hospedagem e dinheiro recolhido (com quem recebeu)
+ok 45 - Cardápio, Vou agora, chat da hospedagem e dinheiro recolhido (com quem recebeu)
+  ---
+  duration_ms: 400.412911
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Hóspede que passou da hora: a suíte não é vendida para agora e volta a ficar livre na saída (MIAR-HOS-036)
+ok 46 - Hóspede que passou da hora: a suíte não é vendida para agora e volta a ficar livre na saída (MIAR-HOS-036)
+  ---
+  duration_ms: 341.671855
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Identificação do hóspede: completo, só apelido e sem identificação (MIAR-HOS-041)
+ok 47 - Identificação do hóspede: completo, só apelido e sem identificação (MIAR-HOS-041)
+  ---
+  duration_ms: 295.97008
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-018: convite mostra enviado e aberto; QR da entrada registra a impressão; outra empresa não mexe
+ok 48 - MIAR-HOS-018: convite mostra enviado e aberto; QR da entrada registra a impressão; outra empresa não mexe
+  ---
+  duration_ms: 230.775867
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-026: itens do pacote vêm dos extras da loja
+ok 49 - MIAR-HOS-026: itens do pacote vêm dos extras da loja
+  ---
+  duration_ms: 279.620126
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: pagamento Pix confirmado pela manutenção paga a estada sem consultar a tela
+ok 50 - pagamento Pix confirmado pela manutenção paga a estada sem consultar a tela
+  ---
+  duration_ms: 110.422471
+  type: 'test'
+  ...
+# Subtest: pagamento do app entra no turno do Caixa aberto, uma vez só
+ok 51 - pagamento do app entra no turno do Caixa aberto, uma vez só
+  ---
+  duration_ms: 13.130204
+  type: 'test'
+  ...
+# Subtest: pagamento do app já aprovado, de antes do turno abrir no sistema, entra no turno aberto na próxima rodada
+ok 52 - pagamento do app já aprovado, de antes do turno abrir no sistema, entra no turno aberto na próxima rodada
+  ---
+  duration_ms: 13.013207
+  type: 'test'
+  ...
+# Subtest: dinheiro no Caixa seguido de Pix registra somente o excedente como devolução
+ok 53 - dinheiro no Caixa seguido de Pix registra somente o excedente como devolução
+  ---
+  duration_ms: 21.035515
+  type: 'test'
+  ...
+# Subtest: duas cobranças excedentes acumulam o valor a devolver
+ok 54 - duas cobranças excedentes acumulam o valor a devolver
+  ---
+  duration_ms: 23.859649
+  type: 'test'
+  ...
+# Subtest: a mesma cobrança processada duas vezes só cria um pagamento
+ok 55 - a mesma cobrança processada duas vezes só cria um pagamento
+  ---
+  duration_ms: 14.708634
+  type: 'test'
+  ...
+# Subtest: provedor fora do ar mantém a cobrança pendente e a manutenção continua
+ok 56 - provedor fora do ar mantém a cobrança pendente e a manutenção continua
+  ---
+  duration_ms: 10.624128
+  type: 'test'
+  ...
+# Subtest: valor confirmado diferente não grava pagamento nem aprova a cobrança
+ok 57 - valor confirmado diferente não grava pagamento nem aprova a cobrança
+  ---
+  duration_ms: 9.074142
+  type: 'test'
+  ...
+# Subtest: cobrança antiga ainda é reconciliada dentro da janela de 24 horas
+ok 58 - cobrança antiga ainda é reconciliada dentro da janela de 24 horas
+  ---
+  duration_ms: 15.274621
+  type: 'test'
+  ...
+# Subtest: uma falha de uma cobrança não impede a aprovação das demais
+ok 59 - uma falha de uma cobrança não impede a aprovação das demais
+  ---
+  duration_ms: 16.803299
+  type: 'test'
+  ...
+# Subtest: cobrança confirmada depois do check-out ainda grava o pagamento e o valor a devolver
+ok 60 - cobrança confirmada depois do check-out ainda grava o pagamento e o valor a devolver
+  ---
+  duration_ms: 17.897966
+  type: 'test'
+  ...
+# Subtest: pagamento normal pelo app continua registrado na auditoria
+ok 61 - pagamento normal pelo app continua registrado na auditoria
+  ---
+  duration_ms: 17.104797
+  type: 'test'
+  ...
+# [04:48:11.018] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-83a5f87e-8748-45b7-af22-a5c51124063c"
+#     error: {}
+# [04:48:11.025] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-83a5f87e-8748-45b7-af22-a5c51124063c"
+#     error: {}
+# [04:48:11.027] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-eb297b8d-4cc6-40f1-853b-7870cf36ccc2"
+#     error: {}
+# [04:48:11.041] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-83a5f87e-8748-45b7-af22-a5c51124063c"
+#     error: {}
+# [04:48:11.042] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-eb297b8d-4cc6-40f1-853b-7870cf36ccc2"
+#     error: {}
+# [04:48:11.051] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-83a5f87e-8748-45b7-af22-a5c51124063c"
+#     error: {}
+# [04:48:11.052] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-eb297b8d-4cc6-40f1-853b-7870cf36ccc2"
+#     error: {}
+# [04:48:11.059] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-8432184b-e8cc-4028-b864-24cbd9f5fa11"
+#     error: {}
+# [04:48:11.068] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-83a5f87e-8748-45b7-af22-a5c51124063c"
+#     error: {}
+# [04:48:11.070] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-eb297b8d-4cc6-40f1-853b-7870cf36ccc2"
+#     error: {}
+# [04:48:11.071] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-8432184b-e8cc-4028-b864-24cbd9f5fa11"
+#     error: {}
+# [04:48:11.084] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-83a5f87e-8748-45b7-af22-a5c51124063c"
+#     error: {}
+# [04:48:11.086] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-eb297b8d-4cc6-40f1-853b-7870cf36ccc2"
+#     error: {}
+# [04:48:11.088] [33mWARN[39m (7191): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-8432184b-e8cc-4028-b864-24cbd9f5fa11"
+#     error: {}
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Pedidos do quarto vão para quem o gestor definiu e o cliente informa como vai pagar
+ok 62 - Pedidos do quarto vão para quem o gestor definiu e o cliente informa como vai pagar
+  ---
+  duration_ms: 357.453762
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-023: pedidos antecipados com autorização do gestor, proposta aceita pelo Cliente e lançamento no check-in
+ok 63 - MIAR-HOS-023: pedidos antecipados com autorização do gestor, proposta aceita pelo Cliente e lançamento no check-in
+  ---
+  duration_ms: 400.602603
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Porta dos 18 anos: reserva pelo app e QR da entrada recusam menor e quem não informou o nascimento
+ok 64 - Porta dos 18 anos: reserva pelo app e QR da entrada recusam menor e quem não informou o nascimento
+  ---
+  duration_ms: 429.7133
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-009: recepção, Caixa e camareira só veem apelido em todas as rotas; gestor vê o real e fica auditado
+ok 65 - MIAR-HOS-009: recepção, Caixa e camareira só veem apelido em todas as rotas; gestor vê o real e fica auditado
+  ---
+  duration_ms: 319.148089
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: quarto sozinho, sem segmento de hospedagem, não faz Recepção
+ok 66 - quarto sozinho, sem segmento de hospedagem, não faz Recepção
+  ---
+  duration_ms: 0.763789
+  type: 'test'
+  ...
+# Subtest: motel, hotel e pousada abrem a Recepção mesmo sem suíte na loja do funcionário
+ok 67 - motel, hotel e pousada abrem a Recepção mesmo sem suíte na loja do funcionário
+  ---
+  duration_ms: 0.225703
+  type: 'test'
+  ...
+# Subtest: restaurante sem suítes continua abrindo o Caixa com Mesas
+ok 68 - restaurante sem suítes continua abrindo o Caixa com Mesas
+  ---
+  duration_ms: 0.160403
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Recepção do recepcionista: contexto, sigilo e manutenção do quarto (MIAR-HOS-043)
+ok 69 - Recepção do recepcionista: contexto, sigilo e manutenção do quarto (MIAR-HOS-043)
+  ---
+  duration_ms: 205.019588
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Recusar reserva: libera a vaga, o cliente vê o motivo, o sinal não some (MIAR-HOS-039)
+ok 70 - Recusar reserva: libera a vaga, o cliente vê o motivo, o sinal não some (MIAR-HOS-039)
+  ---
+  duration_ms: 225.922493
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Regras de tempo do gestor: configurar, copiar na entrada, recepção decide, avisos uma vez só (MIAR-HOS-037)
+ok 71 - Regras de tempo do gestor: configurar, copiar na entrada, recepção decide, avisos uma vez só (MIAR-HOS-037)
+  ---
+  duration_ms: 309.038684
+  type: 'test'
+  ...
+# Subtest: Pacote: regras salvas; pacote antigo continua mostrando a tolerância na reserva (MIAR-HOS-037)
+ok 72 - Pacote: regras salvas; pacote antigo continua mostrando a tolerância na reserva (MIAR-HOS-037)
+  ---
+  duration_ms: 27.080948
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Reserva pelo app: mudar horário e horas, Cheguei, aviso com resposta e pagar antes (MIAR-HOS-047)
+ok 73 - Reserva pelo app: mudar horário e horas, Cheguei, aviso com resposta e pagar antes (MIAR-HOS-047)
+  ---
+  duration_ms: 400.217346
+  type: 'test'
+  ...
+# Subtest: Pix automático da reserva: cria, consulta, confirma o sinal e é idempotente
+ok 74 - Pix automático da reserva: cria, consulta, confirma o sinal e é idempotente
+  ---
+  duration_ms: 117.24045
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-032: pacote na reserva feita na recepção
+ok 75 - MIAR-HOS-032: pacote na reserva feita na recepção
+  ---
+  duration_ms: 171.460111
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Reserva sem pacote: vagas reais e preço da suíte (por hora × horas, diária)
+ok 76 - Reserva sem pacote: vagas reais e preço da suíte (por hora × horas, diária)
+  ---
+  duration_ms: 358.986863
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Bloco 2: reserva do Cliente calcula preço, protege vaga, aplica políticas e preserva apelido
+ok 77 - Bloco 2: reserva do Cliente calcula preço, protege vaga, aplica políticas e preserva apelido
+  ---
+  duration_ms: 705.986403
+  type: 'test'
+  ...
+# Subtest: Hotelaria: capacidade, acompanhante, cama, locker e ocupação são controlados no check-in
+ok 78 - Hotelaria: capacidade, acompanhante, cama, locker e ocupação são controlados no check-in
+  ---
+  duration_ms: 108.596116
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Reserva segura suíte, serializa concorrência, bloqueia chegadas, permite troca e libera cancelamento
+ok 79 - Reserva segura suíte, serializa concorrência, bloqueia chegadas, permite troca e libera cancelamento
+  ---
+  duration_ms: 383.552818
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: destino "ambos": recepção e camareira recebem o aviso, mesmo sem ser urgente
+ok 80 - destino "ambos": recepção e camareira recebem o aviso, mesmo sem ser urgente
+  ---
+  duration_ms: 0.516686
+  type: 'test'
+  ...
+# Subtest: destino só da recepção: a camareira não recebe
+ok 81 - destino só da recepção: a camareira não recebe
+  ---
+  duration_ms: 0.129516
+  type: 'test'
+  ...
+# Subtest: destino só da camareira: a recepção não recebe
+ok 82 - destino só da camareira: a recepção não recebe
+  ---
+  duration_ms: 0.06327
+  type: 'test'
+  ...
+# Subtest: o gerente sempre recebe e quem não trabalha na hospedagem nunca recebe
+ok 83 - o gerente sempre recebe e quem não trabalha na hospedagem nunca recebe
+  ---
+  duration_ms: 0.108215
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Janela de serviço: normal e passando da meia-noite (MIAR-HOS-044)
+ok 84 - Janela de serviço: normal e passando da meia-noite (MIAR-HOS-044)
+  ---
+  duration_ms: 0.671815
+  type: 'test'
+  ...
+# Subtest: janela de serviço usa o fuso configurado da loja, não um fuso fixo
+ok 85 - janela de serviço usa o fuso configurado da loja, não um fuso fixo
+  ---
+  duration_ms: 10.667165
+  type: 'test'
+  ...
+# Subtest: Serviços do quarto: tudo opcional, janelas, limpeza, urgência e extras na conta (MIAR-HOS-044/045/046)
+ok 86 - Serviços do quarto: tudo opcional, janelas, limpeza, urgência e extras na conta (MIAR-HOS-044/045/046)
+  ---
+  duration_ms: 386.625896
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Sigilo: estadas e vistorias escondem valores para camareira e preservam para perfil completo
+ok 87 - Sigilo: estadas e vistorias escondem valores para camareira e preservam para perfil completo
+  ---
+  duration_ms: 329.216987
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-030: tipos de suíte com valor por hora
+ok 88 - MIAR-HOS-030: tipos de suíte com valor por hora
+  ---
+  duration_ms: 260.372032
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Suíte com descrição, fotos e o que oferece; só produtos do Estoque do próprio motel (MIAR-HOS-038)
+ok 89 - Suíte com descrição, fotos e o que oferece; só produtos do Estoque do próprio motel (MIAR-HOS-038)
+  ---
+  duration_ms: 214.166965
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Hotelaria rejeita não-equipe e só retorna hóspedes persistidos do tenant
+ok 90 - Hotelaria rejeita não-equipe e só retorna hóspedes persistidos do tenant
+  ---
+  duration_ms: 290.596191
+  type: 'test'
+  ...
+# Subtest: Hotelaria valida fotos e lança reposição dos itens faltantes/danificados na vistoria
+ok 91 - Hotelaria valida fotos e lança reposição dos itens faltantes/danificados na vistoria
+  ---
+  duration_ms: 198.439746
+  type: 'test'
+  ...
+# Subtest: MIAR-HOS-004: recibo discreto, isolamento de configuração, pagamento no Caixa e limpeza
+ok 92 - MIAR-HOS-004: recibo discreto, isolamento de configuração, pagamento no Caixa e limpeza
+  ---
+  duration_ms: 317.912307
+  type: 'test'
+  ...
+# Subtest: MIAR-HOS-030: a página do motel no Cliente lista as suítes pelo mesmo preço da reserva, com quantos quartos há, sem login e sem misturar estabelecimentos
+ok 93 - MIAR-HOS-030: a página do motel no Cliente lista as suítes pelo mesmo preço da reserva, com quantos quartos há, sem login e sem misturar estabelecimentos
+  ---
+  duration_ms: 90.215314
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-019: só o fundador acessa os custos da empresa configurada; alteração reautenticada e estorno único
+not ok 94 - MIAR-SUP-019: só o fundador acessa os custos da empresa configurada; alteração reautenticada e estorno único
+  ---
+  duration_ms: 96.363621
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-equipe-custos.test.ts:1:1161'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    403 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-equipe-custos.test.ts:140:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+1..94
+# tests 94
+# suites 0
+# pass 93
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 57878.566989

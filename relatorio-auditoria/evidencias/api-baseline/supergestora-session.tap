@@ -1,0 +1,182 @@
+TAP version 13
+# Subtest: só o fundador e contas convidadas por link podem entrar; a lista fixa antiga é ignorada
+ok 1 - só o fundador e contas convidadas por link podem entrar; a lista fixa antiga é ignorada
+  ---
+  duration_ms: 1.203339
+  type: 'test'
+  ...
+# Subtest: código de reserva aceita espaço ou hífen ao digitar
+ok 2 - código de reserva aceita espaço ou hífen ao digitar
+  ---
+  duration_ms: 1.023335
+  type: 'test'
+  ...
+# Subtest: código de reserva vale uma vez só e não fica em texto puro
+ok 3 - código de reserva vale uma vez só e não fica em texto puro
+  ---
+  duration_ms: 0.305968
+  type: 'test'
+  ...
+# Subtest: código de reserva errado ou no formato antigo (texto puro) é tratado com segurança
+ok 4 - código de reserva errado ou no formato antigo (texto puro) é tratado com segurança
+  ---
+  duration_ms: 0.372611
+  type: 'test'
+  ...
+# Subtest: segredo do autenticador é guardado cifrado e volta igual; o formato antigo continua sendo lido
+ok 5 - segredo do autenticador é guardado cifrado e volta igual; o formato antigo continua sendo lido
+  ---
+  duration_ms: 0.831351
+  type: 'test'
+  ...
+# Subtest: autenticador cifrado com outro segredo do servidor não abre: devolve null, nunca o texto cifrado
+ok 6 - autenticador cifrado com outro segredo do servidor não abre: devolve null, nunca o texto cifrado
+  ---
+  duration_ms: 0.457423
+  type: 'test'
+  ...
+# Subtest: 5 falhas persistentes em 10 minutos bloqueiam por conta e por IP
+ok 7 - 5 falhas persistentes em 10 minutos bloqueiam por conta e por IP
+  ---
+  duration_ms: 37.0321
+  type: 'test'
+  ...
+# Subtest: mesmo passo TOTP não pode ser consumido duas vezes
+ok 8 - mesmo passo TOTP não pode ser consumido duas vezes
+  ---
+  duration_ms: 5.71873
+  type: 'test'
+  ...
+# Subtest: código do aplicativo digitado com espaço no meio (como o aplicativo mostra) vale
+ok 9 - código do aplicativo digitado com espaço no meio (como o aplicativo mostra) vale
+  ---
+  duration_ms: 2.102893
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: CRM da Supergestora separa rascunho, visualizações, situação comercial, retorno, arquivos e exclusão
+not ok 10 - CRM da Supergestora separa rascunho, visualizações, situação comercial, retorno, arquivos e exclusão
+  ---
+  duration_ms: 63.051209
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-apresentacao-crm.test.ts:1:794'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'find')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-apresentacao-crm.test.ts:72:50)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: activation and legacy Supergestora tokens are rejected; deactivation invalidates active sessions and refresh
+ok 11 - activation and legacy Supergestora tokens are rejected; deactivation invalidates active sessions and refresh
+  ---
+  duration_ms: 799.780413
+  type: 'test'
+  ...
+# Subtest: biometric refresh rotates once and is invalidated when sessions are revoked
+ok 12 - biometric refresh rotates once and is invalidated when sessions are revoked
+  ---
+  duration_ms: 11.92682
+  type: 'test'
+  ...
+# Subtest: Supergestora access JWT expires within 15 minutes
+ok 13 - Supergestora access JWT expires within 15 minutes
+  ---
+  duration_ms: 0.843933
+  type: 'test'
+  ...
+# Subtest: session listing exposes device metadata and sign-out-all revokes access and biometric refresh
+ok 14 - session listing exposes device metadata and sign-out-all revokes access and biometric refresh
+  ---
+  duration_ms: 37.891872
+  type: 'test'
+  ...
+# Subtest: new device and new IP detection are scoped to a Supergestora account
+ok 15 - new device and new IP detection are scoped to a Supergestora account
+  ---
+  duration_ms: 4.34318
+  type: 'test'
+  ...
+# Subtest: every protected Supergestora route rejects anonymous, other-role, and no-MFA tokens
+ok 16 - every protected Supergestora route rejects anonymous, other-role, and no-MFA tokens
+  ---
+  duration_ms: 484.963728
+  type: 'test'
+  ...
+# Subtest: Supergestora token is blocked outside the founder and invitation access rules
+ok 17 - Supergestora token is blocked outside the founder and invitation access rules
+  ---
+  duration_ms: 540.031454
+  type: 'test'
+  ...
+# Subtest: founder with MFA enters; non-invite and revoked invite are denied; MFA is mandatory
+ok 18 - founder with MFA enters; non-invite and revoked invite are denied; MFA is mandatory
+  ---
+  duration_ms: 79.001366
+  type: 'test'
+  ...
+# [04:30:20.148] [31mERROR[39m (10824): [36mFalha ao enviar alerta de tentativa fora da Supergestora[39m
+#     [35maccountId[39m: "2c53b68c-e198-4652-a218-0f78a828ea78"
+#     [35mpath[39m: "/orders"
+#     err: {
+#       "type": "Error",
+#       "message": "Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).",
+#       "stack":
+#           Error: Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).
+#               at enviarAlertaDeSeguranca (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:183:11)
+#               at alertarAcessoProtegidoSupergestora (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:222:9)
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/index.ts:201:7)
+#     }
+# [04:30:20.152] [31mERROR[39m (10824): [36mFalha ao enviar alerta de tentativa fora da Supergestora[39m
+#     [35maccountId[39m: "2c53b68c-e198-4652-a218-0f78a828ea78"
+#     [35mpath[39m: "/hotelaria/hospedes"
+#     err: {
+#       "type": "Error",
+#       "message": "Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).",
+#       "stack":
+#           Error: Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).
+#               at enviarAlertaDeSeguranca (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:183:11)
+#               at alertarAcessoProtegidoSupergestora (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:222:9)
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/index.ts:201:7)
+#     }
+# [04:30:20.154] [31mERROR[39m (10824): [36mFalha ao enviar alerta de tentativa fora da Supergestora[39m
+#     [35maccountId[39m: "2c53b68c-e198-4652-a218-0f78a828ea78"
+#     [35mpath[39m: "/colaboradores/custos"
+#     err: {
+#       "type": "Error",
+#       "message": "Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).",
+#       "stack":
+#           Error: Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).
+#               at enviarAlertaDeSeguranca (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:183:11)
+#               at alertarAcessoProtegidoSupergestora (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:222:9)
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/index.ts:201:7)
+#     }
+# [04:30:20.155] [31mERROR[39m (10824): [36mFalha ao enviar alerta de tentativa fora da Supergestora[39m
+#     [35maccountId[39m: "2c53b68c-e198-4652-a218-0f78a828ea78"
+#     [35mpath[39m: "/auth/password"
+#     err: {
+#       "type": "Error",
+#       "message": "Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).",
+#       "stack":
+#           Error: Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).
+#               at enviarAlertaDeSeguranca (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:183:11)
+#               at alertarAcessoProtegidoSupergestora (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:222:9)
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/index.ts:201:7)
+#     }
+1..18
+# tests 18
+# suites 0
+# pass 17
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4044.859379
