@@ -1,0 +1,289 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-ID-031: busca por CPF protege dados, desafios, origem e tentativas
+ok 1 - MIAR-ID-031: busca por CPF protege dados, desafios, origem e tentativas
+  ---
+  duration_ms: 1135.127745
+  type: 'test'
+  ...
+# [04:40:03.729] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "pedido"
+# [04:40:03.736] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.754] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "senha_incorreta"
+# [04:40:03.761] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "confirmed"
+#     [35mmotivo[39m: "ok"
+# [04:40:03.767] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "desafio_inexistente"
+# [04:40:03.775] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "pedido"
+# [04:40:03.798] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "confirmed"
+#     [35mmotivo[39m: "ok"
+# [04:40:03.806] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "855c3ae47bf4dbc2ddd939955d264a2cd0f037fb61d9a3d05c7bfff6df81a0a4"
+#     [35maction[39m: "pedido"
+# [04:40:03.812] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "bd379a64677adac8726e8a249663a21a60ee58b4f0605cee15573617bd58605e"
+#     [35maction[39m: "pedido"
+# [04:40:03.818] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "1e8e0607f04347a613d849ee8fdce44804c22049a4da351c104d132012546e69"
+#     [35maction[39m: "pedido"
+# [04:40:03.825] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "92651e0a34e94b48a5b5d49b36d6a7c1d703074d7079112737485efd263c2900"
+#     [35maction[39m: "pedido"
+# [04:40:03.832] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "c2e905c3ff5807962198c2cd03b50aa7792b7c6edd73bd67e750e5c506d08502"
+#     [35maction[39m: "pedido"
+# [04:40:03.842] [33mWARN[39m (23909): [36mLimite de segurança da consulta por CPF atingido[39m
+#     [35mcpf_hash[39m: "52ff6ee4b7b4b647a60025589e4191eb2570e13daac8acbeddbfa4301254f843"
+#     [35maction[39m: "pedido"
+# [04:40:03.850] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.855] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.862] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.868] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.873] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.876] [33mWARN[39m (23909): [36mLimite de segurança da consulta por CPF atingido[39m
+#     [35mcpf_hash[39m: "2b7012aafcbdde304f13dc88e2f55cd6b2956c1e74fe404e235fe89c3b7a1d68"
+#     [35maction[39m: "pedido"
+# [04:40:03.886] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.892] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.898] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.903] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.909] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.912] [33mWARN[39m (23909): [36mLimite de segurança da consulta por CPF atingido[39m
+#     [35mcpf_hash[39m: "2b7012aafcbdde304f13dc88e2f55cd6b2956c1e74fe404e235fe89c3b7a1d68"
+#     [35maction[39m: "pedido"
+# [04:40:03.918] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "855c3ae47bf4dbc2ddd939955d264a2cd0f037fb61d9a3d05c7bfff6df81a0a4"
+#     [35maction[39m: "pedido"
+# [04:40:03.922] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "bd379a64677adac8726e8a249663a21a60ee58b4f0605cee15573617bd58605e"
+#     [35maction[39m: "pedido"
+# [04:40:03.927] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "1e8e0607f04347a613d849ee8fdce44804c22049a4da351c104d132012546e69"
+#     [35maction[39m: "pedido"
+# [04:40:03.932] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "92651e0a34e94b48a5b5d49b36d6a7c1d703074d7079112737485efd263c2900"
+#     [35maction[39m: "pedido"
+# [04:40:03.936] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "c2e905c3ff5807962198c2cd03b50aa7792b7c6edd73bd67e750e5c506d08502"
+#     [35maction[39m: "pedido"
+# [04:40:03.940] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "920a23f41f991985fbe0bf2f7b70d1de93ecd1739ec3ed7ccbbeb6b7da3cb60c"
+#     [35maction[39m: "pedido"
+# [04:40:03.945] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "855c3ae47bf4dbc2ddd939955d264a2cd0f037fb61d9a3d05c7bfff6df81a0a4"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:03.950] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "bd379a64677adac8726e8a249663a21a60ee58b4f0605cee15573617bd58605e"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:03.955] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "1e8e0607f04347a613d849ee8fdce44804c22049a4da351c104d132012546e69"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:03.959] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "92651e0a34e94b48a5b5d49b36d6a7c1d703074d7079112737485efd263c2900"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:03.964] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "c2e905c3ff5807962198c2cd03b50aa7792b7c6edd73bd67e750e5c506d08502"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:03.968] [33mWARN[39m (23909): [36mLimite de segurança da consulta por CPF atingido[39m
+#     [35mcpf_hash[39m: "52ff6ee4b7b4b647a60025589e4191eb2570e13daac8acbeddbfa4301254f843"
+#     [35maction[39m: "confirmacao"
+# [04:40:03.975] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "pedido"
+# [04:40:03.980] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:03.984] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:03.988] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:03.995] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:03.999] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:04.004] [33mWARN[39m (23909): [36mLimite de segurança da consulta por CPF atingido[39m
+#     [35mcpf_hash[39m: "2b7012aafcbdde304f13dc88e2f55cd6b2956c1e74fe404e235fe89c3b7a1d68"
+#     [35maction[39m: "confirmacao"
+# [04:40:04.010] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "pedido"
+# [04:40:04.018] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "desafio_expirado"
+# [04:40:04.025] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "pedido"
+# [04:40:04.030] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:04.035] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:04.039] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:04.044] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:04.050] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "codigo_incorreto"
+# [04:40:04.054] [33mWARN[39m (23909): [36mLimite de segurança da consulta por CPF atingido[39m
+#     [35mcpf_hash[39m: "fd28c4b9ec303c8c9d6aa5c59dd9b0d7f3624d9ed7a74f3e4721fca5d3a98ec2"
+#     [35maction[39m: "confirmacao"
+# [04:40:04.060] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "pedido"
+# [04:40:04.064] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "confirmed"
+#     [35mmotivo[39m: "ok"
+# [04:40:04.070] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "pedido"
+# [04:40:04.078] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "senha_incorreta"
+# [04:40:04.085] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "senha_incorreta"
+# [04:40:04.099] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "senha_incorreta"
+# [04:40:04.106] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "senha_incorreta"
+# [04:40:04.113] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "senha_incorreta"
+# [04:40:04.116] [33mWARN[39m (23909): [36mLimite de segurança da consulta por CPF atingido[39m
+#     [35mcpf_hash[39m: "fd28c4b9ec303c8c9d6aa5c59dd9b0d7f3624d9ed7a74f3e4721fca5d3a98ec2"
+#     [35maction[39m: "confirmacao"
+# [04:40:04.126] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "pedido"
+# [04:40:04.129] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "7a6d86aa04e8b2fdf1198022c3536b938778b052bdd5d622296979f12b5cd2ae"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "cpf_diferente"
+# [04:40:04.134] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "confirmed"
+#     [35mmotivo[39m: "ok"
+# [04:40:04.139] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "pedido"
+# [04:40:04.143] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "confirmed"
+#     [35mmotivo[39m: "ok"
+# [04:40:04.148] [32mINFO[39m (23909): [36mConsulta de cadastro por CPF iniciada[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "pedido"
+# [04:40:04.154] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "rejected"
+#     [35mmotivo[39m: "origem_diferente"
+# [04:40:04.161] [32mINFO[39m (23909): [36mTentativa de confirmação de cadastro por CPF[39m
+#     [35mcpf_hash[39m: "9a2db872d138d35bf45006ff7ab6b9f10b80c205219957c84533bc463288a001"
+#     [35maction[39m: "confirmacao"
+#     [35mresult[39m: "confirmed"
+#     [35mmotivo[39m: "ok"
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1384.688937

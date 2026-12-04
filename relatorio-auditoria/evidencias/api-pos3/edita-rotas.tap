@@ -1,0 +1,80 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: P1.3 aplica a matriz de acesso rota por rota para todos os perfis pedidos
+ok 1 - P1.3 aplica a matriz de acesso rota por rota para todos os perfis pedidos
+  ---
+  duration_ms: 500.275139
+  type: 'test'
+  ...
+# [05:00:06.559] [33mWARN[39m (22074): [36mProvider failed[39m
+#     [35mprovider[39m: "groq"
+#     err: "No GROQ_API_KEYS configured"
+# [05:00:06.559] [32mINFO[39m (22074): [36mTrying Gemini[39m
+#     [35mkeyPrefix[39m: "edita-ro"
+#     [35mmodel[39m: "gemini-3.8-flash"
+# [05:00:06.561] [32mINFO[39m (22074): [36mChat response OK[39m
+#     [35mprovider[39m: "gemini"
+# [05:00:06.587] [32mINFO[39m (22074): [36mMIAR AI/Gemini: modelos que a chave aceita[39m
+#     [35mmodelos[39m: [
+#       "gemini-2.5-flash"
+#     ]
+# [05:00:06.683] [32mINFO[39m (22074): [36mMIAR AI: criação de vídeo concluída[39m
+#     [35mconsumoId[39m: "aec5f95d-e55e-44ab-80cf-d7b1322bf356"
+#     [35mrequestId[39m: "ad95d448-ae6f-44ee-aa51-c6d717b90a6b"
+# [05:00:06.724] [33mWARN[39m (22074): [36mProvider failed[39m
+#     [35mprovider[39m: "groq"
+#     err: "No GROQ_API_KEYS configured"
+# [05:00:06.724] [32mINFO[39m (22074): [36mTrying Gemini[39m
+#     [35mkeyPrefix[39m: "edita-ro"
+#     [35mmodel[39m: "gemini-3.8-flash"
+# [05:00:06.724] [32mINFO[39m (22074): [36mChat response OK[39m
+#     [35mprovider[39m: "gemini"
+# [05:00:06.773] [32mINFO[39m (22074): [36mMIAR AI: criação de vídeo concluída[39m
+#     [35mconsumoId[39m: "d0384032-c1ab-41d6-9302-33f5bca5d6e2"
+#     [35mrequestId[39m: "f2560fc6-b508-487f-a0cf-87632dd4c9db"
+# [05:00:06.787] [33mWARN[39m (22074): [36mProvider failed[39m
+#     [35mprovider[39m: "groq"
+#     err: "No GROQ_API_KEYS configured"
+# [05:00:06.787] [32mINFO[39m (22074): [36mTrying Gemini[39m
+#     [35mkeyPrefix[39m: "edita-ro"
+#     [35mmodel[39m: "gemini-3.8-flash"
+# [05:00:06.787] [32mINFO[39m (22074): [36mChat response OK[39m
+#     [35mprovider[39m: "gemini"
+# [05:00:06.832] [32mINFO[39m (22074): [36mMIAR AI: criação de vídeo concluída[39m
+#     [35mconsumoId[39m: "adba609e-1035-461f-a4a7-64248212e993"
+#     [35mrequestId[39m: "411362a0-1f84-4fd1-9c30-bcc7015d61ba"
+# [05:00:06.879] [33mWARN[39m (22074): [36mProvider failed[39m
+#     [35mprovider[39m: "groq"
+#     err: "No GROQ_API_KEYS configured"
+# [05:00:06.879] [32mINFO[39m (22074): [36mTrying Gemini[39m
+#     [35mkeyPrefix[39m: "edita-ro"
+#     [35mmodel[39m: "gemini-3.8-flash"
+# [05:00:06.879] [32mINFO[39m (22074): [36mChat response OK[39m
+#     [35mprovider[39m: "gemini"
+# [05:00:06.920] [33mWARN[39m (22074): [36mProvider failed[39m
+#     [35mprovider[39m: "groq"
+#     err: "No GROQ_API_KEYS configured"
+# [05:00:06.920] [32mINFO[39m (22074): [36mTrying Gemini[39m
+#     [35mkeyPrefix[39m: "edita-ro"
+#     [35mmodel[39m: "gemini-3.8-flash"
+# [05:00:06.920] [32mINFO[39m (22074): [36mChat response OK[39m
+#     [35mprovider[39m: "gemini"
+# [05:00:06.949] [32mINFO[39m (22074): [36mMIAR AI: criação de vídeo concluída[39m
+#     [35mconsumoId[39m: "0473e4fe-e7a7-452b-b3b1-f6a3e740836c"
+#     [35mrequestId[39m: "5f83df4f-8549-4343-8d81-e94954171e2d"
+# JWT secret rotation initialized { version: 1 }
+# Subtest: isolamento: empresa B e cliente B não veem nem apagam Museu de A; créditos também ficam separados
+ok 2 - isolamento: empresa B e cliente B não veem nem apagam Museu de A; créditos também ficam separados
+  ---
+  duration_ms: 124.655244
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2460.50129

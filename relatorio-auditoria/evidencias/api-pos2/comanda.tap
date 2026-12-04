@@ -1,0 +1,23 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-VEN-075: o QR da porta é assinado e não dá para inventar o de outra loja
+ok 1 - MIAR-VEN-075: o QR da porta é assinado e não dá para inventar o de outra loja
+  ---
+  duration_ms: 2.618349
+  type: 'test'
+  ...
+# Subtest: MIAR-VEN-075: entrada pelo QR, balcão pelo número, caixa pelo QR da tela e o caixa vê quem chegou
+ok 2 - MIAR-VEN-075: entrada pelo QR, balcão pelo número, caixa pelo QR da tela e o caixa vê quem chegou
+  ---
+  duration_ms: 235.847728
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1577.34187

@@ -1,0 +1,17 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-037: anotações futuras e sua aparência são privadas, organizadas e não criam lojas
+ok 1 - MIAR-SUP-037: anotações futuras e sua aparência são privadas, organizadas e não criam lojas
+  ---
+  duration_ms: 352.903041
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1593.659677

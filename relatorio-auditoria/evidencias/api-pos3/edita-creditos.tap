@@ -1,0 +1,95 @@
+TAP version 13
+# Subtest: P1.1 rejeita uma reserva sem crédito suficiente
+ok 1 - P1.1 rejeita uma reserva sem crédito suficiente
+  ---
+  duration_ms: 46.832479
+  type: 'test'
+  ...
+# Subtest: P1.1 repete o mesmo request_id sem criar uma segunda reserva
+ok 2 - P1.1 repete o mesmo request_id sem criar uma segunda reserva
+  ---
+  duration_ms: 6.479789
+  type: 'test'
+  ...
+# Subtest: P1.1 duas reservas simultâneas na mesma conta com um crédito deixam passar uma só
+ok 3 - P1.1 duas reservas simultâneas na mesma conta com um crédito deixam passar uma só
+  ---
+  duration_ms: 17.893787
+  type: 'test'
+  ...
+# Subtest: P1.1 duas reservas simultâneas com crédito suficiente passam as duas
+ok 4 - P1.1 duas reservas simultâneas com crédito suficiente passam as duas
+  ---
+  duration_ms: 9.145355
+  type: 'test'
+  ...
+# Subtest: P1.1 estorna erro do provedor e devolve o saldo
+ok 5 - P1.1 estorna erro do provedor e devolve o saldo
+  ---
+  duration_ms: 6.753741
+  type: 'test'
+  ...
+# Subtest: P1.1 reserva expirada deixa de contar e devolve o saldo automaticamente
+ok 6 - P1.1 reserva expirada deixa de contar e devolve o saldo automaticamente
+  ---
+  duration_ms: 5.597136
+  type: 'test'
+  ...
+# Subtest: P1.1 confirmar duas vezes mantém um único consumo confirmado
+ok 7 - P1.1 confirmar duas vezes mantém um único consumo confirmado
+  ---
+  duration_ms: 6.897717
+  type: 'test'
+  ...
+# Subtest: P1.1 estornar duas vezes mantém um único estorno
+ok 8 - P1.1 estornar duas vezes mantém um único estorno
+  ---
+  duration_ms: 4.531976
+  type: 'test'
+  ...
+# Subtest: P1.1 duas conexões PostgreSQL simultâneas respeitam o advisory lock por conta
+ok 9 - P1.1 duas conexões PostgreSQL simultâneas respeitam o advisory lock por conta
+  ---
+  duration_ms: 11.184332
+  type: 'test'
+  ...
+# Subtest: Monitor acompanha reservas concorrentes da pessoa e restringe a produção empresarial ao escopo original
+ok 10 - Monitor acompanha reservas concorrentes da pessoa e restringe a produção empresarial ao escopo original
+  ---
+  duration_ms: 13.119515
+  type: 'test'
+  ...
+# Subtest: resultado confirmado sobrevive à sessão e só é recuperado pela pessoa no escopo autorizado
+ok 11 - resultado confirmado sobrevive à sessão e só é recuperado pela pessoa no escopo autorizado
+  ---
+  duration_ms: 5.782759
+  type: 'test'
+  ...
+# Subtest: mia_trabalhos mantém estado, provedor, retry e resultado sem consumir duas vezes
+ok 12 - mia_trabalhos mantém estado, provedor, retry e resultado sem consumir duas vezes
+  ---
+  duration_ms: 10.770864
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Cliente respeita 4, 10, 30 e 100 créditos de criação conforme o plano
+ok 13 - Cliente respeita 4, 10, 30 e 100 créditos de criação conforme o plano
+  ---
+  duration_ms: 320.20292
+  type: 'test'
+  ...
+# Subtest: Supergestora e Representante passam de 100 sem bloquear e continuam contabilizados
+ok 14 - Supergestora e Representante passam de 100 sem bloquear e continuam contabilizados
+  ---
+  duration_ms: 27.078081
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1614.891893

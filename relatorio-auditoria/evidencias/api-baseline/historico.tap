@@ -1,0 +1,28 @@
+TAP version 13
+# Subtest: sessão sem identidade global no token ganha a identidade do perfil ligado (as histórias não somem)
+ok 1 - sessão sem identidade global no token ganha a identidade do perfil ligado (as histórias não somem)
+  ---
+  duration_ms: 14.774305
+  type: 'test'
+  ...
+# Subtest: recupera histórico antigo só da própria pessoa
+ok 2 - recupera histórico antigo só da própria pessoa
+  ---
+  duration_ms: 34.299925
+  type: 'test'
+  ...
+# Subtest: MIAR-IA-065: histórico do sistema antigo só vai para quem entra com o e-mail dono dele, uma vez
+ok 3 - MIAR-IA-065: histórico do sistema antigo só vai para quem entra com o e-mail dono dele, uma vez
+  ---
+  duration_ms: 36.61753
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1017.870991

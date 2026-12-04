@@ -1,0 +1,98 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-044: só o fundador exclui uma empresa, com senha, código e EXCLUIR; a empresa some de vez e as outras ficam
+not ok 1 - MIAR-SUP-044: só o fundador exclui uma empresa, com senha, código e EXCLUIR; a empresa some de vez e as outras ficam
+  ---
+  duration_ms: 160.920282
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-excluir-empresa.test.ts:1:1020'
+  failureType: 'testCodeFailure'
+  error: 'Expected "actual" to be strictly unequal to: 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 200
+  operator: 'notStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-excluir-empresa.test.ts:58:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-045: cada supergestor abre os aplicativos da PRÓPRIA conta (mesmo e-mail); nunca os de outra pessoa
+ok 2 - MIAR-SUP-045: cada supergestor abre os aplicativos da PRÓPRIA conta (mesmo e-mail); nunca os de outra pessoa
+  ---
+  duration_ms: 452.574407
+  type: 'test'
+  ...
+# Subtest: o fundador sem nenhum cadastro abre Gestor e Representante na hora, sem cadastro e sem a empresa da MIAR configurada
+not ok 3 - o fundador sem nenhum cadastro abre Gestor e Representante na hora, sem cadastro e sem a empresa da MIAR configurada
+  ---
+  duration_ms: 178.673682
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-meus-aplicativos.test.ts:1:6079'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-meus-aplicativos.test.ts:135:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP: só o fundador edita, tira o acesso e exclui uma pessoa do aplicativo; excluir pede senha, código e EXCLUIR
+ok 4 - MIAR-SUP: só o fundador edita, tira o acesso e exclui uma pessoa do aplicativo; excluir pede senha, código e EXCLUIR
+  ---
+  duration_ms: 190.252865
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Supergestores: só o fundador refaz o autenticador de outra pessoa, com a própria senha e código; nunca o próprio; a pessoa é desconectada e obrigada a cadastrar de novo
+not ok 5 - Supergestores: só o fundador refaz o autenticador de outra pessoa, com a própria senha e código; nunca o próprio; a pessoa é desconectada e obrigada a cadastrar de novo
+  ---
+  duration_ms: 165.727314
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-refazer-autenticador.test.ts:1:1127'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    200 !== 401
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 401
+  actual: 200
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-refazer-autenticador.test.ts:64:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Supergestores: só o fundador vê a lista e exclui outro supergestor, com senha, código e EXCLUIR; o fundador e a própria conta ficam
+ok 6 - Supergestores: só o fundador vê a lista e exclui outro supergestor, com senha, código e EXCLUIR; o fundador e a própria conta ficam
+  ---
+  duration_ms: 269.487308
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 3
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6424.168724

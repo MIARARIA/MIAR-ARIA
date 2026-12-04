@@ -1,0 +1,299 @@
+TAP version 13
+# Subtest: MIAR-SUP-048: tempo grátis do link vira a data da conta (7, 30, avulso e vitalício)
+ok 1 - MIAR-SUP-048: tempo grátis do link vira a data da conta (7, 30, avulso e vitalício)
+  ---
+  duration_ms: 0.689422
+  type: 'test'
+  ...
+# Subtest: MIAR-SUP-048: a empresa nasce no plano, grátis até a data e na carteira do representante
+ok 2 - MIAR-SUP-048: a empresa nasce no plano, grátis até a data e na carteira do representante
+  ---
+  duration_ms: 36.088525
+  type: 'test'
+  ...
+# Subtest: Excluir representante apaga conta, ficha e conta MIAR, e libera o e-mail para começar de novo
+ok 3 - Excluir representante apaga conta, ficha e conta MIAR, e libera o e-mail para começar de novo
+  ---
+  duration_ms: 38.418159
+  type: 'test'
+  ...
+# Subtest: Arquivar congela a conta e tira da lista; desarquivar volta sem liberar o acesso
+ok 4 - Arquivar congela a conta e tira da lista; desarquivar volta sem liberar o acesso
+  ---
+  duration_ms: 22.187843
+  type: 'test'
+  ...
+# Subtest: Quem tem estabelecimento ligado não é excluído: tem que arquivar
+ok 5 - Quem tem estabelecimento ligado não é excluído: tem que arquivar
+  ---
+  duration_ms: 24.637013
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Excluir a conta apaga também o cadastro de cliente da Supergestora (não fica 'Ativo' sem dono)
+ok 6 - Excluir a conta apaga também o cadastro de cliente da Supergestora (não fica 'Ativo' sem dono)
+  ---
+  duration_ms: 99.307885
+  type: 'test'
+  ...
+# Subtest: Limpeza apaga só os arquivos de retenção já expirados
+ok 7 - Limpeza apaga só os arquivos de retenção já expirados
+  ---
+  duration_ms: 5.530072
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-024: cada rota do Representante pede a permissão dela
+ok 8 - MIAR-SUP-024: cada rota do Representante pede a permissão dela
+  ---
+  duration_ms: 1.30567
+  type: 'test'
+  ...
+# Subtest: MIAR-SUP-024: o link limita o Representante às áreas liberadas; sem marcação o acesso é completo
+not ok 9 - MIAR-SUP-024: o link limita o Representante às áreas liberadas; sem marcação o acesso é completo
+  ---
+  duration_ms: 68.594918
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/representante-permissoes.test.ts:1:2308'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/representante-permissoes.test.ts:53:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-024: link por aplicativo, cadastro único aceito uma vez, chavinhas fechadas e só o fundador abre
+not ok 10 - MIAR-SUP-024: link por aplicativo, cadastro único aceito uma vez, chavinhas fechadas e só o fundador abre
+  ---
+  duration_ms: 82.755015
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-cadastro.test.ts:1:957'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'MFA_REQUIRED'
+    - 'AREA_NAO_LIBERADA'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'AREA_NAO_LIBERADA'
+  actual: 'MFA_REQUIRED'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-cadastro.test.ts:75:47)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-021/022: só o fundador gera DinDin, com senha e 2FA; a lista mostra quem tem saldo
+not ok 11 - MIAR-SUP-021/022: só o fundador gera DinDin, com senha e 2FA; a lista mostra quem tem saldo
+  ---
+  duration_ms: 78.029518
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-dindin-acesso.test.ts:1:689'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    403 !== 401
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 401
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-dindin-acesso.test.ts:66:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: MIAR-SUP-018: liberar ou tirar o acesso do Gestor e do representante
+not ok 12 - MIAR-SUP-018: liberar ou tirar o acesso do Gestor e do representante
+  ---
+  duration_ms: 24.537912
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-dindin-acesso.test.ts:4:4961'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    403 !== 400
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 400
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-dindin-acesso.test.ts:137:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-051: pagamento em mãos só existe no link do Gestor marcado pelo fundador, com prazo; ninguém mais lança em mãos
+not ok 13 - MIAR-SUP-051: pagamento em mãos só existe no link do Gestor marcado pelo fundador, com prazo; ninguém mais lança em mãos
+  ---
+  duration_ms: 74.525324
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-em-maos.test.ts:1:611'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Ative o segundo fator (autenticador) para acessar a Supergestora.","code":"MFA_REQUIRED"}
+    
+    403 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-em-maos.test.ts:60:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Link da Supergestora: sem prazo, abre quantas vezes quiser em qualquer aparelho e nunca é de uso único e só conclui para o CPF do link
+not ok 14 - Link da Supergestora: sem prazo, abre quantas vezes quiser em qualquer aparelho e nunca é de uso único e só conclui para o CPF do link
+  ---
+  duration_ms: 46.782263
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-link-cpf.test.ts:1:575'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    403 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-link-cpf.test.ts:50:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-028: reunião marcada chega à equipe, aparece como próxima e pode ser encerrada
+not ok 15 - MIAR-SUP-028: reunião marcada chega à equipe, aparece como próxima e pode ser encerrada
+  ---
+  duration_ms: 64.540756
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-reunioes.test.ts:1:597'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    403 !== 400
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 400
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-reunioes.test.ts:40:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-ID-022: a Supergestora logada troca a própria senha, só com a senha atual
+not ok 16 - MIAR-ID-022: a Supergestora logada troca a própria senha, só com a senha atual
+  ---
+  duration_ms: 54.282436
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-senha.test.ts:1:562'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    403 !== 401
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 401
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-senha.test.ts:49:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-025: só o fundador troca textos; os aplicativos leem só o que vale para eles; desfazer tira da lista
+not ok 17 - MIAR-SUP-025: só o fundador troca textos; os aplicativos leem só o que vale para eles; desfazer tira da lista
+  ---
+  duration_ms: 70.455258
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-textos.test.ts:1:573'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    403 !== 400
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 400
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-textos.test.ts:53:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-029: o suporte nunca abre senha, conta, chaves de IA, plano nem pagamento
+ok 18 - MIAR-SUP-029: o suporte nunca abre senha, conta, chaves de IA, plano nem pagamento
+  ---
+  duration_ms: 0.824847
+  type: 'test'
+  ...
+# Subtest: MIAR-SUP-029: o estabelecimento pede, a equipe aceita, a sessão de suporte abre e o estabelecimento encerra
+not ok 19 - MIAR-SUP-029: o estabelecimento pede, a equipe aceita, a sessão de suporte abre e o estabelecimento encerra
+  ---
+  duration_ms: 69.178353
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/suporte-gestor.test.ts:1:1599'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'some')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/suporte-gestor.test.ts:49:102)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 9
+# fail 10
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10873.020667

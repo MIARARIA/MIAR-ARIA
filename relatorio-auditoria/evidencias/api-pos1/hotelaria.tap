@@ -1,0 +1,1147 @@
+TAP version 13
+# Subtest: o dia vale no fuso do motel, não em UTC
+ok 1 - o dia vale no fuso do motel, não em UTC
+  ---
+  duration_ms: 12.286896
+  type: 'test'
+  ...
+# Subtest: segunda a quinta são dia comum; sexta, sábado e domingo são fim de semana
+ok 2 - segunda a quinta são dia comum; sexta, sábado e domingo são fim de semana
+  ---
+  duration_ms: 0.541306
+  type: 'test'
+  ...
+# Subtest: feriado ganha do fim de semana e do dia comum
+ok 3 - feriado ganha do fim de semana e do dia comum
+  ---
+  duration_ms: 0.2619
+  type: 'test'
+  ...
+# Subtest: preço do dia: cada tipo usa o seu; sem preço próprio, cai para o comum
+ok 4 - preço do dia: cada tipo usa o seu; sem preço próprio, cai para o comum
+  ---
+  duration_ms: 0.170021
+  type: 'test'
+  ...
+# Subtest: validação do calendário: fuso, dias e feriados
+ok 5 - validação do calendário: fuso, dias e feriados
+  ---
+  duration_ms: 1.01845
+  type: 'test'
+  ...
+# Subtest: dentro do pacote: só o preço do pacote, e mostra o tempo restante
+ok 6 - dentro do pacote: só o preço do pacote, e mostra o tempo restante
+  ---
+  duration_ms: 0.762825
+  type: 'test'
+  ...
+# Subtest: a tolerância não cobra: 10 minutos depois do fim ainda é o preço do pacote
+ok 7 - a tolerância não cobra: 10 minutos depois do fim ainda é o preço do pacote
+  ---
+  duration_ms: 0.108807
+  type: 'test'
+  ...
+# Subtest: passou da tolerância: a primeira hora adicional entra, e depois uma por hora começada
+ok 8 - passou da tolerância: a primeira hora adicional entra, e depois uma por hora começada
+  ---
+  duration_ms: 0.092663
+  type: 'test'
+  ...
+# Subtest: o consumo soma ao total do pacote
+ok 9 - o consumo soma ao total do pacote
+  ---
+  duration_ms: 0.064172
+  type: 'test'
+  ...
+# Subtest: sem pacote continua como sempre: períodos começados vezes o valor
+ok 10 - sem pacote continua como sempre: períodos começados vezes o valor
+  ---
+  duration_ms: 0.166608
+  type: 'test'
+  ...
+# Subtest: hora de entrada no futuro (relógio) não gera valor negativo
+ok 11 - hora de entrada no futuro (relógio) não gera valor negativo
+  ---
+  duration_ms: 0.068292
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: o contexto de Hotelaria da MIAR AI contém apenas indicadores agregados
+ok 12 - o contexto de Hotelaria da MIAR AI contém apenas indicadores agregados
+  ---
+  duration_ms: 10.719268
+  type: 'test'
+  ...
+# Subtest: somente proprietário ou gerente autenticado em Hotelaria recebe o resumo
+ok 13 - somente proprietário ou gerente autenticado em Hotelaria recebe o resumo
+  ---
+  duration_ms: 0.242547
+  type: 'test'
+  ...
+# Subtest: MIAR AI recebe apenas agregados de Hotelaria da própria empresa
+ok 14 - MIAR AI recebe apenas agregados de Hotelaria da própria empresa
+  ---
+  duration_ms: 90.909447
+  type: 'test'
+  ...
+# Subtest: pacote válido: nome, duração e preço em centavos
+ok 15 - pacote válido: nome, duração e preço em centavos
+  ---
+  duration_ms: 1.324788
+  type: 'test'
+  ...
+# Subtest: recusa nome vazio, duração fora da faixa, preço zero e tolerância absurda
+ok 16 - recusa nome vazio, duração fora da faixa, preço zero e tolerância absurda
+  ---
+  duration_ms: 0.148933
+  type: 'test'
+  ...
+# Subtest: alteração parcial só valida o que veio; sem tipo = vale para todas as suítes
+ok 17 - alteração parcial só valida o que veio; sem tipo = vale para todas as suítes
+  ---
+  duration_ms: 0.092375
+  type: 'test'
+  ...
+# Subtest: a estadia guarda uma cópia do pacote e sem pacote fica vazia
+ok 18 - a estadia guarda uma cópia do pacote e sem pacote fica vazia
+  ---
+  duration_ms: 0.17472
+  type: 'test'
+  ...
+# Subtest: preço de fim de semana e de feriado: opcionais, positivos, e vazio limpa
+ok 19 - preço de fim de semana e de feriado: opcionais, positivos, e vazio limpa
+  ---
+  duration_ms: 0.236892
+  type: 'test'
+  ...
+# Subtest: o extra do cardápio autorizado pelo valor listado já fica combinado
+ok 20 - o extra do cardápio autorizado pelo valor listado já fica combinado
+  ---
+  duration_ms: 1.085714
+  type: 'test'
+  ...
+# Subtest: valor novo ou pedido especial só vira proposta: o Cliente precisa aceitar
+ok 21 - valor novo ou pedido especial só vira proposta: o Cliente precisa aceitar
+  ---
+  duration_ms: 0.18471
+  type: 'test'
+  ...
+# Subtest: recusar sempre vale; pedido encerrado não muda mais
+ok 22 - recusar sempre vale; pedido encerrado não muda mais
+  ---
+  duration_ms: 0.148301
+  type: 'test'
+  ...
+# Subtest: o Cliente só aceita ou recusa uma proposta; cancelar vale até o check-in
+ok 23 - o Cliente só aceita ou recusa uma proposta; cancelar vale até o check-in
+  ---
+  duration_ms: 0.154342
+  type: 'test'
+  ...
+# Subtest: as entradas são validadas
+ok 24 - as entradas são validadas
+  ---
+  duration_ms: 0.241146
+  type: 'test'
+  ...
+# Subtest: produção exige chave própria e forte para assinar QR
+ok 25 - produção exige chave própria e forte para assinar QR
+  ---
+  duration_ms: 0.960639
+  type: 'test'
+  ...
+# Subtest: desenvolvimento mantém fallback local e aceita chave configurada
+ok 26 - desenvolvimento mantém fallback local e aceita chave configurada
+  ---
+  duration_ms: 0.106506
+  type: 'test'
+  ...
+# Subtest: sem regras novas a conta é a mesma de antes (pacote e suíte por hora)
+ok 27 - sem regras novas a conta é a mesma de antes (pacote e suíte por hora)
+  ---
+  duration_ms: 0.953137
+  type: 'test'
+  ...
+# Subtest: suíte sem pacote com tolerância de 10 min: 1h10 ainda é 1 hora; 1h11 vira 2; 2h10 ainda 2
+ok 28 - suíte sem pacote com tolerância de 10 min: 1h10 ainda é 1 hora; 1h11 vira 2; 2h10 ainda 2
+  ---
+  duration_ms: 0.162478
+  type: 'test'
+  ...
+# Subtest: recepção decide: só entra o extra que a recepção aprovou
+ok 29 - recepção decide: só entra o extra que a recepção aprovou
+  ---
+  duration_ms: 0.991272
+  type: 'test'
+  ...
+# Subtest: solicitar saída para a cobrança extra (só quando o gestor marcou)
+ok 30 - solicitar saída para a cobrança extra (só quando o gestor marcou)
+  ---
+  duration_ms: 0.185222
+  type: 'test'
+  ...
+# Subtest: o gestor escolhe cada opção; valores errados são recusados; o que não veio fica como estava
+ok 31 - o gestor escolhe cada opção; valores errados são recusados; o que não veio fica como estava
+  ---
+  duration_ms: 0.967928
+  type: 'test'
+  ...
+# Subtest: exemplo do dono: pacote de 2h às 20:00, tolerância 10, aviso 5 min antes; horários e textos
+ok 32 - exemplo do dono: pacote de 2h às 20:00, tolerância 10, aviso 5 min antes; horários e textos
+  ---
+  duration_ms: 11.820819
+  type: 'test'
+  ...
+# Subtest: Hotelaria expõe catálogo completo e tipos oficiais
+ok 33 - Hotelaria expõe catálogo completo e tipos oficiais
+  ---
+  duration_ms: 0.9354
+  type: 'test'
+  ...
+# Subtest: Privacidade do hóspede é filtrada no backend por papel
+ok 34 - Privacidade do hóspede é filtrada no backend por papel
+  ---
+  duration_ms: 0.302787
+  type: 'test'
+  ...
+# Subtest: Cargos de hotelaria incluem áreas e nome livre
+ok 35 - Cargos de hotelaria incluem áreas e nome livre
+  ---
+  duration_ms: 0.168048
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-PES-023: contrato, adiantamento e custo da equipe, só para o dono
+ok 36 - MIAR-PES-023: contrato, adiantamento e custo da equipe, só para o dono
+  ---
+  duration_ms: 107.859828
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-029: apagar unidade arquiva sem perder o histórico
+not ok 37 - MIAR-HOS-029: apagar unidade arquiva sem perder o histórico
+  ---
+  duration_ms: 101.292319
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-apagar-unidade.test.ts:1:889'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-apagar-unidade.test.ts:50:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Dados do hóspede cifrados e fora da busca do cadastro (MIAR-HOS-042)
+not ok 38 - Dados do hóspede cifrados e fora da busca do cadastro (MIAR-HOS-042)
+  ---
+  duration_ms: 121.2932
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-cifra.test.ts:1:1003'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-cifra.test.ts:54:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Bloquear cliente: some para ele, tudo novo é recusado, os outros não mudam (MIAR-CLI-056)
+not ok 39 - Bloquear cliente: some para ele, tudo novo é recusado, os outros não mudam (MIAR-CLI-056)
+  ---
+  duration_ms: 121.395847
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-clientes-bloqueados.test.ts:1:1300'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-clientes-bloqueados.test.ts:68:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Financeiro: despesa com comprovante, só o gestor, isolada por empresa, lucro correto
+ok 40 - Financeiro: despesa com comprovante, só o gestor, isolada por empresa, lucro correto
+  ---
+  duration_ms: 264.382874
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Devolução em dinheiro com turno aberto: 200 idempotente em efeitos, registra sangria e outflow no ledger
+not ok 41 - Devolução em dinheiro com turno aberto: 200 idempotente em efeitos, registra sangria e outflow no ledger
+  ---
+  duration_ms: 118.463696
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-devolucao-refund.test.ts:2:189'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'storeId')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    criarEstadaComDevolucaoPendente (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-devolucao-refund.test.ts:55:64)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-devolucao-refund.test.ts:93:35)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Devolução via pix (sem gaveta): 200 registra outflow no ledger e 403 para camareira
+not ok 42 - Devolução via pix (sem gaveta): 200 registra outflow no ledger e 403 para camareira
+  ---
+  duration_ms: 34.423356
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-devolucao-refund.test.ts:2:3027'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'storeId')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    criarEstadaComDevolucaoPendente (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-devolucao-refund.test.ts:55:64)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-devolucao-refund.test.ts:142:26)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Editar quarto: número, tipo, cobrança e manutenção (MIAR-HOS-040)
+not ok 43 - Editar quarto: número, tipo, cobrança e manutenção (MIAR-HOS-040)
+  ---
+  duration_ms: 103.005974
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-editar-quarto.test.ts:1:1060'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-editar-quarto.test.ts:51:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Hospedagem do check-in ao check-out: chegada antecipada, vistoria e suíte só liberada depois da saída
+not ok 44 - Hospedagem do check-in ao check-out: chegada antecipada, vistoria e suíte só liberada depois da saída
+  ---
+  duration_ms: 106.086682
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-fluxo-hospedagem.test.ts:1:1116'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-fluxo-hospedagem.test.ts:57:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Cardápio, Vou agora, chat da hospedagem e dinheiro recolhido (com quem recebeu)
+not ok 45 - Cardápio, Vou agora, chat da hospedagem e dinheiro recolhido (com quem recebeu)
+  ---
+  duration_ms: 137.234041
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-hospedagem.test.ts:1:1289'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'storeId')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-hospedagem.test.ts:74:66)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Hóspede que passou da hora: a suíte não é vendida para agora e volta a ficar livre na saída (MIAR-HOS-036)
+not ok 46 - Hóspede que passou da hora: a suíte não é vendida para agora e volta a ficar livre na saída (MIAR-HOS-036)
+  ---
+  duration_ms: 144.259176
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-hospede-atrasado.test.ts:1:990'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-hospede-atrasado.test.ts:55:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Identificação do hóspede: completo, só apelido e sem identificação (MIAR-HOS-041)
+not ok 47 - Identificação do hóspede: completo, só apelido e sem identificação (MIAR-HOS-041)
+  ---
+  duration_ms: 112.818958
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-identificacao.test.ts:1:1137'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+    +   code: 'MFA_REQUIRED',
+    +   error: 'Conclua a configuração do segundo fator entrando novamente com e-mail e senha.'
+    -   identificacao: 'completo'
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    identificacao: 'completo'
+  actual:
+    error: 'Conclua a configuração do segundo fator entrando novamente com e-mail e senha.'
+    code: 'MFA_REQUIRED'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-identificacao.test.ts:69:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-018: convite mostra enviado e aberto; QR da entrada registra a impressão; outra empresa não mexe
+not ok 48 - MIAR-HOS-018: convite mostra enviado e aberto; QR da entrada registra a impressão; outra empresa não mexe
+  ---
+  duration_ms: 93.612179
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-instalacao.test.ts:1:971'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-instalacao.test.ts:55:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-026: itens do pacote vêm dos extras da loja
+ok 49 - MIAR-HOS-026: itens do pacote vêm dos extras da loja
+  ---
+  duration_ms: 255.5608
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: pagamento Pix confirmado pela manutenção paga a estada sem consultar a tela
+ok 50 - pagamento Pix confirmado pela manutenção paga a estada sem consultar a tela
+  ---
+  duration_ms: 97.376964
+  type: 'test'
+  ...
+# Subtest: pagamento do app entra no turno do Caixa aberto, uma vez só
+ok 51 - pagamento do app entra no turno do Caixa aberto, uma vez só
+  ---
+  duration_ms: 14.409868
+  type: 'test'
+  ...
+# Subtest: pagamento do app já aprovado, de antes do turno abrir no sistema, entra no turno aberto na próxima rodada
+ok 52 - pagamento do app já aprovado, de antes do turno abrir no sistema, entra no turno aberto na próxima rodada
+  ---
+  duration_ms: 11.157207
+  type: 'test'
+  ...
+# Subtest: dinheiro no Caixa seguido de Pix registra somente o excedente como devolução
+ok 53 - dinheiro no Caixa seguido de Pix registra somente o excedente como devolução
+  ---
+  duration_ms: 16.108386
+  type: 'test'
+  ...
+# Subtest: duas cobranças excedentes acumulam o valor a devolver
+ok 54 - duas cobranças excedentes acumulam o valor a devolver
+  ---
+  duration_ms: 19.198857
+  type: 'test'
+  ...
+# Subtest: a mesma cobrança processada duas vezes só cria um pagamento
+ok 55 - a mesma cobrança processada duas vezes só cria um pagamento
+  ---
+  duration_ms: 17.085554
+  type: 'test'
+  ...
+# Subtest: provedor fora do ar mantém a cobrança pendente e a manutenção continua
+ok 56 - provedor fora do ar mantém a cobrança pendente e a manutenção continua
+  ---
+  duration_ms: 20.292342
+  type: 'test'
+  ...
+# Subtest: valor confirmado diferente não grava pagamento nem aprova a cobrança
+ok 57 - valor confirmado diferente não grava pagamento nem aprova a cobrança
+  ---
+  duration_ms: 10.57251
+  type: 'test'
+  ...
+# Subtest: cobrança antiga ainda é reconciliada dentro da janela de 24 horas
+ok 58 - cobrança antiga ainda é reconciliada dentro da janela de 24 horas
+  ---
+  duration_ms: 15.436799
+  type: 'test'
+  ...
+# [04:37:17.747] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-6802683c-99f5-4a69-b4ea-80cf448072d0"
+#     error: {}
+# [04:37:17.756] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-6802683c-99f5-4a69-b4ea-80cf448072d0"
+#     error: {}
+# [04:37:17.758] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-3bf0a868-dfc2-4b50-bd87-c2f59511e26e"
+#     error: {}
+# [04:37:17.772] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-6802683c-99f5-4a69-b4ea-80cf448072d0"
+#     error: {}
+# [04:37:17.774] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-3bf0a868-dfc2-4b50-bd87-c2f59511e26e"
+#     error: {}
+# [04:37:17.783] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-6802683c-99f5-4a69-b4ea-80cf448072d0"
+#     error: {}
+# [04:37:17.784] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-3bf0a868-dfc2-4b50-bd87-c2f59511e26e"
+#     error: {}
+# [04:37:17.793] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-8fbeba9e-9586-4d76-b6c4-ead8b2f11bca"
+#     error: {}
+# Subtest: uma falha de uma cobrança não impede a aprovação das demais
+ok 59 - uma falha de uma cobrança não impede a aprovação das demais
+  ---
+  duration_ms: 19.153086
+  type: 'test'
+  ...
+# [04:37:17.803] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-6802683c-99f5-4a69-b4ea-80cf448072d0"
+#     error: {}
+# [04:37:17.804] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-3bf0a868-dfc2-4b50-bd87-c2f59511e26e"
+#     error: {}
+# [04:37:17.806] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-8fbeba9e-9586-4d76-b6c4-ead8b2f11bca"
+#     error: {}
+# Subtest: cobrança confirmada depois do check-out ainda grava o pagamento e o valor a devolver
+ok 60 - cobrança confirmada depois do check-out ainda grava o pagamento e o valor a devolver
+  ---
+  duration_ms: 17.95872
+  type: 'test'
+  ...
+# [04:37:17.818] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-6802683c-99f5-4a69-b4ea-80cf448072d0"
+#     error: {}
+# [04:37:17.819] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-pay-3bf0a868-dfc2-4b50-bd87-c2f59511e26e"
+#     error: {}
+# [04:37:17.821] [33mWARN[39m (20693): [36mFalha ao reconciliar cobrança do motel[39m
+#     [35mcobrancaId[39m: "charge-8fbeba9e-9586-4d76-b6c4-ead8b2f11bca"
+#     error: {}
+# Subtest: pagamento normal pelo app continua registrado na auditoria
+ok 61 - pagamento normal pelo app continua registrado na auditoria
+  ---
+  duration_ms: 14.50741
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Pedidos do quarto vão para quem o gestor definiu e o cliente informa como vai pagar
+not ok 62 - Pedidos do quarto vão para quem o gestor definiu e o cliente informa como vai pagar
+  ---
+  duration_ms: 164.24464
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-pedidos-destino.test.ts:1:1206'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'storeId')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-pedidos-destino.test.ts:71:66)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-023: pedidos antecipados com autorização do gestor, proposta aceita pelo Cliente e lançamento no check-in
+not ok 63 - MIAR-HOS-023: pedidos antecipados com autorização do gestor, proposta aceita pelo Cliente e lançamento no check-in
+  ---
+  duration_ms: 127.710328
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-pedidos.test.ts:1:1757'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-pedidos.test.ts:63:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async withApi (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-pedidos.test.ts:36:16)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-pedidos.test.ts:57:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Porta dos 18 anos: reserva pelo app e QR da entrada recusam menor e quem não informou o nascimento
+not ok 64 - Porta dos 18 anos: reserva pelo app e QR da entrada recusam menor e quem não informou o nascimento
+  ---
+  duration_ms: 138.094571
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-porta-18.test.ts:1:1201'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'storeId')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-porta-18.test.ts:68:66)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-009: recepção, Caixa e camareira só veem apelido em todas as rotas; gestor vê o real e fica auditado
+ok 65 - MIAR-HOS-009: recepção, Caixa e camareira só veem apelido em todas as rotas; gestor vê o real e fica auditado
+  ---
+  duration_ms: 294.77499
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: quarto sozinho, sem segmento de hospedagem, não faz Recepção
+ok 66 - quarto sozinho, sem segmento de hospedagem, não faz Recepção
+  ---
+  duration_ms: 0.495046
+  type: 'test'
+  ...
+# Subtest: motel, hotel e pousada abrem a Recepção mesmo sem suíte na loja do funcionário
+ok 67 - motel, hotel e pousada abrem a Recepção mesmo sem suíte na loja do funcionário
+  ---
+  duration_ms: 0.087829
+  type: 'test'
+  ...
+# Subtest: restaurante sem suítes continua abrindo o Caixa com Mesas
+ok 68 - restaurante sem suítes continua abrindo o Caixa com Mesas
+  ---
+  duration_ms: 0.067651
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Recepção do recepcionista: contexto, sigilo e manutenção do quarto (MIAR-HOS-043)
+not ok 69 - Recepção do recepcionista: contexto, sigilo e manutenção do quarto (MIAR-HOS-043)
+  ---
+  duration_ms: 148.659413
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-recepcao.test.ts:1:1017'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + undefined
+    - 'completo'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'completo'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-recepcao.test.ts:65:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Recusar reserva: libera a vaga, o cliente vê o motivo, o sinal não some (MIAR-HOS-039)
+not ok 70 - Recusar reserva: libera a vaga, o cliente vê o motivo, o sinal não some (MIAR-HOS-039)
+  ---
+  duration_ms: 123.916572
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-recusar.test.ts:1:1063'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-recusar.test.ts:57:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Regras de tempo do gestor: configurar, copiar na entrada, recepção decide, avisos uma vez só (MIAR-HOS-037)
+not ok 71 - Regras de tempo do gestor: configurar, copiar na entrada, recepção decide, avisos uma vez só (MIAR-HOS-037)
+  ---
+  duration_ms: 118.782875
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-regras-tempo.test.ts:1:1092'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-regras-tempo.test.ts:63:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Pacote: regras salvas; pacote antigo continua mostrando a tolerância na reserva (MIAR-HOS-037)
+not ok 72 - Pacote: regras salvas; pacote antigo continua mostrando a tolerância na reserva (MIAR-HOS-037)
+  ---
+  duration_ms: 23.236195
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-regras-tempo.test.ts:1:8834'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-regras-tempo.test.ts:158:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Reserva pelo app: mudar horário e horas, Cheguei, aviso com resposta e pagar antes (MIAR-HOS-047)
+not ok 73 - Reserva pelo app: mudar horário e horas, Cheguei, aviso com resposta e pagar antes (MIAR-HOS-047)
+  ---
+  duration_ms: 127.388846
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reserva-cliente.test.ts:1:1193'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reserva-cliente.test.ts:59:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Pix automático da reserva: cria, consulta, confirma o sinal e é idempotente
+not ok 74 - Pix automático da reserva: cria, consulta, confirma o sinal e é idempotente
+  ---
+  duration_ms: 33.25167
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reserva-cliente.test.ts:1:7239'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reserva-cliente.test.ts:169:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-032: pacote na reserva feita na recepção
+not ok 75 - MIAR-HOS-032: pacote na reserva feita na recepção
+  ---
+  duration_ms: 107.255669
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reserva-pacote.test.ts:1:889'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reserva-pacote.test.ts:50:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Reserva sem pacote: vagas reais e preço da suíte (por hora × horas, diária)
+not ok 76 - Reserva sem pacote: vagas reais e preço da suíte (por hora × horas, diária)
+  ---
+  duration_ms: 115.773478
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reserva-preco-suite.test.ts:1:1063'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reserva-preco-suite.test.ts:63:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Bloco 2: reserva do Cliente calcula preço, protege vaga, aplica políticas e preserva apelido
+not ok 77 - Bloco 2: reserva do Cliente calcula preço, protege vaga, aplica políticas e preserva apelido
+  ---
+  duration_ms: 99.509652
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservas.test.ts:7:360'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    unit (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservas.test.ts:95:16)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservas.test.ts:106:21)
+    async withApi (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservas.test.ts:39:12)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservas.test.ts:86:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Hotelaria: capacidade, acompanhante, cama, locker e ocupação são controlados no check-in
+not ok 78 - Hotelaria: capacidade, acompanhante, cama, locker e ocupação são controlados no check-in
+  ---
+  duration_ms: 25.959304
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservas.test.ts:17:4871'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"error":"Conclua a configuração do segundo fator entrando novamente com e-mail e senha.","code":"MFA_REQUIRED"}
+    
+    401 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservas.test.ts:381:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async withApi (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservas.test.ts:39:12)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservas.test.ts:371:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Reserva segura suíte, serializa concorrência, bloqueia chegadas, permite troca e libera cancelamento
+not ok 79 - Reserva segura suíte, serializa concorrência, bloqueia chegadas, permite troca e libera cancelamento
+  ---
+  duration_ms: 92.815328
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservation-lock.test.ts:1:1671'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservation-lock.test.ts:85:14)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async withApi (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservation-lock.test.ts:39:16)
+    async TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-reservation-lock.test.ts:67:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: destino "ambos": recepção e camareira recebem o aviso, mesmo sem ser urgente
+ok 80 - destino "ambos": recepção e camareira recebem o aviso, mesmo sem ser urgente
+  ---
+  duration_ms: 0.699149
+  type: 'test'
+  ...
+# Subtest: destino só da recepção: a camareira não recebe
+ok 81 - destino só da recepção: a camareira não recebe
+  ---
+  duration_ms: 0.098549
+  type: 'test'
+  ...
+# Subtest: destino só da camareira: a recepção não recebe
+ok 82 - destino só da camareira: a recepção não recebe
+  ---
+  duration_ms: 0.056113
+  type: 'test'
+  ...
+# Subtest: o gerente sempre recebe e quem não trabalha na hospedagem nunca recebe
+ok 83 - o gerente sempre recebe e quem não trabalha na hospedagem nunca recebe
+  ---
+  duration_ms: 0.103534
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Janela de serviço: normal e passando da meia-noite (MIAR-HOS-044)
+ok 84 - Janela de serviço: normal e passando da meia-noite (MIAR-HOS-044)
+  ---
+  duration_ms: 0.589326
+  type: 'test'
+  ...
+# Subtest: janela de serviço usa o fuso configurado da loja, não um fuso fixo
+ok 85 - janela de serviço usa o fuso configurado da loja, não um fuso fixo
+  ---
+  duration_ms: 11.138068
+  type: 'test'
+  ...
+# Subtest: Serviços do quarto: tudo opcional, janelas, limpeza, urgência e extras na conta (MIAR-HOS-044/045/046)
+not ok 86 - Serviços do quarto: tudo opcional, janelas, limpeza, urgência e extras na conta (MIAR-HOS-044/045/046)
+  ---
+  duration_ms: 120.203782
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-servicos.test.ts:1:1927'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+    +   c: undefined,
+    +   j: undefined
+    -   c: [],
+    -   j: []
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    j:
+    c:
+  actual:
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-servicos.test.ts:79:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Sigilo: estadas e vistorias escondem valores para camareira e preservam para perfil completo
+not ok 87 - Sigilo: estadas e vistorias escondem valores para camareira e preservam para perfil completo
+  ---
+  duration_ms: 147.465297
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-sigilo.test.ts:1:1239'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'storeId')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-sigilo.test.ts:75:66)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-HOS-030: tipos de suíte com valor por hora
+not ok 88 - MIAR-HOS-030: tipos de suíte com valor por hora
+  ---
+  duration_ms: 83.617381
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-suites.test.ts:1:889'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 400
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 400
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-suites.test.ts:49:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Suíte com descrição, fotos e o que oferece; só produtos do Estoque do próprio motel (MIAR-HOS-038)
+not ok 89 - Suíte com descrição, fotos e o que oferece; só produtos do Estoque do próprio motel (MIAR-HOS-038)
+  ---
+  duration_ms: 89.23063
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/hotelaria-vitrine.test.ts:1:1314'
+  failureType: 'testCodeFailure'
+  error: |-
+    produto de outro motel
+    
+    401 !== 400
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 400
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/hotelaria-vitrine.test.ts:60:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Hotelaria rejeita não-equipe e só retorna hóspedes persistidos do tenant
+ok 90 - Hotelaria rejeita não-equipe e só retorna hóspedes persistidos do tenant
+  ---
+  duration_ms: 268.054436
+  type: 'test'
+  ...
+# Subtest: Hotelaria valida fotos e lança reposição dos itens faltantes/danificados na vistoria
+ok 91 - Hotelaria valida fotos e lança reposição dos itens faltantes/danificados na vistoria
+  ---
+  duration_ms: 175.563867
+  type: 'test'
+  ...
+# Subtest: MIAR-HOS-004: recibo discreto, isolamento de configuração, pagamento no Caixa e limpeza
+ok 92 - MIAR-HOS-004: recibo discreto, isolamento de configuração, pagamento no Caixa e limpeza
+  ---
+  duration_ms: 231.255405
+  type: 'test'
+  ...
+# Subtest: MIAR-HOS-030: a página do motel no Cliente lista as suítes pelo mesmo preço da reserva, com quantos quartos há, sem login e sem misturar estabelecimentos
+ok 93 - MIAR-HOS-030: a página do motel no Cliente lista as suítes pelo mesmo preço da reserva, com quantos quartos há, sem login e sem misturar estabelecimentos
+  ---
+  duration_ms: 72.410502
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: MIAR-SUP-019: só o fundador acessa os custos da empresa configurada; alteração reautenticada e estorno único
+not ok 94 - MIAR-SUP-019: só o fundador acessa os custos da empresa configurada; alteração reautenticada e estorno único
+  ---
+  duration_ms: 86.614294
+  type: 'test'
+  location: '/home/user/miar-ai-gl/api-server/src/routes/supergestora-equipe-custos.test.ts:1:1161'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    403 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/home/user/miar-ai-gl/api-server/src/routes/supergestora-equipe-custos.test.ts:140:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+1..94
+# tests 94
+# suites 0
+# pass 64
+# fail 30
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 42006.336771

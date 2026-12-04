@@ -1,0 +1,35 @@
+TAP version 13
+# Subtest: recados persist atomically, preserve originals, and isolate company mutations
+ok 1 - recados persist atomically, preserve originals, and isolate company mutations
+  ---
+  duration_ms: 173.043074
+  type: 'test'
+  ...
+# Subtest: PostgreSQL relays scoped notifications across API instances
+ok 2 - PostgreSQL relays scoped notifications across API instances
+  ---
+  duration_ms: 102.941626
+  type: 'test'
+  ...
+# Subtest: daily translation budget is atomic and isolated by company
+ok 3 - daily translation budget is atomic and isolated by company
+  ---
+  duration_ms: 88.601378
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: personal language API persists by authenticated token identity and isolates users
+ok 4 - personal language API persists by authenticated token identity and isolates users
+  ---
+  duration_ms: 134.264492
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2739.377638

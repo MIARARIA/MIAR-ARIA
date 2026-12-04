@@ -1,0 +1,875 @@
+TAP version 13
+# Subtest: login repetido usa o caminho rápido e devolve a mesma identidade
+ok 1 - login repetido usa o caminho rápido e devolve a mesma identidade
+  ---
+  duration_ms: 90.09112
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: conta nova recebe plano Minha grátis com as cotas diárias e sem teste pago temporário
+ok 2 - conta nova recebe plano Minha grátis com as cotas diárias e sem teste pago temporário
+  ---
+  duration_ms: 32.807626
+  type: 'test'
+  ...
+# Subtest: durante o lançamento o Cliente aceita 300 mensagens e pausa na 301ª
+ok 3 - durante o lançamento o Cliente aceita 300 mensagens e pausa na 301ª
+  ---
+  duration_ms: 297.945008
+  type: 'test'
+  ...
+# Subtest: o plano grátis aceita dois uploads por dia e devolve uma cota se a IA falhar
+ok 4 - o plano grátis aceita dois uploads por dia e devolve uma cota se a IA falhar
+  ---
+  duration_ms: 15.840642
+  type: 'test'
+  ...
+# Subtest: uso do dia anterior não ocupa cotas do dia de Brasília atual
+ok 5 - uso do dia anterior não ocupa cotas do dia de Brasília atual
+  ---
+  duration_ms: 17.39828
+  type: 'test'
+  ...
+# [04:58:29.264] [33mWARN[39m (20711): [36mUso intenso da MIAR AI pausado até meia-noite[39m
+#     [35mclientId[39m: "7c00054b-2b48-4f2f-8eae-183ccc9029b6"
+#     [35mdia[39m: "2026-12-04"
+#     [35mmensagens[39m: 300
+# Subtest: a pausa separada contra abuso ainda dispara depois de 300 usos do dia
+ok 6 - a pausa separada contra abuso ainda dispara depois de 300 usos do dia
+  ---
+  duration_ms: 353.06852
+  type: 'test'
+  ...
+# [04:58:29.653] [33mWARN[39m (20711): [36mUso intenso da MIAR AI pausado até meia-noite[39m
+#     [35mclientId[39m: "39f51b6f-cd7b-4b45-879f-0d25f45c8b72"
+#     [35mdia[39m: "2027-01-21"
+#     [35mmensagens[39m: 300
+# Subtest: a reincidência em dois dias diferentes na janela de sete dias exige revisão manual
+ok 7 - a reincidência em dois dias diferentes na janela de sete dias exige revisão manual
+  ---
+  duration_ms: 261.410887
+  type: 'test'
+  ...
+# Subtest: plano pago vigente aumenta a cota e plano vencido volta ao grátis
+ok 8 - plano pago vigente aumenta a cota e plano vencido volta ao grátis
+  ---
+  duration_ms: 9.620998
+  type: 'test'
+  ...
+# [04:58:29.914] [31mERROR[39m (20711): [36mUso abusivo reincidente: conta Cliente bloqueada para revisão manual[39m
+#     [35mclientId[39m: "93a0f138-1047-4854-8f7f-8862491a6129"
+#     [35mdia[39m: "2027-01-21"
+#     [35mmensagens[39m: 300
+# [04:58:29.914] [31mERROR[39m (20711): [36mConta Cliente bloqueada por reincidência de uso abusivo da MIAR AI; alerta por e-mail não configurado[39m
+#     [35mclientId[39m: "93a0f138-1047-4854-8f7f-8862491a6129"
+#     [35mdestinatariosConfigurados[39m: 1
+#     [35mresendConfigurado[39m: false
+# Subtest: conta Cliente do fundador não tem limite nenhum; sem e-mail confirmado, vale o plano normal (MIAR-CLI-055)
+ok 9 - conta Cliente do fundador não tem limite nenhum; sem e-mail confirmado, vale o plano normal (MIAR-CLI-055)
+  ---
+  duration_ms: 181.541145
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: segmentos adultos: menor bloqueado, adulto com senha diferente, a mesma senha ou sem senha
+ok 10 - segmentos adultos: menor bloqueado, adulto com senha diferente, a mesma senha ou sem senha
+  ---
+  duration_ms: 1794.255396
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: client nickname saves on the existing account and is returned by /me
+ok 11 - client nickname saves on the existing account and is returned by /me
+  ---
+  duration_ms: 473.351318
+  type: 'test'
+  ...
+# [04:58:34.961] [32mINFO[39m (20755): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "585e19c3-4346-4a98-bf35-c7f00ae32922"
+# [04:58:35.314] [32mINFO[39m (20755): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "95089149-2f04-4084-96b3-82c3930630ef"
+# Subtest: Cadastro do Cliente: CPF obrigatório e um telefone por conta no app (MIAR-ID-035)
+ok 12 - Cadastro do Cliente: CPF obrigatório e um telefone por conta no app (MIAR-ID-035)
+  ---
+  duration_ms: 625.025687
+  type: 'test'
+  ...
+# [04:58:35.625] [32mINFO[39m (20755): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "e6aa51d9-0766-4a98-bca3-18a802cb60f8"
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Família: o código do convite aceita traço e minúsculas e recusa o que não é código
+ok 13 - Família: o código do convite aceita traço e minúsculas e recusa o que não é código
+  ---
+  duration_ms: 0.568625
+  type: 'test'
+  ...
+# Subtest: Família: história protegida sai da cópia com as conversas dela
+ok 14 - Família: história protegida sai da cópia com as conversas dela
+  ---
+  duration_ms: 0.619342
+  type: 'test'
+  ...
+# Subtest: Família: convite, aceite, cópia protegida, maioridade e encerramento, sempre conferidos no servidor
+ok 15 - Família: convite, aceite, cópia protegida, maioridade e encerramento, sempre conferidos no servidor
+  ---
+  duration_ms: 338.398307
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# [04:58:39.000] [32mINFO[39m (20807): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "a9c7eff0-cbba-4bf1-b9e2-9ec93bfafc75"
+# [04:58:39.329] [32mINFO[39m (20807): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "0a7f9c79-bff3-4d27-8f67-122fe9abe62f"
+# [04:58:39.686] [32mINFO[39m (20807): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "6ad87da8-a746-4e74-803c-0476d30c99b7"
+# [04:58:40.066] [32mINFO[39m (20807): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "e65a5976-7761-46f9-8ae6-caf89fc1c386"
+# [04:58:40.732] [32mINFO[39m (20807): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "435d0583-c411-42ad-858e-b930bf59cf29"
+# [04:58:41.093] [32mINFO[39m (20807): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "ed7c4dc6-d5e4-42e8-a86d-6d869b88c6ca"
+# [04:58:41.392] [32mINFO[39m (20807): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "4b7e6231-ead6-4512-a45f-08020a1575e2"
+# [04:58:41.697] [32mINFO[39m (20807): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "16d7a206-6561-4131-b4c2-49c4937eaa34"
+# Subtest: chegadas usam QR assinado, autenticação real, apelido, atribuição atômica e isolamento tenant
+ok 16 - chegadas usam QR assinado, autenticação real, apelido, atribuição atômica e isolamento tenant
+  ---
+  duration_ms: 3747.199387
+  type: 'test'
+  ...
+# [04:58:42.023] [32mINFO[39m (20807): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "0602433f-4d08-428a-a2c7-30def5f40ffa"
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Cliente grátis recebe aviso simples e sem oferta na mensagem seguinte à cota do dia
+ok 17 - Cliente grátis recebe aviso simples e sem oferta na mensagem seguinte à cota do dia # SKIP
+  ---
+  duration_ms: 0.744458
+  type: 'test'
+  ...
+# Subtest: a cota de mensagens também vale no chat nutricional do Cliente
+ok 18 - a cota de mensagens também vale no chat nutricional do Cliente # SKIP
+  ---
+  duration_ms: 0.124792
+  type: 'test'
+  ...
+# Subtest: Cliente grátis recebe aviso sem oferta ao exceder dois anexos e não perde mensagem
+ok 19 - Cliente grátis recebe aviso sem oferta ao exceder dois anexos e não perde mensagem
+  ---
+  duration_ms: 106.284454
+  type: 'test'
+  ...
+# Subtest: Cliente usa chave da plataforma; Gestor ignora chave pessoal antiga; sem chave global usa ambiente
+ok 20 - Cliente usa chave da plataforma; Gestor ignora chave pessoal antiga; sem chave global usa ambiente
+  ---
+  duration_ms: 91.642781
+  type: 'test'
+  ...
+# [04:58:43.560] [32mINFO[39m (20832): [36mMIAR AI/Gemini: modelos que a chave aceita[39m
+#     [35mmodelos[39m: [
+#       "gemini-2.5-flash"
+#     ]
+# [04:58:43.583] [32mINFO[39m (20832): [36mMIAR AI/Gemini: modelos que a chave aceita[39m
+#     [35mmodelos[39m: [
+#       "gemini-2.5-flash"
+#     ]
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Notificações: cadastrar funcionário pela rota avisa Supergestora, dono e representante
+ok 21 - Notificações: cadastrar funcionário pela rota avisa Supergestora, dono e representante
+  ---
+  duration_ms: 1074.956161
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Registration verification email failed Error: Resend não está configurado
+#     at sendRegistrationVerificationEmail (/home/user/miar-ai-gl/api-server/src/routes/auth.ts:175:31)
+#     at <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/auth.ts:1073:11)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+# [04:58:47.341] [32mINFO[39m (20873): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "a1baedb6-5af2-4707-af8f-3942d63bde84"
+# [04:58:47.653] [32mINFO[39m (20873): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "986883ed-2aa0-4d1a-b49d-a1c02b9fe517"
+# Subtest: Notificações: o cadastro concluído de Gestor e de Cliente avisa a Supergestora; cadastro sem e-mail confirmado não
+ok 22 - Notificações: o cadastro concluído de Gestor e de Cliente avisa a Supergestora; cadastro sem e-mail confirmado não
+  ---
+  duration_ms: 2237.837984
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Notificações da Família: convite aceito, push só no aparelho certo e encerramento
+ok 23 - Notificações da Família: convite aceito, push só no aparelho certo e encerramento
+  ---
+  duration_ms: 1656.523312
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Notificações: a função controla quem recebe, consulta e marca como lido o aviso da Supergestora
+ok 24 - Notificações: a função controla quem recebe, consulta e marca como lido o aviso da Supergestora
+  ---
+  duration_ms: 1780.571054
+  type: 'test'
+  ...
+# [04:58:52.145] [31mERROR[39m (20915): [36mFalha ao enviar alerta de tentativa fora da Supergestora[39m
+#     [35maccountId[39m: "142b43d7-65e5-4e89-985b-097dbacbd4e3"
+#     [35mpath[39m: "/orders"
+#     err: {
+#       "type": "Error",
+#       "message": "Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).",
+#       "stack":
+#           Error: Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).
+#               at enviarAlertaDeSeguranca (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:183:11)
+#               at alertarAcessoProtegidoSupergestora (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:222:9)
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/index.ts:201:7)
+#     }
+# [04:58:52.150] [31mERROR[39m (20915): [36mFalha ao enviar alerta de tentativa fora da Supergestora[39m
+#     [35maccountId[39m: "142b43d7-65e5-4e89-985b-097dbacbd4e3"
+#     [35mpath[39m: "/hotelaria/hospedes"
+#     err: {
+#       "type": "Error",
+#       "message": "Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).",
+#       "stack":
+#           Error: Configure ao menos um e-mail válido em SUPERGESTORA_SECURITY_ALERT_EMAILS (inclua o do fundador).
+#               at enviarAlertaDeSeguranca (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:183:11)
+#               at alertarAcessoProtegidoSupergestora (/home/user/miar-ai-gl/api-server/src/routes/supergestora.ts:222:9)
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/index.ts:201:7)
+#     }
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Notificações: criar, receber em tempo real, push com app fechado, permissões e eventos
+ok 25 - Notificações: criar, receber em tempo real, push com app fechado, permissões e eventos
+  ---
+  duration_ms: 1431.210561
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Push nativo registra, atualiza, vincula, entrega sem duplicar e remove o aparelho
+ok 26 - Push nativo registra, atualiza, vincula, entrega sem duplicar e remove o aparelho
+  ---
+  duration_ms: 964.459736
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# [04:58:57.347] [31mERROR[39m (20975): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:781:10)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:57.389] [31mERROR[39m (20975): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:160:7)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotsConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:149:3)
+#               at async registrarVendaNoTurno (/home/user/miar-ai-gl/api-server/src/routes/cashier-session.ts:846:9)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:57.398] [31mERROR[39m (20975): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:160:7)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotsConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:149:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:1199:5)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:57.410] [31mERROR[39m (20975): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:160:7)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotsConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:149:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:1199:5)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:57.420] [31mERROR[39m (20975): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:781:10)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:57.432] [31mERROR[39m (20975): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:781:10)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:57.452] [31mERROR[39m (20975): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:160:7)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotsConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:149:3)
+#               at async registrarVendaNoTurno (/home/user/miar-ai-gl/api-server/src/routes/cashier-session.ts:846:9)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:57.466] [31mERROR[39m (20975): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:160:7)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotsConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:149:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:1199:5)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# Subtest: Sex shop: Caixa vende pelo balcão, baixa o estoque e respeita o sigilo de quem acumula cargos
+ok 27 - Sex shop: Caixa vende pelo balcão, baixa o estoque e respeita o sigilo de quem acumula cargos
+  ---
+  duration_ms: 301.703777
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Sex shop: jornada cadastro → compra → estoque → sigilo → cancelamento
+ok 28 - Sex shop: jornada cadastro → compra → estoque → sigilo → cancelamento
+  ---
+  duration_ms: 539.054931
+  type: 'test'
+  ...
+# [04:58:58.780] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:781:10)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.828] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:781:10)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.846] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:781:10)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.855] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:160:7)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotsConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:149:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:1199:5)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.864] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:160:7)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotsConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:149:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:1199:5)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.910] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:781:10)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.927] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:781:10)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.932] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:160:7)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotsConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:149:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:1199:5)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.938] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async saveOrders (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:158:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:308:3)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.947] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async saveOrders (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:158:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:348:3)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.957] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async saveOrders (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:158:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:308:3)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.977] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async saveSnapshot (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:51:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:261:7)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:58:58.985] [31mERROR[39m (20993): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/orders.ts:781:10)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Sex shop: menor, sem login e sem data de nascimento não abrem catálogo, mesas nem pré-pedido; status público não vaza itens
+ok 29 - Sex shop: menor, sem login e sem data de nascimento não abrem catálogo, mesas nem pré-pedido; status público não vaza itens
+  ---
+  duration_ms: 858.452668
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Sex Shop: vitrine pública não vaza produto adulto
+    # Subtest: busca sem login não casa produto adulto
+    ok 1 - busca sem login não casa produto adulto
+      ---
+      duration_ms: 38.490938
+      type: 'test'
+      ...
+    # Subtest: busca por menor não casa produto adulto
+    ok 2 - busca por menor não casa produto adulto
+      ---
+      duration_ms: 9.834304
+      type: 'test'
+      ...
+    # Subtest: busca por maior de 18 mostra produto adulto
+    ok 3 - busca por maior de 18 mostra produto adulto
+      ---
+      duration_ms: 5.381516
+      type: 'test'
+      ...
+    # Subtest: busca por produto comum sem login continua igual
+    ok 4 - busca por produto comum sem login continua igual
+      ---
+      duration_ms: 5.834763
+      type: 'test'
+      ...
+    # Subtest: loja adulta continua aparecendo pelo nome
+    ok 5 - loja adulta continua aparecendo pelo nome
+      ---
+      duration_ms: 3.054236
+      type: 'test'
+      ...
+    # Subtest: Top 10 exclui loja adulta com ou sem login
+    ok 6 - Top 10 exclui loja adulta com ou sem login
+      ---
+      duration_ms: 3.805215
+      type: 'test'
+      ...
+    # Subtest: fotos adultas exigem porta de 18 e equipe pode ver
+    ok 7 - fotos adultas exigem porta de 18 e equipe pode ver
+      ---
+      duration_ms: 14.153464
+      type: 'test'
+      ...
+    # Subtest: foto de produto comum continua pública
+    ok 8 - foto de produto comum continua pública
+      ---
+      duration_ms: 1.466434
+      type: 'test'
+      ...
+    # Subtest: descrição Pix adulta é genérica e comum mantém o nome
+    ok 9 - descrição Pix adulta é genérica e comum mantém o nome
+      ---
+      duration_ms: 0.178325
+      type: 'test'
+      ...
+    # Subtest: feed sem login não mostra publicação adulta
+    ok 10 - feed sem login não mostra publicação adulta
+      ---
+      duration_ms: 2.74309
+      type: 'test'
+      ...
+    # Subtest: feed não mostra publicação adulta para menor
+    ok 11 - feed não mostra publicação adulta para menor
+      ---
+      duration_ms: 3.877801
+      type: 'test'
+      ...
+    # Subtest: feed mostra publicação adulta para maior de 18
+    ok 12 - feed mostra publicação adulta para maior de 18
+      ---
+      duration_ms: 2.879293
+      type: 'test'
+      ...
+    # Subtest: feed de loja comum continua igual
+    ok 13 - feed de loja comum continua igual
+      ---
+      duration_ms: 1.863668
+      type: 'test'
+      ...
+    1..13
+ok 30 - Sex Shop: vitrine pública não vaza produto adulto
+  ---
+  duration_ms: 224.869153
+  type: 'test'
+  ...
+1..30
+# tests 43
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 34370.29227

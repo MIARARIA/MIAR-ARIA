@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: MIAR-APP-031: cada aparelho é registrado uma vez por aplicativo, sem gerar aviso ao fundador; dados inválidos são recusados
+ok 1 - MIAR-APP-031: cada aparelho é registrado uma vez por aplicativo, sem gerar aviso ao fundador; dados inválidos são recusados
+  ---
+  duration_ms: 82.725452
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 373.827646

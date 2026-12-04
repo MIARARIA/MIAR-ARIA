@@ -1,0 +1,41 @@
+
+> workspace@0.0.0 typecheck /home/user/miar-ai-gl
+> pnpm run typecheck:libs && pnpm -r --workspace-concurrency=1 --filter "./api-server" --filter "./artifacts/**" --filter "./scripts" --if-present run typecheck
+
+
+> workspace@0.0.0 typecheck:libs /home/user/miar-ai-gl
+> tsc --build
+
+Scope: 8 of 16 workspace projects
+
+> @workspace/api-server@0.0.0 typecheck /home/user/miar-ai-gl/api-server
+> tsc -p tsconfig.json --noEmit
+
+
+> @workspace/caixa@0.0.0 typecheck /home/user/miar-ai-gl/artifacts/caixa
+> tsc -p tsconfig.json --noEmit
+
+
+> @workspace/cliente@0.0.0 typecheck /home/user/miar-ai-gl/artifacts/cliente
+> tsc -p tsconfig.json --noEmit
+
+
+> @workspace/familia@0.0.0 typecheck /home/user/miar-ai-gl/artifacts/familia
+> tsc -p tsconfig.json --noEmit
+
+
+> @workspace/gestor@0.0.0 typecheck /home/user/miar-ai-gl/artifacts/gestor
+> tsc -p tsconfig.json --noEmit
+
+
+> @workspace/gestor-representante@0.0.0 typecheck /home/user/miar-ai-gl/artifacts/gestor-representante
+> tsc -p tsconfig.json --noEmit
+
+
+> @workspace/supergestora@0.0.0 typecheck /home/user/miar-ai-gl/artifacts/supergestora
+> tsc -p tsconfig.json --noEmit
+
+
+> @workspace/scripts@0.0.0 typecheck /home/user/miar-ai-gl/scripts
+> tsc -p tsconfig.json --noEmit
+

@@ -1,0 +1,255 @@
+TAP version 13
+# JWT secret rotation initialized { version: 1 }
+# Subtest: senha: recuperar por código, uma vez só, com limite de tentativas e sem revelar quem tem conta
+ok 1 - senha: recuperar por código, uma vez só, com limite de tentativas e sem revelar quem tem conta
+  ---
+  duration_ms: 423.978758
+  type: 'test'
+  ...
+# [04:50:12.190] [32mINFO[39m (8825): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "89ad3a24-aef3-45e7-9ebc-8b39d532d0d3"
+# [04:50:12.554] [32mINFO[39m (8825): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "c9f53a5d-c635-4158-90e9-d68334a8d9e7"
+# Subtest: sessão: sair de todos os aparelhos derruba os tokens antigos
+ok 2 - sessão: sair de todos os aparelhos derruba os tokens antigos
+  ---
+  duration_ms: 2533.26247
+  type: 'test'
+  ...
+# Subtest: biometria: entrada sem e-mail devolve desafio, lixo é recusado sem erro 500, história só-biometria exige credencial
+ok 3 - biometria: entrada sem e-mail devolve desafio, lixo é recusado sem erro 500, história só-biometria exige credencial
+  ---
+  duration_ms: 614.817127
+  type: 'test'
+  ...
+# Subtest: IA antes do login: exige consentimento, aparelho e mensagens válidas; nada de role perigoso
+ok 4 - IA antes do login: exige consentimento, aparelho e mensagens válidas; nada de role perigoso
+  ---
+  duration_ms: 13.114937
+  type: 'test'
+  ...
+# Subtest: cadastro: barra senha óbvia e senha com o próprio e-mail, aceita frase longa
+ok 5 - cadastro: barra senha óbvia e senha com o próprio e-mail, aceita frase longa
+  ---
+  duration_ms: 286.956934
+  type: 'test'
+  ...
+# [04:50:15.073] [32mINFO[39m (8825): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "0988bafb-3c17-4be6-9f7f-0f4cbfb2b165"
+# [04:50:15.392] [32mINFO[39m (8825): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "0c44d507-78ff-451b-b704-20cc7d33fe79"
+# [04:50:15.701] [32mINFO[39m (8825): [36mClient account created (aguardando confirmação do e-mail)[39m
+#     [35mid[39m: "982e2dc6-e91f-48b7-8e46-e212be2e540a"
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Comandas: a chavinha manda, nome/número seguem o modo, o mesmo nome reaproveita a comanda e cada empresa só vê as suas
+ok 6 - Comandas: a chavinha manda, nome/número seguem o modo, o mesmo nome reaproveita a comanda e cada empresa só vê as suas
+  ---
+  duration_ms: 126.569358
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: memória automática: separa o que a pessoa contou por assunto e guarda
+ok 7 - memória automática: separa o que a pessoa contou por assunto e guarda
+  ---
+  duration_ms: 66.725789
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: história com senha: só abre com a senha, esconde o título, trava as tentativas e dá para tirar a senha
+ok 8 - história com senha: só abre com a senha, esconde o título, trava as tentativas e dá para tirar a senha
+  ---
+  duration_ms: 468.728397
+  type: 'test'
+  ...
+# Subtest: 5 senhas erradas seguidas travam a história por alguns minutos
+ok 9 - 5 senhas erradas seguidas travam a história por alguns minutos
+  ---
+  duration_ms: 471.227845
+  type: 'test'
+  ...
+# Subtest: história: cor e ícone só aceitam valores da lista, aparecem na lista e outra pessoa não muda
+ok 10 - história: cor e ícone só aceitam valores da lista, aparecem na lista e outra pessoa não muda
+  ---
+  duration_ms: 26.939377
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: mimeConfere: só aceita o que realmente é do formato
+ok 11 - mimeConfere: só aceita o que realmente é do formato
+  ---
+  duration_ms: 0.61899
+  type: 'test'
+  ...
+# Subtest: Museu: guarda, lista, baixa, renomeia, muda de sala, compartilha, cancela, apaga e ninguém mais enxerga
+ok 12 - Museu: guarda, lista, baixa, renomeia, muda de sala, compartilha, cancela, apaga e ninguém mais enxerga
+  ---
+  duration_ms: 283.434497
+  type: 'test'
+  ...
+# Subtest: Minha foto: guarda uma vez, só a dona lê, recusa o que não é imagem, apaga
+ok 13 - Minha foto: guarda uma vez, só a dona lê, recusa o que não é imagem, apaga
+  ---
+  duration_ms: 31.586189
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Chat do pedido: equipe avisa, cliente responde, só os dois lados enxergam, fecha na entrega
+ok 14 - Chat do pedido: equipe avisa, cliente responde, só os dois lados enxergam, fecha na entrega
+  ---
+  duration_ms: 143.88648
+  type: 'test'
+  ...
+# Subtest: Chavinha do Gestor: desligada, ninguém manda mensagem e o cliente é avisado de que o estabelecimento não usa
+ok 15 - Chavinha do Gestor: desligada, ninguém manda mensagem e o cliente é avisado de que o estabelecimento não usa
+  ---
+  duration_ms: 53.045894
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# [04:50:24.748] [31mERROR[39m (8942): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async saveOrders (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:158:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:348:3)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:50:24.766] [31mERROR[39m (8942): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async saveOrders (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:158:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:348:3)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:50:24.800] [31mERROR[39m (8942): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async saveOrders (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:158:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:376:3)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:50:24.810] [31mERROR[39m (8942): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async saveOrders (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:158:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:348:3)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# [04:50:24.820] [31mERROR[39m (8942): [36msalao-tabelas: falha ao espelhar nas tabelas (o snapshot segue valendo)[39m
+#     err: {
+#       "type": "DatabaseError",
+#       "message": "column \\"pet_id\\" of relation \\"restaurant_orders\\" does not exist",
+#       "stack":
+#           error: column "pet_id" of relation "restaurant_orders" does not exist
+#               at /home/user/miar-ai-gl/node_modules/.pnpm/pg@8.22.0/node_modules/pg/lib/client.js:652:17
+#               at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+#               at async espelharPedidos (/home/user/miar-ai-gl/api-server/src/lib/pedidos-tabelas.ts:56:5)
+#               at async espelharSalaoSemRisco (/home/user/miar-ai-gl/api-server/src/lib/salao-tabelas.ts:96:5)
+#               at async espelharSalaoSeForDoSalao (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:117:5)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:110:5)
+#               at async withTransaction (/home/user/miar-ai-gl/api-server/src/lib/db.ts:72:20)
+#               at async saveSnapshotConfirmed (/home/user/miar-ai-gl/api-server/src/lib/persistence.ts:100:3)
+#               at async saveOrders (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:158:3)
+#               at async <anonymous> (/home/user/miar-ai-gl/api-server/src/routes/operational-workflow.ts:376:3)
+#       "length": 137,
+#       "name": "error",
+#       "severity": "ERROR",
+#       "code": "42703",
+#       "position": "177",
+#       "file": "parse_target.c",
+#       "line": "1066",
+#       "routine": "checkInsertTargets"
+#     }
+# Subtest: Eu levo: o primeiro garçom que toca fica com o pedido pronto, o outro é recusado, desistir devolve para todos
+ok 16 - Eu levo: o primeiro garçom que toca fica com o pedido pronto, o outro é recusado, desistir devolve para todos
+  ---
+  duration_ms: 138.988735
+  type: 'test'
+  ...
+# JWT secret rotation initialized { version: 1 }
+# Subtest: Extras de cortesia: só vale o que o dono cadastrou, vira 'Pediu: …' e convive com o chamado comum
+ok 17 - Extras de cortesia: só vale o que o dono cadastrou, vira 'Pediu: …' e convive com o chamado comum
+  ---
+  duration_ms: 44.346274
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 15272.452639
